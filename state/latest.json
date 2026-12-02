@@ -1,1232 +1,679 @@
 {
- "generated": "2026-12-01T21:14:07.082788+09:00",
- "new_events": 377,
+ "generated": "2026-12-02T19:57:49.646118+09:00",
+ "new_events": 131,
  "keywords": [
   {
-   "kw": "馬喰町",
+   "kw": "漏えい",
    "level": "high",
-   "d24": 14,
-   "baseline": 0.0,
-   "ratio": 28.0,
-   "consecutive": 2,
+   "d24": 12,
+   "baseline": 11.3,
+   "ratio": 1.1,
+   "consecutive": 6,
    "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    14
-   ],
-   "latest": [
-    "馬喰町駅 突き落とし殺人事件 15分ホームうろつき相手探したか",
-    "https://news.web.nhk/newsweb/na/nd-20261201de84633"
-   ],
-   "samples": [
-    {
-     "title": "馬喰町駅 突き落とし殺人事件 15分ホームうろつき相手探したか",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261201de84633",
-     "source": "NHK 主要",
-     "published": "2026-12-01T19:33:31+09:00"
-    },
-    {
-     "title": "【情報まとめ】JR馬喰町駅のホームで女子大学生が突き落とされ死亡 殺人未遂の疑いで中国籍の男逮捕「ホームドアのない駅を狙った」",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4MzdCdEZYRzJqYXZYZmRHOVhNVnk2UjRWUHlGczNFYXZTZUFGM0k4NjJESUlLQm10Yk96UHlsTy1lYXFGVHBUVzZMNURYWkRnMEZLSG10WWtsT3R6TENwOEo2UUFuQnZiSGgtTWRaaWQtQQ?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-01T19:30:00+09:00"
-    },
-    {
-     "title": "「女性なら誰でも良かった」逮捕の中国人（20）の容疑を殺人に切り替え 防犯カメラに被害女性（19）突き落とす様子 JR馬喰町駅",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBibHk2VUdESHUxb0UzSGpjQVhsN0RXT3ljb0RXTDNkSjVpWDE1NFJZMUYyOU5GQjJHSklpVF9na2xHcmtoamZKcmgwbjQ2Zw?oc=5",
-     "source": "FNNプライムオンライン",
-     "published": "2026-12-01T18:07:50+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-12-01T08:31:49.333055+09:00"
-  },
-  {
-   "kw": "JR馬喰町",
-   "level": "high",
-   "d24": 11,
-   "baseline": 0.0,
-   "ratio": 22.0,
-   "consecutive": 2,
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    11
-   ],
-   "latest": [
-    "【情報まとめ】JR馬喰町駅のホームで女子大学生が突き落とされ死亡 殺人未遂の疑いで中国籍の男逮捕「ホームドアのない駅を狙った」",
-    "https://news.google.com/rss/articles/CBMickFVX3lxTFA4MzdCdEZYRzJqYXZYZmRHOVhNVnk2UjRWUHlGczNFYXZTZUFGM0k4NjJESUlLQm10Yk96UHlsTy1lYXFGVHBUVzZMNURYWkRnMEZLSG10WWtsT3R6TENwOEo2UUFuQnZiSGgtTWRaaWQtQQ?oc=5"
-   ],
-   "samples": [
-    {
-     "title": "【情報まとめ】JR馬喰町駅のホームで女子大学生が突き落とされ死亡 殺人未遂の疑いで中国籍の男逮捕「ホームドアのない駅を狙った」",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4MzdCdEZYRzJqYXZYZmRHOVhNVnk2UjRWUHlGczNFYXZTZUFGM0k4NjJESUlLQm10Yk96UHlsTy1lYXFGVHBUVzZMNURYWkRnMEZLSG10WWtsT3R6TENwOEo2UUFuQnZiSGgtTWRaaWQtQQ?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-01T19:30:00+09:00"
-    },
-    {
-     "title": "「女性なら誰でも良かった」逮捕の中国人（20）の容疑を殺人に切り替え 防犯カメラに被害女性（19）突き落とす様子 JR馬喰町駅",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBibHk2VUdESHUxb0UzSGpjQVhsN0RXT3ljb0RXTDNkSjVpWDE1NFJZMUYyOU5GQjJHSklpVF9na2xHcmtoamZKcmgwbjQ2Zw?oc=5",
-     "source": "FNNプライムオンライン",
-     "published": "2026-12-01T18:07:50+09:00"
-    },
-    {
-     "title": "中国籍の男「女性なら誰でもよかった」 19歳女性が突き落とされ死亡 JR馬喰町駅（FNNプライムオンライン（フジテレビ系））",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HY2ttekJRbHZBZUJ3b1NZaHV1UG5ockxSTFFYRFl4WGxDR2RLa2o0VVJtRW0zb0o1ZndPeDhUTkdpVFpVNnR2MW1WUmlRRjYtRjRQS2ZqUHd2aVM5ZDdpMHBZSjk3aFZXVGc3NzhBZDJ2WW50aE5EeDM0MnZkUlU?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-01T16:00:45+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-12-01T08:31:49.333055+09:00"
-  },
-  {
-   "kw": "国賓",
-   "level": "high",
-   "d24": 10,
-   "baseline": 0.3,
-   "ratio": 20.0,
-   "consecutive": 3,
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
+    19,
+    19,
+    7,
     2,
-    10
+    16,
+    5,
+    12
    ],
    "latest": [
-    "北朝鮮キム総書記 国賓として中国を訪問 習主席と首脳会談",
-    "https://news.web.nhk/newsweb/na/nd-20261201de84303"
+    "京都銀行 1万人超個人情報漏えい",
+    "https://news.yahoo.co.jp/pickup/6604828?source=rss"
    ],
    "samples": [
     {
-     "title": "北朝鮮キム総書記 国賓として中国を訪問 習主席と首脳会談",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261201de84303",
-     "source": "NHK 主要",
-     "published": "2026-12-01T19:38:00+09:00"
+     "title": "京都銀行 1万人超個人情報漏えい",
+     "url": "https://news.yahoo.co.jp/pickup/6604828?source=rss",
+     "source": "Yahoo IT",
+     "published": "2026-12-02T19:13:04+09:00"
     },
     {
-     "title": "金正恩氏が北京到着 初の国賓訪問 中国の狙いは？",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBmX0taU083QmZOTHUwcUhua2lYeldhTEpxMFNKRUJCNlV4YnNOUUpIa2o3NnhGVWR3MEhWekx1eUE3SHY3aFY3UG1EMlNzUEtyQ2kxako3UXVLVTJKdUVYS2UtS2xrMWxNQWxTUTFveEFYODFUSHo2S0Z3?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-01T19:09:09+09:00"
+     "title": "訪中の金氏 身体情報漏えい警戒か",
+     "url": "https://news.yahoo.co.jp/pickup/6604826?source=rss",
+     "source": "Yahoo 主要",
+     "published": "2026-12-02T19:07:33+09:00"
     },
     {
-     "title": "金総書記 初の“国賓”訪中 厳戒態勢の北京…最新動向は",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE81eEZReUdDeU5jM3ZlYzMtdm5mbnZnQUk2a3dYdGxKZEdrbXRSWU5uM1IwbXRZQU9EUXJ3M1FGRzFKTHNHMjA2Sk5PeGlvenRoRkhzSk0wUERTOUE3VnlWdU5LYW5xOFJmTUMtcTZyM2E1NFd0SlhBXzN3?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-01T18:46:08+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-12-01T21:14:07.082788+09:00"
-  },
-  {
-   "kw": "中国籍",
-   "level": "high",
-   "d24": 8,
-   "baseline": 0.3,
-   "ratio": 16.0,
-   "consecutive": 3,
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    2,
-    8
-   ],
-   "latest": [
-    "被害に遭わないためには？ 他人のクレカや電子決済サービスを乗っ取り使用 中国籍の男3人逮捕",
-    "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1iZzdCNFhCQWd2el9Sc083NkZyMzVKdElwZ2NXbDdVZl9wYmpKbmUwTW5wenQtcVg1MW9zQ29SNk81V3JScm1Dc2ZfODZPdFMwX0RpVTF5SQ?oc=5"
-   ],
-   "samples": [
-    {
-     "title": "被害に遭わないためには？ 他人のクレカや電子決済サービスを乗っ取り使用 中国籍の男3人逮捕",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1iZzdCNFhCQWd2el9Sc083NkZyMzVKdElwZ2NXbDdVZl9wYmpKbmUwTW5wenQtcVg1MW9zQ29SNk81V3JScm1Dc2ZfODZPdFMwX0RpVTF5SQ?oc=5",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-01T20:15:00+09:00"
-    },
-    {
-     "title": "女性突き落としの中国籍の男 犯行直前のホームでも母親に電話 夕方 “日本に行けない”と言われ「事件考えた」 電車に乗りながら下見か（FNNプライムオンライン（フジテレビ系））",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKcGduZEwwR2xPaWc5WEVrTWNwN0Z3b0hUWXJUaGZZczBRRUU3eVVpSUdEeC1WOEtPR3l6cVNTTnJRRmZPU3BwV3lWSW1lVTVaNkRvNU1NS0FGTWVHS3hmcnFIU0lMakpOS1FuTWtEQXk1b255akNMeEJldERwOTQ?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-01T19:48:22+09:00"
-    },
-    {
-     "title": "【情報まとめ】JR馬喰町駅のホームで女子大学生が突き落とされ死亡 殺人未遂の疑いで中国籍の男逮捕「ホームドアのない駅を狙った」",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4MzdCdEZYRzJqYXZYZmRHOVhNVnk2UjRWUHlGczNFYXZTZUFGM0k4NjJESUlLQm10Yk96UHlsTy1lYXFGVHBUVzZMNURYWkRnMEZLSG10WWtsT3R6TENwOEo2UUFuQnZiSGgtTWRaaWQtQQ?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-01T19:30:00+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-11-06T15:44:48.849265+09:00"
-  },
-  {
-   "kw": "愛子",
-   "level": "high",
-   "d24": 7,
-   "baseline": 0.2,
-   "ratio": 14.0,
-   "consecutive": 2,
-   "days": [
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    7
-   ],
-   "latest": [
-    "愛子さま 誕生日に上皇ご夫妻にあいさつ",
-    "https://news.web.nhk/newsweb/na/nd-20261201de84460"
-   ],
-   "samples": [
-    {
-     "title": "愛子さま 誕生日に上皇ご夫妻にあいさつ",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261201de84460",
+     "title": "医療機関予約のメディカルノート 予約者などの情報漏えい",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261202de85164",
      "source": "NHK 社会",
-     "published": "2026-12-01T17:51:55+09:00"
+     "published": "2026-12-02T18:28:00+09:00"
+    }
+   ],
+   "watch": true,
+   "alerted_at": "2026-10-14T03:31:38.083820+09:00"
+  },
+  {
+   "kw": "サービス",
+   "level": "high",
+   "d24": 4,
+   "baseline": 4.5,
+   "ratio": 0.9,
+   "consecutive": 6,
+   "days": [
+    7,
+    4,
+    1,
+    3,
+    9,
+    3,
+    4
+   ],
+   "latest": [
+    "ラクスルで情報漏えいの可能性 外部サービスに不正アクセス",
+    "https://news.web.nhk/newsweb/na/nd-20261202de85168"
+   ],
+   "samples": [
+    {
+     "title": "ラクスルで情報漏えいの可能性 外部サービスに不正アクセス",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261202de85168",
+     "source": "NHK 社会",
+     "published": "2026-12-02T18:20:00+09:00"
     },
     {
-     "title": "愛子さま25歳 活動の幅広げた1年",
-     "url": "https://news.yahoo.co.jp/pickup/6604624?source=rss",
-     "source": "Yahoo 国内",
-     "published": "2026-12-01T06:46:56+09:00"
+     "title": "ビューカード会員の個人情報4838件漏えい　会員サイト「VIEW's NET」に不正アクセス、サービス停止",
+     "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003639/",
+     "source": "ITmedia",
+     "published": "2026-12-02T15:08:55+09:00"
     },
     {
-     "title": "愛子さま25歳の誕生日 皇族として社会人として活動の幅広がる 新たに子犬の保護犬も迎えられる",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE00LXhQWm5lLTQxc0hYX3BjOHdCOGdlRWljOWVER21tRXpuS1hNWjZZZ2paMXo4eFZpR2NIWkNPZWhLbjZESmowVU52cVVMdw?oc=5",
-     "source": "FNNプライムオンライン",
-     "published": "2026-12-01T06:44:00+09:00"
+     "title": "インド版Kindleストア、突然のサービス終了発表。購入済みコンテンツはどうなる？【やじうまWatch】",
+     "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2161098.html",
+     "source": "INTERNET Watch",
+     "published": "2026-12-02T11:32:39+09:00"
     }
    ],
    "watch": false,
    "alerted_at": "2026-10-13T20:49:50.638112+09:00"
   },
   {
-   "kw": "日産",
-   "level": "high",
-   "d24": 8,
-   "baseline": 0.7,
-   "ratio": 12.0,
-   "consecutive": 2,
-   "days": [
-    0,
-    3,
-    1,
-    0,
-    0,
-    0,
-    8
-   ],
-   "latest": [
-    "日産 ケリー元代表取締役 大半無罪 一部有罪の判決 確定へ",
-    "https://news.web.nhk/newsweb/na/nd-20261201de84515"
-   ],
-   "samples": [
-    {
-     "title": "日産 ケリー元代表取締役 大半無罪 一部有罪の判決 確定へ",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261201de84515",
-     "source": "NHK 社会",
-     "published": "2026-12-01T18:49:00+09:00"
-    },
-    {
-     "title": "日産元代表取締役 一部有罪確定へ",
-     "url": "https://news.yahoo.co.jp/pickup/6604698?source=rss",
-     "source": "Yahoo 経済",
-     "published": "2026-12-01T18:02:08+09:00"
-    },
-    {
-     "title": "日産元代表取締役の一部有罪が確定へ ゴーン被告報酬“過少記載”最高裁",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qVUJXeHFMMGJmUmM5eG9HOTRhVENUeGstMTMtREZEQnJWRDJBUVU1VnNlaGFJU194ZHVKMVZLU3IxWWVXZ3JndnJERnhsOEdDTjVGbjQ4d2hGZHJwMUpRQ09yVkQ4U3RtSmY5aEdGRFFLdw?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-01T17:54:56+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-11-12T03:29:16.283336+09:00"
-  },
-  {
-   "kw": "流行",
-   "level": "high",
-   "d24": 6,
-   "baseline": 0.3,
-   "ratio": 12.0,
-   "consecutive": 1,
-   "days": [
-    0,
-    0,
-    2,
-    0,
-    0,
-    0,
-    6
-   ],
-   "latest": [
-    "【あなたの今年の流行語は？】新語・流行語大賞は【りくりゅう】 街で聞いた印象に残った言葉は『ドパガキ』 山梨",
-    "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1EOHpTTWJaRlo2SWkwdzlROExfd180ZDhkY29nWXZwMkR4ajJ0SXd6bk4tNXhMRng4T3ptVlpnTUlWaHNoa3A3d3hiR0RESGpOenFraFVLWQ?oc=5"
-   ],
-   "samples": [
-    {
-     "title": "【あなたの今年の流行語は？】新語・流行語大賞は【りくりゅう】 街で聞いた印象に残った言葉は『ドパガキ』 山梨",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1EOHpTTWJaRlo2SWkwdzlROExfd180ZDhkY29nWXZwMkR4ajJ0SXd6bk4tNXhMRng4T3ptVlpnTUlWaHNoa3A3d3hiR0RESGpOenFraFVLWQ?oc=5",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-01T20:47:00+09:00"
-    },
-    {
-     "title": "【一覧】2026年「新語・流行語大賞」年間大賞とトップテンは",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261201de84148",
-     "source": "NHK 主要",
-     "published": "2026-12-01T19:13:16+09:00"
-    },
-    {
-     "title": "新語・流行語大賞【りくりゅう】次は“アイスショー（賞）”狙い 婚約発表後も「変化なし」 「ペア競技を身近に」",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xZTZtUnFMQnY3MlNnbXJkejZjWkFhRVVCbTc0Z1EwZEVTYXRYRVdHMVBYUkpCS3lDdEllb0lTVWxPUjRzMnh6bnpiZ1k5c1FtY01TZ2hrU0VtV25ad19rdWhNRktUd044cmlZRlU1NmsxeWZ3TnphMGFyUDQ3TEU?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-01T17:38:12+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-11-07T15:22:57.391719+09:00"
-  },
-  {
-   "kw": "知人",
-   "level": "high",
-   "d24": 6,
-   "baseline": 0.5,
-   "ratio": 12.0,
-   "consecutive": 2,
-   "days": [
-    0,
-    0,
-    1,
-    1,
-    0,
-    1,
-    6
-   ],
-   "latest": [
-    "知人を脅したなどとして幹部逮捕…六代目山口組二次団体「愛桜会」事務所に家宅捜索 知人から借りた金が組織に流れた可能性も",
-    "https://news.google.com/rss/articles/CBMiTkFVX3lxTE51SDVFRWI2R2VjSFVLLTVUWEF0LWgwZ0p6OWQ5YWpHN3VaTzhweEpsbzFkZFZjdUtmTUR6WU5tR05QUkJQUkNtSURkS0x6Zw?oc=5"
-   ],
-   "samples": [
-    {
-     "title": "知人を脅したなどとして幹部逮捕…六代目山口組二次団体「愛桜会」事務所に家宅捜索 知人から借りた金が組織に流れた可能性も",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE51SDVFRWI2R2VjSFVLLTVUWEF0LWgwZ0p6OWQ5YWpHN3VaTzhweEpsbzFkZFZjdUtmTUR6WU5tR05QUkJQUkNtSURkS0x6Zw?oc=5",
-     "source": "FNNプライムオンライン",
-     "published": "2026-12-01T17:00:32+09:00"
-    },
-    {
-     "title": "【速報】アパートで20代女性死亡 知人男性を聴取 殺人事件も視野に捜査 千葉",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE10SzFuSGpDQmpoQzM3X2lCaHdLUE14YkIyOXFKQVFIRF81TXhBejl3OEpMbDN2Q3NINnV1VFM3eTFjRjlMWnJ4X2ltUmRxdw?oc=5",
-     "source": "FNNプライムオンライン",
-     "published": "2026-12-01T14:51:00+09:00"
-    },
-    {
-     "title": "【速報】千葉・緑区で20代女性の遺体が見つかる 知人男性から事情聴取",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1TajN4ejR5WWdxN3J4eG1EZENxWUNQdWkxaTdBSXNYckczOE11R1gxOVhzZ0VkZXFpOGZYclV2eENOaG90ZTJPYUhrWll1LWZsOUY1LVlIVQ?oc=5",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-01T12:26:00+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-10-18T08:26:53.995090+09:00"
-  },
-  {
-   "kw": "金正恩",
-   "level": "high",
-   "d24": 11,
-   "baseline": 1.2,
-   "ratio": 9.4,
-   "consecutive": 4,
-   "days": [
-    0,
-    1,
-    1,
-    1,
-    1,
-    3,
-    11
-   ],
-   "latest": [
-    "金正恩氏が北京到着 初の国賓訪問 中国の狙いは？",
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTFBmX0taU083QmZOTHUwcUhua2lYeldhTEpxMFNKRUJCNlV4YnNOUUpIa2o3NnhGVWR3MEhWekx1eUE3SHY3aFY3UG1EMlNzUEtyQ2kxako3UXVLVTJKdUVYS2UtS2xrMWxNQWxTUTFveEFYODFUSHo2S0Z3?oc=5"
-   ],
-   "samples": [
-    {
-     "title": "金正恩氏が北京到着 初の国賓訪問 中国の狙いは？",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBmX0taU083QmZOTHUwcUhua2lYeldhTEpxMFNKRUJCNlV4YnNOUUpIa2o3NnhGVWR3MEhWekx1eUE3SHY3aFY3UG1EMlNzUEtyQ2kxako3UXVLVTJKdUVYS2UtS2xrMWxNQWxTUTFveEFYODFUSHo2S0Z3?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-01T19:09:09+09:00"
-    },
-    {
-     "title": "【更新中】北朝鮮・金正恩総書記が訪中 国賓としては初 「中朝の結束アピール」習主席と対米戦略協議か",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBYOUFOaTVicWtrOU1maFN6ZnpKQ25uamo2TWNIaExOSnpGWmoySFdGVnRCZTBDYVJOdVdHcDEwaENldlczSVp3TlFUdFphSVp5X0R3YU0zYkhQWlpxMl8xY0E1cVJHYUo2bGszcXBJMVJ1bDAwdjRWRU1n?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-01T18:46:00+09:00"
-    },
-    {
-     "title": "【速報】北朝鮮の金正恩総書記が列車で北京に到着 「国賓」として中国を訪問",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5CZXR2cjkyYTRpYU9VazNhdWNQbGhxTWlvNERXaW1YNElzTjNVY01INWkxbXlqdWFsMlJwbXFINl9lRzBqamoyVmpoSHlpdE5Wam5wWnlEd05wVGF5Vm13MHg4U1djV2RoSkc2R2ExVlF5UzRKYURPbmxB?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-01T15:24:37+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-10-24T22:20:38.658557+09:00"
-  },
-  {
-   "kw": "窓口",
-   "level": "high",
-   "d24": 6,
-   "baseline": 0.7,
-   "ratio": 9.0,
-   "consecutive": 2,
-   "days": [
-    1,
-    1,
-    1,
-    1,
-    0,
-    0,
-    6
-   ],
-   "latest": [
-    "福島第1原発廃炉、地元企業参入へ構外に窓口 東電HD検討",
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJb29MQS1BSmVpY0U2WG5lcUg1eW16TENKcmNXaUNibC04aUdFYy1JX2ROa2NTOHN5X2I0SWVNUkRYZ1hhSEJKRHQ4TGN6OWVQSzVnUWg5aEJmWDBJMDROajVZSEpzNWRtZWIxbg?oc=5"
-   ],
-   "samples": [
-    {
-     "title": "福島第1原発廃炉、地元企業参入へ構外に窓口 東電HD検討",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJb29MQS1BSmVpY0U2WG5lcUg1eW16TENKcmNXaUNibC04aUdFYy1JX2ROa2NTOHN5X2I0SWVNUkRYZ1hhSEJKRHQ4TGN6OWVQSzVnUWg5aEJmWDBJMDROajVZSEpzNWRtZWIxbg?oc=5",
-     "source": "日本経済新聞",
-     "published": "2026-12-01T15:40:00+09:00"
-    },
-    {
-     "title": "ライトアップ[6580]：地方金融機関を窓口とした、中小企業向けAI人材の育成・提供の開始について 2026年12月1日(適時開示) ：日経会社情報DIGITAL",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcE5jMlprUDRySjM0ek9yTXFqeElONmZUcDZNUUMxT1BrbDhUOTNqVDlhTkRsbmNwQ3VQenZhcWUwSDRqWFIwNnZaNHVodjRXOEVOMngyYi1tb0N0Qi1GOHBpaU1lUFZsX05DZzgxYzVHeUFwcUF2TzJFVERPVkdTd0RqSU5vcW10dVdfLWMyeGxuOW9TclhQdzJuMGtEdzRsZFJGSEJHOUs4SWJ6WmM0TjA1WTZsSlItb2NxcDI1eVRlYUptRFNFZFl2RDc?oc=5",
-     "source": "日本経済新聞",
-     "published": "2026-12-01T08:50:00+09:00"
-    },
-    {
-     "title": "警察が法人専用の不正アクセス相談窓口を設置",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261201de84012",
-     "source": "NHK 社会",
-     "published": "2026-12-01T02:55:38+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-10-27T15:17:50.677730+09:00"
-  },
-  {
-   "kw": "列車",
-   "level": "high",
-   "d24": 8,
-   "baseline": 1.2,
-   "ratio": 6.9,
-   "consecutive": 3,
-   "days": [
-    1,
-    0,
-    0,
-    1,
-    2,
-    3,
-    8
-   ],
-   "latest": [
-    "自動列車停止装置の一部に未設置が判明 本来は2020年の車両変更で設置予定 小田急電鉄",
-    "https://news.google.com/rss/articles/CBMickFVX3lxTFBoZjV4MXJGcENVa2hVeWY3dTZ4WWRiWjJEZjJQUWlidGxkek81YkFXWGtXSTNIdXpQaEU0M2QwZ1pPTzQ5Z2EycEZRSU5pT0dRU3Fyd3JhejV2Q29od2F2TzVhVkhoUHh0VGtRWHdreE9QQQ?oc=5"
-   ],
-   "samples": [
-    {
-     "title": "自動列車停止装置の一部に未設置が判明 本来は2020年の車両変更で設置予定 小田急電鉄",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoZjV4MXJGcENVa2hVeWY3dTZ4WWRiWjJEZjJQUWlidGxkek81YkFXWGtXSTNIdXpQaEU0M2QwZ1pPTzQ5Z2EycEZRSU5pT0dRU3Fyd3JhejV2Q29od2F2TzVhVkhoUHh0VGtRWHdreE9QQQ?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-01T18:48:50+09:00"
-    },
-    {
-     "title": "小田急電鉄小田急線で「自動列車停止装置」6か所で未設置発覚 2020年の新車両に伴う条件変更を見逃し放置か",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE90eDNTdEtkR3VTNE1KWlJ1RUhVZU5RTTdxZmxraFJoOHhaeDU2RW5UNi1XMHhpenFFVWxkdy1mVkpheC1sMUFkTGliTHl2STJLRVlaVGxyUQ?oc=5",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-01T17:46:04+09:00"
-    },
-    {
-     "title": "【速報】北朝鮮の金正恩総書記が列車で北京に到着 「国賓」として中国を訪問",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5CZXR2cjkyYTRpYU9VazNhdWNQbGhxTWlvNERXaW1YNElzTjNVY01INWkxbXlqdWFsMlJwbXFINl9lRzBqamoyVmpoSHlpdE5Wam5wWnlEd05wVGF5Vm13MHg4U1djV2RoSkc2R2ExVlF5UzRKYURPbmxB?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-01T15:24:37+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-10-28T23:22:06.526401+09:00"
-  },
-  {
-   "kw": "大賞",
+   "kw": "不正アクセス",
    "level": "high",
    "d24": 9,
-   "baseline": 1.3,
-   "ratio": 6.8,
-   "consecutive": 2,
+   "baseline": 11.5,
+   "ratio": 0.8,
+   "consecutive": 7,
    "days": [
+    19,
+    16,
+    7,
     3,
-    1,
-    1,
-    1,
-    0,
-    2,
+    17,
+    7,
     9
    ],
    "latest": [
-    "【あなたの今年の流行語は？】新語・流行語大賞は【りくりゅう】 街で聞いた印象に残った言葉は『ドパガキ』 山梨",
-    "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1EOHpTTWJaRlo2SWkwdzlROExfd180ZDhkY29nWXZwMkR4ajJ0SXd6bk4tNXhMRng4T3ptVlpnTUlWaHNoa3A3d3hiR0RESGpOenFraFVLWQ?oc=5"
+    "ラクスルで情報漏えいの可能性 外部サービスに不正アクセス",
+    "https://news.web.nhk/newsweb/na/nd-20261202de85168"
    ],
    "samples": [
     {
-     "title": "【あなたの今年の流行語は？】新語・流行語大賞は【りくりゅう】 街で聞いた印象に残った言葉は『ドパガキ』 山梨",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1EOHpTTWJaRlo2SWkwdzlROExfd180ZDhkY29nWXZwMkR4ajJ0SXd6bk4tNXhMRng4T3ptVlpnTUlWaHNoa3A3d3hiR0RESGpOenFraFVLWQ?oc=5",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-01T20:47:00+09:00"
+     "title": "ラクスルで情報漏えいの可能性 外部サービスに不正アクセス",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261202de85168",
+     "source": "NHK 社会",
+     "published": "2026-12-02T18:20:00+09:00"
     },
     {
-     "title": "【一覧】2026年「新語・流行語大賞」年間大賞とトップテンは",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261201de84148",
-     "source": "NHK 主要",
-     "published": "2026-12-01T19:13:16+09:00"
+     "title": "JR東日本の子会社 ビューカードに不正アクセス 個人情報漏えい",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261202de85157",
+     "source": "NHK 社会",
+     "published": "2026-12-02T18:01:20+09:00"
     },
     {
-     "title": "第8回日経SDGs経営大賞において部門賞「SDGs戦略・経済価値賞」を初受賞",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wX0wxMjVaNXItbTVCeE9hekhJNGtDY0JzWkdUZ0hMVnlWeUpGQWcxVFBOdWpOSVA0cWdjWXNFTDNFcjdZUnZsMlVtcnY3SzNid19hQ1BmYmVFMlBkZ3VBMjdoSHpzTXMxakpN?oc=5",
-     "source": "時事ドットコム",
-     "published": "2026-12-01T18:16:00+09:00"
+     "title": "ビューカード会員の個人情報4838件漏えい　会員サイト「VIEW's NET」に不正アクセス、サービス停止",
+     "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003639/",
+     "source": "ITmedia",
+     "published": "2026-12-02T15:08:55+09:00"
     }
    ],
-   "watch": false,
-   "alerted_at": "2026-11-06T03:59:23.390944+09:00"
+   "watch": true,
+   "alerted_at": "2026-10-14T16:08:34.892553+09:00"
   },
   {
-   "kw": "ホーム",
+   "kw": "ネット",
    "level": "high",
-   "d24": 11,
-   "baseline": 1.7,
-   "ratio": 6.6,
-   "consecutive": 4,
-   "days": [
-    0,
-    2,
-    4,
-    0,
-    1,
-    3,
-    11
-   ],
-   "latest": [
-    "女性突き落としの中国籍の男 犯行直前のホームでも母親に電話 夕方 “日本に行けない”と言われ「事件考えた」 電車に乗りながら下見か（FNNプライムオンライン（フジテレビ系））",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKcGduZEwwR2xPaWc5WEVrTWNwN0Z3b0hUWXJUaGZZczBRRUU3eVVpSUdEeC1WOEtPR3l6cVNTTnJRRmZPU3BwV3lWSW1lVTVaNkRvNU1NS0FGTWVHS3hmcnFIU0lMakpOS1FuTWtEQXk1b255akNMeEJldERwOTQ?oc=5"
-   ],
-   "samples": [
-    {
-     "title": "女性突き落としの中国籍の男 犯行直前のホームでも母親に電話 夕方 “日本に行けない”と言われ「事件考えた」 電車に乗りながら下見か（FNNプライムオンライン（フジテレビ系））",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKcGduZEwwR2xPaWc5WEVrTWNwN0Z3b0hUWXJUaGZZczBRRUU3eVVpSUdEeC1WOEtPR3l6cVNTTnJRRmZPU3BwV3lWSW1lVTVaNkRvNU1NS0FGTWVHS3hmcnFIU0lMakpOS1FuTWtEQXk1b255akNMeEJldERwOTQ?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-01T19:48:22+09:00"
-    },
-    {
-     "title": "馬喰町駅 突き落とし殺人事件 15分ホームうろつき相手探したか",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261201de84633",
-     "source": "NHK 主要",
-     "published": "2026-12-01T19:33:31+09:00"
-    },
-    {
-     "title": "【情報まとめ】JR馬喰町駅のホームで女子大学生が突き落とされ死亡 殺人未遂の疑いで中国籍の男逮捕「ホームドアのない駅を狙った」",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4MzdCdEZYRzJqYXZYZmRHOVhNVnk2UjRWUHlGczNFYXZTZUFGM0k4NjJESUlLQm10Yk96UHlsTy1lYXFGVHBUVzZMNURYWkRnMEZLSG10WWtsT3R6TENwOEo2UUFuQnZiSGgtTWRaaWQtQQ?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-01T19:30:00+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-12-01T08:31:49.333055+09:00"
-  },
-  {
-   "kw": "書記",
-   "level": "high",
-   "d24": 14,
-   "baseline": 2.3,
-   "ratio": 6.0,
+   "d24": 2,
+   "baseline": 2.7,
+   "ratio": 0.8,
    "consecutive": 9,
    "days": [
     1,
-    1,
-    2,
-    1,
-    4,
-    5,
-    14
-   ],
-   "latest": [
-    "北朝鮮キム総書記 国賓として中国を訪問 習主席と首脳会談",
-    "https://news.web.nhk/newsweb/na/nd-20261201de84303"
-   ],
-   "samples": [
-    {
-     "title": "北朝鮮キム総書記 国賓として中国を訪問 習主席と首脳会談",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261201de84303",
-     "source": "NHK 主要",
-     "published": "2026-12-01T19:38:00+09:00"
-    },
-    {
-     "title": "金総書記 初の“国賓”訪中 厳戒態勢の北京…最新動向は",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE81eEZReUdDeU5jM3ZlYzMtdm5mbnZnQUk2a3dYdGxKZEdrbXRSWU5uM1IwbXRZQU9EUXJ3M1FGRzFKTHNHMjA2Sk5PeGlvenRoRkhzSk0wUERTOUE3VnlWdU5LYW5xOFJmTUMtcTZyM2E1NFd0SlhBXzN3?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-01T18:46:08+09:00"
-    },
-    {
-     "title": "【更新中】北朝鮮・金正恩総書記が訪中 国賓としては初 「中朝の結束アピール」習主席と対米戦略協議か",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBYOUFOaTVicWtrOU1maFN6ZnpKQ25uamo2TWNIaExOSnpGWmoySFdGVnRCZTBDYVJOdVdHcDEwaENldlczSVp3TlFUdFphSVp5X0R3YU0zYkhQWlpxMl8xY0E1cVJHYUo2bGszcXBJMVJ1bDAwdjRWRU1n?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-01T18:46:00+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-10-25T01:48:27.390556+09:00"
-  },
-  {
-   "kw": "法人",
-   "level": "high",
-   "d24": 9,
-   "baseline": 1.5,
-   "ratio": 6.0,
-   "consecutive": 5,
-   "days": [
-    4,
-    2,
-    0,
-    0,
-    1,
-    2,
-    9
-   ],
-   "latest": [
-    "株式会社find、一般社団法人 日本経済団体連合会（経団連）に入会",
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5X0F0WHdiOXpxSlBKbWE4cUdqMUp6U2pzajR2T25Gd0IwdlMyTHppemVRRVQwYWJCcWJfNF9hZ3dMNmFfS0hobWR4cF84VzktaTBhY0V2SnFBc3ZaLTNfU3g3SmxtVlBrQTRB?oc=5"
-   ],
-   "samples": [
-    {
-     "title": "株式会社find、一般社団法人 日本経済団体連合会（経団連）に入会",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5X0F0WHdiOXpxSlBKbWE4cUdqMUp6U2pzajR2T25Gd0IwdlMyTHppemVRRVQwYWJCcWJfNF9hZ3dMNmFfS0hobWR4cF84VzktaTBhY0V2SnFBc3ZaLTNfU3g3SmxtVlBrQTRB?oc=5",
-     "source": "時事ドットコム",
-     "published": "2026-12-01T18:46:00+09:00"
-    },
-    {
-     "title": "ドイツの自動車部品メーカー日本法人に公取委が勧告",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261201de84509",
-     "source": "NHK 社会",
-     "published": "2026-12-01T18:17:00+09:00"
-    },
-    {
-     "title": "７～９月経常益、１２．０％増 ＡＩ需要拡大で―法人企業統計",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBvVVBmQV9pTXBOcEI1bjktbUwzekU2cF9jU1pBVy1QV1pBVFUwaXNsNEZvUXNBSDktOHRiX2hCQ0lIdHcwalRkbGdPeTlQSlNTX1dwc1lHVmZvUEdnNUZMeFVBNA?oc=5",
-     "source": "時事ドットコム",
-     "published": "2026-12-01T11:29:00+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-10-14T21:52:59.861526+09:00"
-  },
-  {
-   "kw": "北朝鮮",
-   "level": "high",
-   "d24": 8,
-   "baseline": 1.3,
-   "ratio": 6.0,
-   "consecutive": 3,
-   "days": [
-    0,
     2,
     3,
-    1,
-    1,
-    1,
-    8
+    6,
+    2,
+    2,
+    2
    ],
    "latest": [
-    "北朝鮮キム総書記 国賓として中国を訪問 習主席と首脳会談",
-    "https://news.web.nhk/newsweb/na/nd-20261201de84303"
+    "日本通信の格安SIM/eSIMの申込パックが2100円に！　Amazonブラックフライデー　音声＋データ、またはネットだけの4プランから選択できる「NT-ST2-P」が安い",
+    "https://internet.watch.impress.co.jp/docs/shopping/2161062.html"
    ],
    "samples": [
     {
-     "title": "北朝鮮キム総書記 国賓として中国を訪問 習主席と首脳会談",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261201de84303",
-     "source": "NHK 主要",
-     "published": "2026-12-01T19:38:00+09:00"
+     "title": "日本通信の格安SIM/eSIMの申込パックが2100円に！　Amazonブラックフライデー　音声＋データ、またはネットだけの4プランから選択できる「NT-ST2-P」が安い",
+     "url": "https://internet.watch.impress.co.jp/docs/shopping/2161062.html",
+     "source": "INTERNET Watch",
+     "published": "2026-12-02T11:30:00+09:00"
     },
     {
-     "title": "【更新中】北朝鮮・金正恩総書記が訪中 国賓としては初 「中朝の結束アピール」習主席と対米戦略協議か",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBYOUFOaTVicWtrOU1maFN6ZnpKQ25uamo2TWNIaExOSnpGWmoySFdGVnRCZTBDYVJOdVdHcDEwaENldlczSVp3TlFUdFphSVp5X0R3YU0zYkhQWlpxMl8xY0E1cVJHYUo2bGszcXBJMVJ1bDAwdjRWRU1n?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-01T18:46:00+09:00"
+     "title": "異常な予約データの登録で不正アクセスが発覚、「モスのネット注文」で最大10万件漏えいの可能性",
+     "url": "https://scan.netsecurity.ne.jp/article/2026/12/02/56947.html",
+     "source": "ScanNetSecurity",
+     "published": "2026-12-02T08:05:08+09:00"
     },
     {
-     "title": "【速報】北朝鮮の金正恩総書記が列車で北京に到着 「国賓」として中国を訪問",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5CZXR2cjkyYTRpYU9VazNhdWNQbGhxTWlvNERXaW1YNElzTjNVY01INWkxbXlqdWFsMlJwbXFINl9lRzBqamoyVmpoSHlpdE5Wam5wWnlEd05wVGF5Vm13MHg4U1djV2RoSkc2R2ExVlF5UzRKYURPbmxB?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-01T15:24:37+09:00"
+     "title": "ネットで「人間の証明」",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSZ1doQVoxRGsyQnNqbjAxdDkyaFlWYzhDYVV3SmtvWXQ3NEdwLTVZWkNmNnpXYzhnVG9mQjJCT2J3NXNNLXNmMzBIQlhOc1QxRXA0UVNoUm5UMGNFazJza3NDOGk3eUJh?oc=5",
+     "source": "カナロコ",
+     "published": "2026-12-01T18:18:22+09:00"
     }
    ],
    "watch": false,
    "alerted_at": "2026-10-15T18:27:36.449317+09:00"
   },
   {
-   "kw": "トレンド",
+   "kw": "可能",
    "level": "high",
-   "d24": 8,
-   "baseline": 1.5,
-   "ratio": 5.3,
-   "consecutive": 2,
+   "d24": 6,
+   "baseline": 9.3,
+   "ratio": 0.6,
+   "consecutive": 8,
    "days": [
-    2,
-    1,
+    14,
+    14,
+    7,
     4,
-    0,
-    1,
-    1,
-    8
+    10,
+    7,
+    6
    ],
    "latest": [
-    "株式会社HARTi、日経クロストレンド『未来の市場をつくる100社【2027年版】』「エンタメ」分野に選出",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03NEZHaTEwRmcxb1BnZzV0Rm5CN2EyWWJGZF84UUMyYmUycXBBbnpkd3hTMWZCZU5ZV0wyS0dMLTBrT1pyRHhKaGh5RE14OTNwcjZ6Sk9iZk41Z1c4MzR5UDU5c05oTE8w?oc=5"
+    "ラクスルで情報漏えいの可能性 外部サービスに不正アクセス",
+    "https://news.web.nhk/newsweb/na/nd-20261202de85168"
    ],
    "samples": [
     {
-     "title": "株式会社HARTi、日経クロストレンド『未来の市場をつくる100社【2027年版】』「エンタメ」分野に選出",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03NEZHaTEwRmcxb1BnZzV0Rm5CN2EyWWJGZF84UUMyYmUycXBBbnpkd3hTMWZCZU5ZV0wyS0dMLTBrT1pyRHhKaGh5RE14OTNwcjZ6Sk9iZk41Z1c4MzR5UDU5c05oTE8w?oc=5",
-     "source": "ニコニコニュース",
-     "published": "2026-12-01T18:15:28+09:00"
+     "title": "ラクスルで情報漏えいの可能性 外部サービスに不正アクセス",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261202de85168",
+     "source": "NHK 社会",
+     "published": "2026-12-02T18:20:00+09:00"
     },
     {
-     "title": "株式会社TriOrb、日経クロストレンドが選ぶ 「未来の市場をつくる100社【2027年版】」にて 「フィジカルAI（10社）」分野の1社に選出",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NU2czR05oYWdwQUJfWUc0SUNGaUdYeWNMY2UxOE5OeEdSMzFTR1BrRk5CT0ZzbEU0YTlkZDBvSXpfSm1BdjlZSVZqdTRJOWlPLWwwMldQTUY2ZlB2d1BFOHkzS2Z0ZUN2N3c?oc=5",
-     "source": "PR TIMES",
-     "published": "2026-12-01T17:00:01+09:00"
+     "title": "富国生命 契約者の情報漏えい 最大52万人分の可能性",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261202de85174",
+     "source": "NHK 社会",
+     "published": "2026-12-02T18:09:28+09:00"
     },
     {
-     "title": "InsightX、日経クロストレンド「未来の市場をつくる100社【2027年版】」に選出",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPRXRzeXdDUFFlUFpGYkdrdFBrN2N4WHFsRUd2dk9LbFdfR3ZEZFl6NXhGaVdXQXhaYU1mS21wZUVaRElvb1VVRWhYSldGOHQxWkRtSTJrZDJ4cTBlc2huNUNMN1F0cnFEOVgzdHI1VHo1QQ?oc=5",
-     "source": "Infoseek",
-     "published": "2026-12-01T16:45:24+09:00"
+     "title": "「トクリュウ」対策法が成立 通信内容の遠隔把握が可能に",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261202de84939",
+     "source": "NHK 社会",
+     "published": "2026-12-02T18:05:59+09:00"
     }
    ],
    "watch": false,
-   "alerted_at": "2026-12-01T21:14:07.082788+09:00"
+   "alerted_at": "2026-10-13T20:49:50.638112+09:00"
   },
   {
-   "kw": "女性死亡",
+   "kw": "容疑",
    "level": "high",
-   "d24": 8,
-   "baseline": 1.5,
-   "ratio": 5.3,
-   "consecutive": 3,
+   "d24": 5,
+   "baseline": 9.0,
+   "ratio": 0.6,
+   "consecutive": 12,
    "days": [
-    4,
-    0,
+    13,
     3,
-    0,
-    0,
-    2,
-    8
+    10,
+    8,
+    11,
+    9,
+    5
    ],
    "latest": [
-    "千葉 集合住宅で22歳女性死亡 元交際相手を殺人容疑で逮捕",
-    "https://news.web.nhk/newsweb/na/nd-20261201de84688"
+    "部屋に遺体 殺人容疑で26歳女逮捕",
+    "https://news.yahoo.co.jp/pickup/6604802?source=rss"
    ],
    "samples": [
     {
-     "title": "千葉 集合住宅で22歳女性死亡 元交際相手を殺人容疑で逮捕",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261201de84688",
-     "source": "NHK 社会",
-     "published": "2026-12-01T21:02:54+09:00"
-    },
-    {
-     "title": "【速報】千葉市緑区の住宅で20代女性死亡 殺害容疑で36歳の男を逮捕 千葉県警",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KajZuSW92Y0lkUmZkQU9XT3M5dWREM0VwVE9aazk0QTZERkZTcTVQLVJubWMtMVZIeWFia3pqRTNlSjdRNmk1bmdWcEM2WDZ5eUpPbzMyMmtGQkJJZmdhRERUTnNmMTJERENvbGs1QjdxUQ?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-01T19:13:47+09:00"
-    },
-    {
-     "title": "【速報】アパートで20代女性死亡 知人男性を聴取 殺人事件も視野に捜査 千葉",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE10SzFuSGpDQmpoQzM3X2lCaHdLUE14YkIyOXFKQVFIRF81TXhBejl3OEpMbDN2Q3NINnV1VFM3eTFjRjlMWnJ4X2ltUmRxdw?oc=5",
-     "source": "FNNプライムオンライン",
-     "published": "2026-12-01T14:51:00+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-12-01T08:31:49.333055+09:00"
-  },
-  {
-   "kw": "延長",
-   "level": "high",
-   "d24": 6,
-   "baseline": 1.2,
-   "ratio": 5.1,
-   "consecutive": 2,
-   "days": [
-    1,
-    0,
-    4,
-    2,
-    0,
-    0,
-    6
-   ],
-   "latest": [
-    "自民 東京23区の大学定員規制の延長求める提言案",
-    "https://news.web.nhk/newsweb/na/nd-20261201de84630"
-   ],
-   "samples": [
-    {
-     "title": "自民 東京23区の大学定員規制の延長求める提言案",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261201de84630",
-     "source": "NHK 社会",
-     "published": "2026-12-01T19:22:00+09:00"
-    },
-    {
-     "title": "中国、ビザ免除2年延長 関係冷え込みも経済優先か",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE90WjF2OVBUZ1ZsY01pcU5HTDhybUhuaFRLRHBORlQ2RFdjRENFTnV6T29iZjlhcWdsZmpiampDQXNwc3NlOFg4MVk2WQ?oc=5",
-     "source": "47NEWS",
-     "published": "2026-12-01T19:01:00+09:00"
-    },
-    {
-     "title": "中国 日本人のビザ免除を2年延長",
-     "url": "https://news.yahoo.co.jp/pickup/6604706?source=rss",
+     "title": "部屋に遺体 殺人容疑で26歳女逮捕",
+     "url": "https://news.yahoo.co.jp/pickup/6604802?source=rss",
      "source": "Yahoo 主要",
-     "published": "2026-12-01T18:54:12+09:00"
+     "published": "2026-12-02T18:06:10+09:00"
+    },
+    {
+     "title": "通信アプリで他人のクレカ情報提供か　容疑で男子高校生逮捕　約475万件無料公開も",
+     "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003646/",
+     "source": "ITmedia",
+     "published": "2026-12-02T17:20:27+09:00"
+    },
+    {
+     "title": "宮城山中2人の遺体 容疑者の車 合流の翌日以降 山に向かったか",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261202de84737",
+     "source": "NHK 社会",
+     "published": "2026-12-02T04:32:00+09:00"
     }
    ],
    "watch": false,
-   "alerted_at": "2026-10-16T03:30:50.982088+09:00"
+   "alerted_at": "2026-10-14T03:31:38.083820+09:00"
   },
   {
-   "kw": "食品",
+   "kw": "支援",
    "level": "high",
-   "d24": 6,
-   "baseline": 1.2,
-   "ratio": 5.1,
-   "consecutive": 1,
+   "d24": 5,
+   "baseline": 9.2,
+   "ratio": 0.5,
+   "consecutive": 7,
    "days": [
-    0,
-    1,
-    0,
-    2,
-    0,
+    17,
+    14,
+    12,
     4,
-    6
+    3,
+    5,
+    5
    ],
    "latest": [
-    "【12月も値上げの波】「春先にかけて値上げラッシュが続く見通し」 食品に加え県内はバス運賃も 山梨",
-    "https://news.google.com/rss/articles/CBMiV0FVX3lxTE15eE5QamgxUmVkSDdjazFlc01idkFKaFRaSnBwNzhUOURJNmQ3S2pOTTJoaFd0em5aZ1ctX2J4dmt3TVU1UlFiY3RfaklmWnh5bVNheWUySQ?oc=5"
+    "支援金は年27万円超も 財務相示唆",
+    "https://news.yahoo.co.jp/pickup/6604831?source=rss"
    ],
    "samples": [
     {
-     "title": "【12月も値上げの波】「春先にかけて値上げラッシュが続く見通し」 食品に加え県内はバス運賃も 山梨",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE15eE5QamgxUmVkSDdjazFlc01idkFKaFRaSnBwNzhUOURJNmQ3S2pOTTJoaFd0em5aZ1ctX2J4dmt3TVU1UlFiY3RfaklmWnh5bVNheWUySQ?oc=5",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-01T20:30:00+09:00"
+     "title": "支援金は年27万円超も 財務相示唆",
+     "url": "https://news.yahoo.co.jp/pickup/6604831?source=rss",
+     "source": "Yahoo 国内",
+     "published": "2026-12-02T19:55:35+09:00"
     },
     {
-     "title": "味の素、冷凍食品を値上げへ 来年2月から「から揚げ」「ミックスベジタブル」など10商品6〜15％",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxazNDSGNEaFhMSEpZV2YwcDlZekxHcVVCM0xxc0daWVEtS3hUQWxnVGNlUi13eGxIMnBtSVQ2Z3JfOGlIVnZIV0phNDNlU0J0YXptUnE2T05CbmxadmZ1cmp1NTU3SzlWdzlka01zOHdya0Q1ZUZ3MmVhSi1tMFk?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-01T19:13:19+09:00"
+     "title": "財務相 消費税減税法案 支援金対象外の人への支援あり方検討",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261202de85235",
+     "source": "NHK 政治",
+     "published": "2026-12-02T18:43:10+09:00"
     },
     {
-     "title": "味の素冷凍食品 「から揚げ」商品など値上げ",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JaEtlczd4R1E5ZjBWZWxlUk5vWmxSZUllSFZvX2tnaWFNbVJ0TlBFVERIZG9mR3J2eEVIaVhVamhJZzZxaG05alllVUQ4VHBLVnExTG1SU2hXcllWaTQzMlNaSEoyam9TdkN0SzNYRnowQQ?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-01T17:44:14+09:00"
+     "title": "支援金概要 “支給対象は勤労者の半数以上になるよう検討”",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261202de85056",
+     "source": "NHK 政治",
+     "published": "2026-12-02T16:22:00+09:00"
     }
    ],
    "watch": false,
-   "alerted_at": "2026-11-03T18:51:48.019649+09:00"
+   "alerted_at": "2026-10-13T20:49:50.638112+09:00"
   },
   {
-   "kw": "中国訪問",
+   "kw": "被害",
    "level": "high",
    "d24": 4,
-   "baseline": 0.8,
-   "ratio": 4.8,
-   "consecutive": 3,
+   "baseline": 8.2,
+   "ratio": 0.5,
+   "consecutive": 11,
    "days": [
-    0,
-    0,
-    0,
+    7,
+    14,
+    10,
     3,
-    0,
-    2,
+    8,
+    7,
     4
    ],
    "latest": [
-    "北朝鮮・金正恩総書記が初の“国賓”として中国訪問へ なぜ今？国境の町は“厳戒態勢” ホテルの宿泊停止も【news23】",
-    "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBydGFHOGxHcFFHTkMwcFU3T0hXZGVXLXkyXy1sX0pRODJYX1ZCSEVZeVc1LVpLbWRuYUdFZkVpM0tiU1RObWtiajZHNmxxcEtyM3ozaGJjcw?oc=5"
+    "広島のかき味わう催し4つ中止へ 養殖かきの大量死の被害で",
+    "https://news.web.nhk/newsweb/na/nd-20261202de85274"
    ],
    "samples": [
     {
-     "title": "北朝鮮・金正恩総書記が初の“国賓”として中国訪問へ なぜ今？国境の町は“厳戒態勢” ホテルの宿泊停止も【news23】",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBydGFHOGxHcFFHTkMwcFU3T0hXZGVXLXkyXy1sX0pRODJYX1ZCSEVZeVc1LVpLbWRuYUdFZkVpM0tiU1RObWtiajZHNmxxcEtyM3ozaGJjcw?oc=5",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-01T07:12:24+09:00"
+     "title": "広島のかき味わう催し4つ中止へ 養殖かきの大量死の被害で",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261202de85274",
+     "source": "NHK 社会",
+     "published": "2026-12-02T19:50:01+09:00"
     },
     {
-     "title": "【速報】金正恩総書記が特別列車で平壌を出発 中国訪問へ 北朝鮮メディアが報道",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBmdk1qYkVTeGF1RzdjeG1ZZHBNRGVZTENkY1Z4c2UwZVVUM2haMGVIYkcxdVZkMTlpS0ZvUDNYU1F6bVJocEdFdmIxbndhUQ?oc=5",
-     "source": "FNNプライムオンライン",
-     "published": "2026-12-01T06:35:00+09:00"
+     "title": "全国の警察に「サイバー被害110番」　企業向け通報窓口、専門人材が受け付け",
+     "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003615/",
+     "source": "ITmedia",
+     "published": "2026-12-02T08:50:01+09:00"
     },
     {
-     "title": "北朝鮮・金正恩総書記が中国訪問へ きょう現地入りか 習近平国家主席との歓迎式典・会談・晩さん会を予定",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB5M0tGUm9xWDU4eWZvY1g3SlZqdmI4Q0x6WE5OTjhhQUpfZUltTnFzQXBRNG8tMi1CUTR4aXhWWXhpT3ZUZExYM1RITmNqNDlENnhfZ0Y1VQ?oc=5",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-01T06:15:38+09:00"
+     "title": "全国の都道府県警察に、法人からのサイバー攻撃被害通報を受け付ける「サイバー被害110番」開設",
+     "url": "https://internet.watch.impress.co.jp/docs/news/2160954.html",
+     "source": "INTERNET Watch",
+     "published": "2026-12-02T06:30:00+09:00"
     }
    ],
    "watch": false,
-   "alerted_at": "2026-12-01T08:31:49.333055+09:00"
+   "alerted_at": "2026-10-13T20:49:50.638112+09:00"
   },
   {
-   "kw": "未来",
-   "level": "high",
-   "d24": 9,
-   "baseline": 2.0,
-   "ratio": 4.5,
-   "consecutive": 5,
-   "days": [
-    1,
-    3,
-    2,
-    1,
-    0,
-    5,
-    9
-   ],
-   "latest": [
-    "未来の市場をつくる100社【2027年版】",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NTERQd2plRWpLMWJPUVY3LWlEdnl4MnV2MlNEbjhRR0F1bTRWb1V5OXI3cEpjZkZYM1NJV1JmZi11a3Myczg5RFRUUjJ2QUhTOWx0TzM4cVRwcGhMMHc?oc=5"
-   ],
-   "samples": [
-    {
-     "title": "未来の市場をつくる100社【2027年版】",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NTERQd2plRWpLMWJPUVY3LWlEdnl4MnV2MlNEbjhRR0F1bTRWb1V5OXI3cEpjZkZYM1NJV1JmZi11a3Myczg5RFRUUjJ2QUhTOWx0TzM4cVRwcGhMMHc?oc=5",
-     "source": "日経クロストレンド",
-     "published": "2026-12-01T18:21:23+09:00"
-    },
-    {
-     "title": "株式会社HARTi、日経クロストレンド『未来の市場をつくる100社【2027年版】』「エンタメ」分野に選出",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03NEZHaTEwRmcxb1BnZzV0Rm5CN2EyWWJGZF84UUMyYmUycXBBbnpkd3hTMWZCZU5ZV0wyS0dMLTBrT1pyRHhKaGh5RE14OTNwcjZ6Sk9iZk41Z1c4MzR5UDU5c05oTE8w?oc=5",
-     "source": "ニコニコニュース",
-     "published": "2026-12-01T18:15:28+09:00"
-    },
-    {
-     "title": "株式会社TriOrb、日経クロストレンドが選ぶ 「未来の市場をつくる100社【2027年版】」にて 「フィジカルAI（10社）」分野の1社に選出",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NU2czR05oYWdwQUJfWUc0SUNGaUdYeWNMY2UxOE5OeEdSMzFTR1BrRk5CT0ZzbEU0YTlkZDBvSXpfSm1BdjlZSVZqdTRJOWlPLWwwMldQTUY2ZlB2d1BFOHkzS2Z0ZUN2N3c?oc=5",
-     "source": "PR TIMES",
-     "published": "2026-12-01T17:00:01+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-10-16T13:32:27.978914+09:00"
-  },
-  {
-   "kw": "秋田",
-   "level": "high",
-   "d24": 7,
-   "baseline": 1.7,
-   "ratio": 4.2,
-   "consecutive": 2,
-   "days": [
-    3,
-    1,
-    1,
-    4,
-    0,
-    1,
-    7
-   ],
-   "latest": [
-    "関東から西で20℃超え続出 12月としては記録的な暖かさ 秋田、山形は最高気温を更新",
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE9MbkpnM3g5ZlN0a2tBempWZ2JkZ1FpeG1ZTzFuazhjZDh4N2hGcDB5THI3ME94OVBXZ1lXT2xpRXlhcWRGWFJXX05VdVhrcDMtTDdzMGZ1T2l3ZkVuNTlBYi1oRzhpdW1VNmNOMUFzV1NiUQ?oc=5"
-   ],
-   "samples": [
-    {
-     "title": "関東から西で20℃超え続出 12月としては記録的な暖かさ 秋田、山形は最高気温を更新",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9MbkpnM3g5ZlN0a2tBempWZ2JkZ1FpeG1ZTzFuazhjZDh4N2hGcDB5THI3ME94OVBXZ1lXT2xpRXlhcWRGWFJXX05VdVhrcDMtTDdzMGZ1T2l3ZkVuNTlBYi1oRzhpdW1VNmNOMUFzV1NiUQ?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-01T19:18:16+09:00"
-    },
-    {
-     "title": "秋田県、外部技術と県内産学官つなぐ 8日に交流会",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KRDJ3YjZtblhkVVRJZ19vQ19GNEpLYkh0QTd6TmtTVUJlejBMTklFZGxObjFGWmpDc1VPZjd2SW5YLXVrZXN3VXctLWp3dUU3Y3AzZHVMSkFJQ2dtMGpkbGRVNFZqb0Jsd2RBbg?oc=5",
-     "source": "日本経済新聞",
-     "published": "2026-12-01T15:20:00+09:00"
-    },
-    {
-     "title": "【 工藤静香 】 夫・木村拓哉のツアーグッズ「SEE YOU THERE」ニット帽コーデを披露 秋田ディナーショー前日の様子を報告",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9LX2lOc0VpLW4yUF9HU3RVSzhpS3ZwU2R2QlFndE9fNmNsQlVBeWJhUENHbXNRclZObGpRVWZLV1oxVEdCS2FXQXUzdmNKTk1pY1hiQ2puaw?oc=5",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-01T14:11:00+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-10-17T23:04:35.653733+09:00"
-  },
-  {
-   "kw": "選出",
-   "level": "high",
-   "d24": 6,
-   "baseline": 1.5,
-   "ratio": 4.0,
-   "consecutive": 1,
-   "days": [
-    3,
-    4,
-    1,
-    1,
-    0,
-    0,
-    6
-   ],
-   "latest": [
-    "「2027年行くべき世界の旅行先」に新潟県 アメリカ有力旅行専門誌2紙が選出 理由に里山の懐かしさ 日本酒の魅力",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WRFBZOFpjNVJlY3BNOHVLcnRVbDF4R25XakRaaHdaN25kSXFQWDdKN3VxcFRiYmctMWw5eW5MX2RlNjJaaFF2aURORVBZWTM3ajZpc3RnSU5iLVo1WF92QXg1M2o3ZkRRdFl3ZjRQZ0kxT1RtVE1KVldBTGpNckE?oc=5"
-   ],
-   "samples": [
-    {
-     "title": "「2027年行くべき世界の旅行先」に新潟県 アメリカ有力旅行専門誌2紙が選出 理由に里山の懐かしさ 日本酒の魅力",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WRFBZOFpjNVJlY3BNOHVLcnRVbDF4R25XakRaaHdaN25kSXFQWDdKN3VxcFRiYmctMWw5eW5MX2RlNjJaaFF2aURORVBZWTM3ajZpc3RnSU5iLVo1WF92QXg1M2o3ZkRRdFl3ZjRQZ0kxT1RtVE1KVldBTGpNckE?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-01T20:26:18+09:00"
-    },
-    {
-     "title": "株式会社HARTi、日経クロストレンド『未来の市場をつくる100社【2027年版】』「エンタメ」分野に選出",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03NEZHaTEwRmcxb1BnZzV0Rm5CN2EyWWJGZF84UUMyYmUycXBBbnpkd3hTMWZCZU5ZV0wyS0dMLTBrT1pyRHhKaGh5RE14OTNwcjZ6Sk9iZk41Z1c4MzR5UDU5c05oTE8w?oc=5",
-     "source": "ニコニコニュース",
-     "published": "2026-12-01T18:15:28+09:00"
-    },
-    {
-     "title": "株式会社TriOrb、日経クロストレンドが選ぶ 「未来の市場をつくる100社【2027年版】」にて 「フィジカルAI（10社）」分野の1社に選出",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NU2czR05oYWdwQUJfWUc0SUNGaUdYeWNMY2UxOE5OeEdSMzFTR1BrRk5CT0ZzbEU0YTlkZDBvSXpfSm1BdjlZSVZqdTRJOWlPLWwwMldQTUY2ZlB2d1BFOHkzS2Z0ZUN2N3c?oc=5",
-     "source": "PR TIMES",
-     "published": "2026-12-01T17:00:01+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-10-26T14:09:09.940122+09:00"
-  },
-  {
-   "kw": "山形",
-   "level": "high",
-   "d24": 6,
-   "baseline": 2.0,
-   "ratio": 3.0,
-   "consecutive": 6,
-   "days": [
-    0,
-    0,
-    1,
-    2,
-    5,
-    4,
-    6
-   ],
-   "latest": [
-    "関東から西で20℃超え続出 12月としては記録的な暖かさ 秋田、山形は最高気温を更新",
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE9MbkpnM3g5ZlN0a2tBempWZ2JkZ1FpeG1ZTzFuazhjZDh4N2hGcDB5THI3ME94OVBXZ1lXT2xpRXlhcWRGWFJXX05VdVhrcDMtTDdzMGZ1T2l3ZkVuNTlBYi1oRzhpdW1VNmNOMUFzV1NiUQ?oc=5"
-   ],
-   "samples": [
-    {
-     "title": "関東から西で20℃超え続出 12月としては記録的な暖かさ 秋田、山形は最高気温を更新",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9MbkpnM3g5ZlN0a2tBempWZ2JkZ1FpeG1ZTzFuazhjZDh4N2hGcDB5THI3ME94OVBXZ1lXT2xpRXlhcWRGWFJXX05VdVhrcDMtTDdzMGZ1T2l3ZkVuNTlBYi1oRzhpdW1VNmNOMUFzV1NiUQ?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-01T19:18:16+09:00"
-    },
-    {
-     "title": "今年は暖冬？それによるリスクは？毎年相次ぐ雪害事故…命を守るために何ができるのか 今シーズンの傾向や起こり得る危険を専門家に聞く（山形）",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5WSkxrT3dkTklWZ0FCdkFZanoweU01ei1rV3lWYTBfOWhMWWRIZ1BnMnhobjIyOFJveTRBRExrdlJQMVFYNXBfcDRHTko0dVFZdXl0d0tSSQ?oc=5",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-01T19:11:00+09:00"
-    },
-    {
-     "title": "“幻の天保そば”がつなぐ山形県と福島県大熊町の絆 打ち立てのそばを味わう交流会「今年は特におかわりが多かった」（山形）",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9pSHBwSlBBc3BxYmppQUl4OW5mdXp4OGI1YWpDR25mNjhWeTZERUdnVjRvTjRwTU9nTVJQdFNwMXRaMGpWbjRQdU92V0YzcnFmNnpqQ0dNQmxWS21IcWk5dUFmSzk?oc=5",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-01T18:46:00+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-10-15T23:20:58.411186+09:00"
-  },
-  {
-   "kw": "公判",
+   "kw": "防衛",
    "level": "high",
    "d24": 3,
-   "baseline": 1.2,
-   "ratio": 2.6,
-   "consecutive": 2,
+   "baseline": 5.8,
+   "ratio": 0.5,
+   "consecutive": 8,
    "days": [
-    1,
-    1,
-    1,
-    1,
-    0,
+    6,
+    9,
     3,
+    3,
+    12,
+    2,
     3
    ],
    "latest": [
-    "赤坂ライブハウス前で女性刺傷 陸自の男が初公判で起訴内容認める（FNNプライムオンライン（フジテレビ系））",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Za09ZWXYwczhvVTlHN25ZUUpPM0YyY0M4T3pSdHZ4SUczWERkVjBZSEdDenFOV3Z3dnpSb3dreXFqS185LUJ1S3Mtd013THZYU3ZxOC1fX0FJMllZcE9SSS1jblVnRkFIZGpPWnlQVi1kbnlNSVFlTldka3RWbms?oc=5"
+    "維新 藤田共同代表“防衛費財源 増税頼らず行財政改革で捻出”",
+    "https://news.web.nhk/newsweb/na/nd-20261202de85149"
    ],
    "samples": [
     {
-     "title": "赤坂ライブハウス前で女性刺傷 陸自の男が初公判で起訴内容認める（FNNプライムオンライン（フジテレビ系））",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Za09ZWXYwczhvVTlHN25ZUUpPM0YyY0M4T3pSdHZ4SUczWERkVjBZSEdDenFOV3Z3dnpSb3dreXFqS185LUJ1S3Mtd013THZYU3ZxOC1fX0FJMllZcE9SSS1jblVnRkFIZGpPWnlQVi1kbnlNSVFlTldka3RWbms?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-01T06:37:19+09:00"
+     "title": "維新 藤田共同代表“防衛費財源 増税頼らず行財政改革で捻出”",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261202de85149",
+     "source": "NHK 政治",
+     "published": "2026-12-02T17:37:03+09:00"
     },
     {
-     "title": "ICC初公判で比・ドゥテルテ前大統領が無罪主張 「麻薬戦争」で少なくとも84人殺害",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5fWjlQRy11SnNzUWVEdTlocFlta2ZMZUZhU2pLcE1qbGRZQ1dhY3JVVklGcVViSC1KYTFzRHNPQy1ZYlVZQWlfclZ3clVuMERqb2hxZTh5YWd3U2tfdzU3RjRoMno1MW9JM3V2VGRWbnFheXhaSHhQanRn?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-01T03:20:30+09:00"
+     "title": "関文科相 ことしのパーティー2回に防衛省や経産省の職員が参加",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261202de84912",
+     "source": "NHK 政治",
+     "published": "2026-12-02T17:28:00+09:00"
     },
     {
-     "title": "フィリピン・ドゥテルテ前大統領が無罪主張 「麻薬戦争」めぐる人道に対する罪 ICC初公判",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1UZUNSMDBDQUh4MzY0Q2xYQTlLdzlvemNNTndKZW56TURQTS1oSHJFS2JaYVplYm51RXpxc3I3LUtUU245S3M3Ylg1SzVFZw?oc=5",
-     "source": "FNNプライムオンライン",
-     "published": "2026-12-01T02:43:00+09:00"
+     "title": "防衛費 関連経費あわせて2031年度GDP比3％程度に 調整続く",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261202de84738",
+     "source": "NHK 政治",
+     "published": "2026-12-02T12:16:55+09:00"
     }
    ],
    "watch": false,
-   "alerted_at": "2026-11-11T12:03:46.876033+09:00"
+   "alerted_at": "2026-10-14T16:08:34.892553+09:00"
   },
   {
-   "kw": "宮城",
+   "kw": "利用",
    "level": "high",
-   "d24": 15,
-   "baseline": 7.5,
-   "ratio": 2.0,
-   "consecutive": 15,
+   "d24": 3,
+   "baseline": 6.7,
+   "ratio": 0.4,
+   "consecutive": 10,
    "days": [
-    3,
-    4,
-    3,
-    15,
-    11,
-    9,
-    15
-   ],
-   "latest": [
-    "【宮城県】12/2の天気予報（FNNプライムオンライン（フジテレビ系））",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE8ySmNsVGhzblpVcXUxaGZ0dGFpWkJjYmNGQmc5dzVTdUMweXJQblU0bEF5d053OUhFSV9KS3FWd1M0SFZWV2tfNkJuYnVPM2l0am41czZKSlIyYXFKMGFmWlJnZ1NQYzRYVTR2amtiX0hUS1dNZUxFYlZhTEtmXzQ?oc=5"
-   ],
-   "samples": [
-    {
-     "title": "【宮城県】12/2の天気予報（FNNプライムオンライン（フジテレビ系））",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8ySmNsVGhzblpVcXUxaGZ0dGFpWkJjYmNGQmc5dzVTdUMweXJQblU0bEF5d053OUhFSV9KS3FWd1M0SFZWV2tfNkJuYnVPM2l0am41czZKSlIyYXFKMGFmWlJnZ1NQYzRYVTR2amtiX0hUS1dNZUxFYlZhTEtmXzQ?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-01T19:30:40+09:00"
-    },
-    {
-     "title": "宮城 山中に2人の遺体 身元不明の女性 所持品見つからず",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261201de84545",
-     "source": "NHK 社会",
-     "published": "2026-12-01T18:40:17+09:00"
-    },
-    {
-     "title": "元上司が語る容疑者の人物像 高1女子生徒と“若い女性”と判明 宮城・山中2人の遺体",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5VbXc5clltNjV6Y1ZiVDdtaXpYZS1VQXZkRWRVbVkzd1ZEWmFwOFlIaGxpbzFkcHRjMmZCaHFkT0t1N04ycEdGRUxMWTNEM3E1T2lFWFY0NmFVWjlXeUJ6dE4xZUpnWUJNNXNNdnpDNnZSdw?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-01T15:12:00+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-10-15T02:47:55.885068+09:00"
-  },
-  {
-   "kw": "山中",
-   "level": "high",
-   "d24": 9,
-   "baseline": 4.7,
-   "ratio": 1.9,
-   "consecutive": 6,
-   "days": [
-    0,
-    0,
-    0,
-    13,
     7,
-    8,
-    9
+    10,
+    6,
+    2,
+    9,
+    6,
+    3
    ],
    "latest": [
-    "宮城 山中に2人の遺体 身元不明の女性 所持品見つからず",
-    "https://news.web.nhk/newsweb/na/nd-20261201de84545"
+    "Amazon、1.1兆パラメータのオープンウェイトモデル「Ergo」公開　商用利用可、コーディングやAIエージェント向け",
+    "https://www.itmedia.co.jp/news/article/2612/02/2000003627/"
    ],
    "samples": [
     {
-     "title": "宮城 山中に2人の遺体 身元不明の女性 所持品見つからず",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261201de84545",
-     "source": "NHK 社会",
-     "published": "2026-12-01T18:40:17+09:00"
+     "title": "Amazon、1.1兆パラメータのオープンウェイトモデル「Ergo」公開　商用利用可、コーディングやAIエージェント向け",
+     "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003627/",
+     "source": "ITmedia",
+     "published": "2026-12-02T11:40:52+09:00"
     },
     {
-     "title": "元上司が語る容疑者の人物像 高1女子生徒と“若い女性”と判明 宮城・山中2人の遺体",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5VbXc5clltNjV6Y1ZiVDdtaXpYZS1VQXZkRWRVbVkzd1ZEWmFwOFlIaGxpbzFkcHRjMmZCaHFkT0t1N04ycEdGRUxMWTNEM3E1T2lFWFY0NmFVWjlXeUJ6dE4xZUpnWUJNNXNNdnpDNnZSdw?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-01T15:12:00+09:00"
+     "title": "エポスカード利用者の個人情報が漏えい ～ 丸井グループが利用するマーケティング支援ツール「KARTE」に不正アクセス",
+     "url": "https://scan.netsecurity.ne.jp/article/2026/12/02/56945.html",
+     "source": "ScanNetSecurity",
+     "published": "2026-12-02T08:05:02+09:00"
     },
     {
-     "title": "宮城山中2人の遺体 女子高校生のスマホ 電源途中で切られたか",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261201de84211",
-     "source": "NHK 社会",
-     "published": "2026-12-01T12:11:00+09:00"
+     "title": "ベビーシッターなど利用 最大年間10万円減税案 来年度税制改正",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261201de84669",
+     "source": "NHK 主要",
+     "published": "2026-12-01T20:23:18+09:00"
     }
    ],
    "watch": false,
-   "alerted_at": "2026-10-19T02:51:35.960339+09:00"
+   "alerted_at": "2026-10-13T20:49:50.638112+09:00"
+  },
+  {
+   "kw": "投資",
+   "level": "high",
+   "d24": 2,
+   "baseline": 5.3,
+   "ratio": 0.4,
+   "consecutive": 9,
+   "days": [
+    11,
+    7,
+    1,
+    3,
+    5,
+    5,
+    2
+   ],
+   "latest": [
+    "“投資の神様”バフェット氏 死去 96歳 国内外から追悼",
+    "https://news.web.nhk/newsweb/na/nd-20261202de84773"
+   ],
+   "samples": [
+    {
+     "title": "“投資の神様”バフェット氏 死去 96歳 国内外から追悼",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261202de84773",
+     "source": "NHK 経済",
+     "published": "2026-12-02T19:45:36+09:00"
+    },
+    {
+     "title": "「投資の神様」バフェット氏死去",
+     "url": "https://news.yahoo.co.jp/pickup/6604747?source=rss",
+     "source": "Yahoo 経済",
+     "published": "2026-12-02T08:25:42+09:00"
+    },
+    {
+     "title": "福井銀行とステイウェイが業務提携 企業の成長投資に補助金活用促す",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LcG1FeS02NVRlT29EUUVacm1aMmx5QnpFRXlKVnRTcmpsdzdSZ1NnM1B6NHRzWXU3NDYyTmRSVVFWSDM4SHRiSnVGSnBYMjh3ZGhpeWthOFc2VkpEeDN0c2J0SHNKU2NUSnhvLQ?oc=5",
+     "source": "日本経済新聞",
+     "published": "2026-12-01T19:30:00+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-10-15T06:19:34.937122+09:00"
+  },
+  {
+   "kw": "AI",
+   "level": "high",
+   "d24": 8,
+   "baseline": 25.0,
+   "ratio": 0.3,
+   "consecutive": 49,
+   "days": [
+    24,
+    33,
+    30,
+    8,
+    31,
+    24,
+    8
+   ],
+   "latest": [
+    "AWSからAIネイティブなオフィススイート　「Quick Docs」「Quick Sheets」「Quick Slides」提供へ",
+    "https://www.itmedia.co.jp/news/article/2612/02/2000003640/"
+   ],
+   "samples": [
+    {
+     "title": "AWSからAIネイティブなオフィススイート　「Quick Docs」「Quick Sheets」「Quick Slides」提供へ",
+     "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003640/",
+     "source": "ITmedia",
+     "published": "2026-12-02T15:21:43+09:00"
+    },
+    {
+     "title": "Google、AI検索からのクリック数やクリック率を「Search Console」で確認可能に",
+     "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003635/",
+     "source": "ITmedia",
+     "published": "2026-12-02T14:32:51+09:00"
+    },
+    {
+     "title": "AI生成の“修正パッチ”、4回に3回は「欠陥あり」　1PasswordがChatGPT＆Claudeで6080件検証",
+     "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003599/",
+     "source": "ITmedia",
+     "published": "2026-12-02T12:00:00+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-10-13T20:49:50.638112+09:00"
+  },
+  {
+   "kw": "遺体",
+   "level": "high",
+   "d24": 3,
+   "baseline": 11.8,
+   "ratio": 0.3,
+   "consecutive": 13,
+   "days": [
+    8,
+    2,
+    18,
+    16,
+    14,
+    13,
+    3
+   ],
+   "latest": [
+    "部屋に遺体 殺人容疑で26歳女逮捕",
+    "https://news.yahoo.co.jp/pickup/6604802?source=rss"
+   ],
+   "samples": [
+    {
+     "title": "部屋に遺体 殺人容疑で26歳女逮捕",
+     "url": "https://news.yahoo.co.jp/pickup/6604802?source=rss",
+     "source": "Yahoo 主要",
+     "published": "2026-12-02T18:06:10+09:00"
+    },
+    {
+     "title": "宮城山中に女性2人遺体 女子高校生のスマホ見つからず 処分か",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261202de84897",
+     "source": "NHK 社会",
+     "published": "2026-12-02T13:45:15+09:00"
+    },
+    {
+     "title": "宮城山中2人の遺体 容疑者の車 合流の翌日以降 山に向かったか",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261202de84737",
+     "source": "NHK 社会",
+     "published": "2026-12-02T04:32:00+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-10-21T20:15:22.457768+09:00"
+  },
+  {
+   "kw": "動画",
+   "level": "high",
+   "d24": 2,
+   "baseline": 5.8,
+   "ratio": 0.3,
+   "consecutive": 8,
+   "days": [
+    9,
+    4,
+    9,
+    6,
+    5,
+    2,
+    2
+   ],
+   "latest": [
+    "【動画】Pickup NEWS（12月2日）",
+    "https://news.web.nhk/newsweb/na/nd-20261201de84650"
+   ],
+   "samples": [
+    {
+     "title": "【動画】Pickup NEWS（12月2日）",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261201de84650",
+     "source": "NHK 社会",
+     "published": "2026-12-02T14:12:36+09:00"
+    },
+    {
+     "title": "【りくりゅう・木原龍一さん】幼少期“そっくり璃来”がお気に入り＜芸能動画＞",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmdGsxN3RmVWZHeTh6cFdtZmFQSWJUR3Nvc3FjMU0xNGxLdkFIekNtQkJVTGlpMTdQQjlRcDVlZHNZTXkxdXB4ZkdRdUd4dkhzbHpsS0RNdFRxNmRzaWdGWUhxLXR5ZnNZTDZWSE5RbW4?oc=5",
+     "source": "テレ朝NEWS",
+     "published": "2026-12-01T20:17:21+09:00"
+    },
+    {
+     "title": "【動画】Pickup NEWS（12月1日）",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261130de83924",
+     "source": "NHK 社会",
+     "published": "2026-12-01T07:03:44+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-10-13T20:49:50.638112+09:00"
+  },
+  {
+   "kw": "公開",
+   "level": "high",
+   "d24": 3,
+   "baseline": 13.5,
+   "ratio": 0.2,
+   "consecutive": 7,
+   "days": [
+    12,
+    25,
+    15,
+    6,
+    15,
+    8,
+    3
+   ],
+   "latest": [
+    "通信アプリで他人のクレカ情報提供か　容疑で男子高校生逮捕　約475万件無料公開も",
+    "https://www.itmedia.co.jp/news/article/2612/02/2000003646/"
+   ],
+   "samples": [
+    {
+     "title": "通信アプリで他人のクレカ情報提供か　容疑で男子高校生逮捕　約475万件無料公開も",
+     "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003646/",
+     "source": "ITmedia",
+     "published": "2026-12-02T17:20:27+09:00"
+    },
+    {
+     "title": "Amazon、1.1兆パラメータのオープンウェイトモデル「Ergo」公開　商用利用可、コーディングやAIエージェント向け",
+     "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003627/",
+     "source": "ITmedia",
+     "published": "2026-12-02T11:40:52+09:00"
+    },
+    {
+     "title": "AWS、AIエージェントのルール違反を自動推論で防ぐ「AWS Greenlight」をプレビュー公開",
+     "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003614/",
+     "source": "ITmedia",
+     "published": "2026-12-02T08:43:53+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-10-14T03:31:38.083820+09:00"
   },
   {
    "kw": "千葉",
    "level": "high",
-   "d24": 12,
-   "baseline": 6.8,
-   "ratio": 1.8,
-   "consecutive": 13,
+   "d24": 2,
+   "baseline": 8.2,
+   "ratio": 0.2,
+   "consecutive": 14,
    "days": [
-    3,
-    5,
-    7,
-    8,
-    12,
+    4,
     6,
-    12
+    10,
+    11,
+    7,
+    11,
+    2
    ],
    "latest": [
-    "千葉 集合住宅で22歳女性死亡 元交際相手を殺人容疑で逮捕",
-    "https://news.web.nhk/newsweb/na/nd-20261201de84688"
+    "千葉 女性殺害 元交際相手に警察が女性に連絡しないよう指導",
+    "https://news.web.nhk/newsweb/na/nd-20261202de84908"
    ],
    "samples": [
+    {
+     "title": "千葉 女性殺害 元交際相手に警察が女性に連絡しないよう指導",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261202de84908",
+     "source": "NHK 社会",
+     "published": "2026-12-02T12:19:00+09:00"
+    },
     {
      "title": "千葉 集合住宅で22歳女性死亡 元交際相手を殺人容疑で逮捕",
      "url": "https://news.web.nhk/newsweb/na/nd-20261201de84688",
@@ -1238,6 +685,43 @@
      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBrNkMtTG1RUnZpemk1MTdvQnhHTmRoSklyTWU3dmNOeE45WU5vTkU1LW9tTzdhbjcybHZqMWJHd2FIN2cwZW5PMVB0bHphT2Z0MFhRV0FBYw?oc=5",
      "source": "TBS NEWS DIG",
      "published": "2026-12-01T19:43:21+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-10-13T20:49:50.638112+09:00"
+  },
+  {
+   "kw": "疑い",
+   "level": "high",
+   "d24": 2,
+   "baseline": 9.5,
+   "ratio": 0.2,
+   "consecutive": 17,
+   "days": [
+    14,
+    12,
+    8,
+    7,
+    8,
+    8,
+    2
+   ],
+   "latest": [
+    "作業員2人はねた疑い 運転手逮捕",
+    "https://news.yahoo.co.jp/pickup/6604810?source=rss"
+   ],
+   "samples": [
+    {
+     "title": "作業員2人はねた疑い 運転手逮捕",
+     "url": "https://news.yahoo.co.jp/pickup/6604810?source=rss",
+     "source": "Yahoo 主要",
+     "published": "2026-12-02T17:56:03+09:00"
+    },
+    {
+     "title": "容疑者は現役警察官 拳銃窃盗疑いで逮捕「それでも私はやってない」 自宅から拳銃と実弾押収も否認",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nNEROV2NBSm5kaUg0SDhoMWJyX01kSmFMQW84RndDdTg1S1dwSldmbmNYbFhtVURucGh1YjBKT2hDLWZiaTF0LWxKU3BQaFltd3hQY3FacUU5dGU0VUFXcEd0eHlBWlV0cHBrYnhGVmdhNlI0NmdaclZkdTJqUFE?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-01T20:17:19+09:00"
     },
     {
      "title": "20代女性殺害疑いで男を逮捕 千葉",
@@ -1247,490 +731,2247 @@
     }
    ],
    "watch": false,
-   "alerted_at": "2026-10-13T20:49:50.638112+09:00"
-  },
-  {
-   "kw": "活動",
-   "level": "high",
-   "d24": 8,
-   "baseline": 4.3,
-   "ratio": 1.8,
-   "consecutive": 7,
-   "days": [
-    6,
-    7,
-    4,
-    4,
-    1,
-    4,
-    8
-   ],
-   "latest": [
-    "福島から埼玉の中学校へ片道約3時間…週末ごとに通う65歳・剣道七段の地域指導員 部活動改革で初心者ばかりの剣道部が急成長（FNNプライムオンライン）",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IeGt5Vkx6WVkwQUMyazVRbXlrZ0U3eUNGVUtqSF85M1YxcW96dUNidlRCbFNnZktNeThiMVFfSTNhdk1EcE9kQ01ZQ2FTeUJrdjVjRjBfeHk3RkNGRDdpTnlZYS1Eend4S1pBekI0a2xCMzk0WFBWMEV1eGduTlE?oc=5"
-   ],
-   "samples": [
-    {
-     "title": "福島から埼玉の中学校へ片道約3時間…週末ごとに通う65歳・剣道七段の地域指導員 部活動改革で初心者ばかりの剣道部が急成長（FNNプライムオンライン）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IeGt5Vkx6WVkwQUMyazVRbXlrZ0U3eUNGVUtqSF85M1YxcW96dUNidlRCbFNnZktNeThiMVFfSTNhdk1EcE9kQ01ZQ2FTeUJrdjVjRjBfeHk3RkNGRDdpTnlZYS1Eend4S1pBekI0a2xCMzk0WFBWMEV1eGduTlE?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-01T19:41:23+09:00"
-    },
-    {
-     "title": "パナソニック、「日経健康経営・ロンジェビティEXPO 2026」に出展 ～体調ナビゲーションサービス「RizMo（リズモ）」で、働く女性の健康支援と企業の健康経営を提案～ | 展示会・ショウルーム | イベント・スポンサー活動 | トピックス",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44c0hsbjVqd2lBZnp1WkRyVXVtdFkwOVpRZVZZUDRZX1lydFFmSVhaMFB6WmY4ckFaWERpWkhRVzg4SDJjM2VnY2lFV3Bsb29CQmgxOUhB?oc=5",
-     "source": "Panasonic Newsroom Global",
-     "published": "2026-12-01T19:15:41+09:00"
-    },
-    {
-     "title": "愛子さま25歳 活動の幅広げた1年",
-     "url": "https://news.yahoo.co.jp/pickup/6604624?source=rss",
-     "source": "Yahoo 国内",
-     "published": "2026-12-01T06:46:56+09:00"
-    }
-   ],
-   "watch": false,
    "alerted_at": "2026-10-14T03:31:38.083820+09:00"
   },
   {
-   "kw": "開催",
-   "level": "high",
-   "d24": 12,
-   "baseline": 7.0,
-   "ratio": 1.7,
-   "consecutive": 6,
-   "days": [
-    9,
-    3,
-    7,
-    4,
-    8,
-    11,
-    12
-   ],
-   "latest": [
-    "ハウステンボス 16年ぶり刷新のイルミネーション「ザ・スターライト・ミリオン」開催中 点灯の瞬間を現地から中継",
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aako3TVBWaG1aOHd1UXNzSzNHRWtGd1dpM2JJaGpKV2pxOEg3TGJETDJVaC0tUUlJcl9aNXE2OTNBN2F3MmE3OEtsOEJLTTI1ZWNOWTRhRmFSQ04ySHpNUm85UHQ?oc=5"
-   ],
-   "samples": [
-    {
-     "title": "ハウステンボス 16年ぶり刷新のイルミネーション「ザ・スターライト・ミリオン」開催中 点灯の瞬間を現地から中継",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aako3TVBWaG1aOHd1UXNzSzNHRWtGd1dpM2JJaGpKV2pxOEg3TGJETDJVaC0tUUlJcl9aNXE2OTNBN2F3MmE3OEtsOEJLTTI1ZWNOWTRhRmFSQ04ySHpNUm85UHQ?oc=5",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-01T19:45:00+09:00"
-    },
-    {
-     "title": "関文科相“2025年のパーティー3回に国の職員ら 法令従い開催”",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261201de84251",
-     "source": "NHK 社会",
-     "published": "2026-12-01T19:18:35+09:00"
-    },
-    {
-     "title": "岡山武道館で開催の年明けの恒例行事「鏡開き式」中止を決定 床修復のめど立たず【岡山・岡山市】",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9GQUIybUZuZ3NQdktTNEo5Z0RnUWw2QVZ4YWZteWVLZzdqR1JiVlpmVjBHc0ZPR2d1WldjOG13TjVHSlhlVU8xa3Jra2I5dw?oc=5",
-     "source": "FNNプライムオンライン",
-     "published": "2026-12-01T18:00:00+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-10-13T20:49:50.638112+09:00"
-  },
-  {
-   "kw": "報告",
-   "level": "high",
-   "d24": 11,
-   "baseline": 7.0,
-   "ratio": 1.6,
-   "consecutive": 6,
-   "days": [
-    5,
-    12,
-    10,
-    4,
-    2,
-    9,
-    11
-   ],
-   "latest": [
-    "木原官房長官 議員会館での勉強会“収支報告書に不正確な記載\"",
-    "https://news.web.nhk/newsweb/na/nd-20261201de84348"
-   ],
-   "samples": [
-    {
-     "title": "木原官房長官 議員会館での勉強会“収支報告書に不正確な記載\"",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261201de84348",
-     "source": "NHK 社会",
-     "published": "2026-12-01T18:47:16+09:00"
-    },
-    {
-     "title": "木原官房長官「正確な記載をするよう今後は注意」「東京のパーティーは1人2万円が通例」 会費なしの勉強会の日の収支報告書に26万円の収入",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKNDNza3BvcW9EY3daOGJCY25TQjZvUkZPVTdsNUpsbnZOY0JVal9VT3oyNkNtb3hRcnlUTWI3QzhYb3BGeEhKZm92MVlwSmFwemZSdG1GUnRXOGlpclRUR1V2Tmo?oc=5",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-01T18:40:33+09:00"
-    },
-    {
-     "title": "笹徳印刷[3958]：コーポレート・ガバナンスに関する報告書 2026/12/01 2026年12月1日(適時開示) ：日経会社情報DIGITAL",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5DSklUVlFFalYwbkxjem0wVmF5NkF4UVRtRDJTRVMtU2lPbl93UFQwOV9XU3VnSjN4cFhySGVOQVRXVTdqbW0wRXppWl9Ia1RqdEdyTlQwckZtam5UZC16X0VMR0l2blBKdVE?oc=5",
-     "source": "日本経済新聞",
-     "published": "2026-12-01T16:32:00+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-10-13T20:49:50.638112+09:00"
-  },
-  {
-   "kw": "拡大",
-   "level": "high",
-   "d24": 11,
-   "baseline": 7.5,
-   "ratio": 1.5,
-   "consecutive": 6,
-   "days": [
-    3,
-    17,
-    13,
-    3,
-    6,
-    3,
-    11
-   ],
-   "latest": [
-    "米国株“23時間取引”に拡大へ 何が起きる？ 日本への影響は",
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE1sX1lFWmYwaVoxWlhCN0hNQU85TFdSa3ZIbU1MQl9oQ3JlVGZLLV9SX2ljSUtzcktVRnBrOXJYMi0taDRaSkpJWEd0N2ZzeFVRUktuSlZDbGJPblpabmdKTk9PQVRydlFsaHBnQ1NlaDhrUQ?oc=5"
-   ],
-   "samples": [
-    {
-     "title": "米国株“23時間取引”に拡大へ 何が起きる？ 日本への影響は",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sX1lFWmYwaVoxWlhCN0hNQU85TFdSa3ZIbU1MQl9oQ3JlVGZLLV9SX2ljSUtzcktVRnBrOXJYMi0taDRaSkpJWEd0N2ZzeFVRUktuSlZDbGJPblpabmdKTk9PQVRydlFsaHBnQ1NlaDhrUQ?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-01T20:02:19+09:00"
-    },
-    {
-     "title": "藤井総務相 地方交付税制度見直し“格差拡大など課題”",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261201de84307",
-     "source": "NHK 政治",
-     "published": "2026-12-01T14:37:00+09:00"
-    },
-    {
-     "title": "経産省、クウェートとの石油備蓄枠も拡大＝サウジ、ＵＡＥに続き",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wSXpENjZFMHZYUTZORWV2VWVjLW5HU0RSengxWm90WldJMUFDWlFVcVExZ3oyeEdVXzNQdjhHRXR0YkZfQnBhMW5pX2ZoNldhWHlJV19UWW5VT3lHa1E?oc=5",
-     "source": "時事通信ニュース",
-     "published": "2026-12-01T11:56:00+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-10-14T16:08:34.892553+09:00"
-  },
-  {
-   "kw": "日本人",
+   "kw": "オンライン",
    "level": "high",
    "d24": 4,
-   "baseline": 2.7,
-   "ratio": 1.5,
-   "consecutive": 6,
+   "baseline": 41.8,
+   "ratio": 0.1,
+   "consecutive": 45,
    "days": [
-    0,
-    2,
-    2,
-    5,
-    2,
-    5,
+    53,
+    56,
+    45,
+    37,
+    31,
+    29,
     4
    ],
    "latest": [
-    "中国 日本人のビザ免除を2年延長",
-    "https://news.yahoo.co.jp/pickup/6604706?source=rss"
+    "109シネマズ オンラインでのチケット販売停止 不正アクセスか",
+    "https://news.web.nhk/newsweb/na/nd-20261202de84952"
    ],
    "samples": [
     {
-     "title": "中国 日本人のビザ免除を2年延長",
-     "url": "https://news.yahoo.co.jp/pickup/6604706?source=rss",
-     "source": "Yahoo 主要",
-     "published": "2026-12-01T18:54:12+09:00"
+     "title": "109シネマズ オンラインでのチケット販売停止 不正アクセスか",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261202de84952",
+     "source": "NHK 社会",
+     "published": "2026-12-02T13:43:06+09:00"
     },
     {
-     "title": "【速報】中国 日本人の「ビザ免除措置」2年間延長を発表 (TBS NEWS DIG Powered by JNN)",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOU2hKWXNqZ0l5VVJEc0ExV3hGM1hJR3o0MTN0dmVIZjhsU1JyMUJsTVA0QnVLVWRIeWY4bExaNmFYUXg5U1Q2YkZid2lhYVFLRlozcWFkeGp4V09kZ3BYYzBIZ2pJWXFpODdZNVJ1cGM4bnMwcGZpRHI4a2d1QkdJYXBoNGM2R1VSUU9ZZW1n?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-01T17:29:44+09:00"
+     "title": "制御システムのリスク分析を学べる無料オンラインセミナー",
+     "url": "https://www.security-next.com/193650",
+     "source": "Security NEXT",
+     "published": "2026-12-02T12:22:00+09:00"
     },
     {
-     "title": "海外アカウントで日本人装う体験談投稿が大量に 外国人差別も",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261201de84134",
-     "source": "NHK 主要",
-     "published": "2026-12-01T11:37:00+09:00"
+     "title": "「109シネマズ」不正アクセスのおそれ、チケットオンライン販売停止　劇場での当日販売のみに",
+     "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003613/",
+     "source": "ITmedia",
+     "published": "2026-12-02T08:39:03+09:00"
     }
    ],
    "watch": false,
-   "alerted_at": "2026-10-14T16:08:34.892553+09:00"
+   "alerted_at": "2026-10-13T20:49:50.638112+09:00"
   },
   {
-   "kw": "北陸",
+   "kw": "最大",
    "level": "high",
    "d24": 3,
-   "baseline": 2.0,
-   "ratio": 1.5,
-   "consecutive": 2,
+   "baseline": 22.2,
+   "ratio": 0.1,
+   "consecutive": 49,
    "days": [
-    2,
-    0,
-    5,
-    1,
-    0,
-    4,
+    36,
+    18,
+    23,
+    28,
+    18,
+    10,
     3
    ],
    "latest": [
-    "北陸新幹線延伸でJR西日本社長「並行在来線ない」 湖西線・小浜線は3セクなどに経営分離せず",
-    "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ZbWFpeHZpSnE1TDBZRVNpVDZtblpZYkd6T3RiMElLOXBwcHo4bjFNa0tMNjFKTjZrNEZsZjlsUGVGNk14dnlIX2UwakhqUVczNmM5OXFLRQ?oc=5"
+    "富国生命 契約者の情報漏えい 最大52万人分の可能性",
+    "https://news.web.nhk/newsweb/na/nd-20261202de85174"
    ],
    "samples": [
     {
-     "title": "北陸新幹線延伸でJR西日本社長「並行在来線ない」 湖西線・小浜線は3セクなどに経営分離せず",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ZbWFpeHZpSnE1TDBZRVNpVDZtblpZYkd6T3RiMElLOXBwcHo4bjFNa0tMNjFKTjZrNEZsZjlsUGVGNk14dnlIX2UwakhqUVczNmM5OXFLRQ?oc=5",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-01T06:34:21+09:00"
+     "title": "富国生命 契約者の情報漏えい 最大52万人分の可能性",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261202de85174",
+     "source": "NHK 社会",
+     "published": "2026-12-02T18:09:28+09:00"
     },
     {
-     "title": "暖かな12月スタートに 関東から西で20℃以上も 朝と日中の気温差大きく 北日本や北陸は雷雨 強い風にも注意",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8tbkJLOTNFR3VTT1NvenhsbW90akxjTVd3dHRhVWo0Z3pIaFVKSGFXeFRLN1JPTUEwcnVIendBMVFVS3U4LTlqMkRQYVVtdG9jaDlRRUZlcw?oc=5",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-01T06:19:00+09:00"
+     "title": "異常な予約データの登録で不正アクセスが発覚、「モスのネット注文」で最大10万件漏えいの可能性",
+     "url": "https://scan.netsecurity.ne.jp/article/2026/12/02/56947.html",
+     "source": "ScanNetSecurity",
+     "published": "2026-12-02T08:05:08+09:00"
     },
     {
-     "title": "冬なのに最高気温25度以上「夏日」の所も…12月6日ごろから10年に1度の「かなりの高温」 東北・関東甲信・北陸・東海・近畿・中国・四国・九州・沖縄の広い範囲に気象庁が「早期天候情報」",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE44WlBBbFdFa3B1Mll2RnJ2ZGtabDNHc1NmZkpGQWdSekE2a2dWOTcxZ1NQcmhSUktuZXdUeVBDb3p4QTBFazYxY0NhSW9GOC1sR2xMNHNwSQ?oc=5",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-01T06:00:00+09:00"
+     "title": "ベビーシッターなど利用 最大年間10万円減税案 来年度税制改正",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261201de84669",
+     "source": "NHK 主要",
+     "published": "2026-12-01T20:23:18+09:00"
     }
    ],
    "watch": false,
-   "alerted_at": "2026-10-16T13:32:27.978914+09:00"
+   "alerted_at": "2026-10-13T20:49:50.638112+09:00"
   },
   {
-   "kw": "事業",
-   "level": "high",
-   "d24": 14,
-   "baseline": 9.8,
-   "ratio": 1.4,
-   "consecutive": 7,
+   "kw": "セミナー",
+   "level": "rising",
+   "d24": 3,
+   "baseline": 0.5,
+   "ratio": 6.0,
+   "consecutive": 2,
    "days": [
-    5,
-    17,
-    18,
-    7,
-    3,
-    9,
-    14
+    0,
+    2,
+    0,
+    0,
+    0,
+    1,
+    3
    ],
    "latest": [
-    "ノジマ、日立家電事業の買収完了＝「カデノヴァ」子会社化",
-    "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXbzVSekgzZTQzejBvX0ZyaFBuQlc2WmxUS3lDTVp2QlZaWEVOWkJDekZUemFvSURtNnIwVUJIYkhQbXFyV3dPZVJCMnJ5M0VDNW1KZA?oc=5"
+    "制御システムのリスク分析を学べる無料オンラインセミナー",
+    "https://www.security-next.com/193650"
    ],
    "samples": [
     {
-     "title": "ノジマ、日立家電事業の買収完了＝「カデノヴァ」子会社化",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXbzVSekgzZTQzejBvX0ZyaFBuQlc2WmxUS3lDTVp2QlZaWEVOWkJDekZUemFvSURtNnIwVUJIYkhQbXFyV3dPZVJCMnJ5M0VDNW1KZA?oc=5",
-     "source": "時事通信ニュース",
-     "published": "2026-12-01T19:17:00+09:00"
+     "title": "制御システムのリスク分析を学べる無料オンラインセミナー",
+     "url": "https://www.security-next.com/193650",
+     "source": "Security NEXT",
+     "published": "2026-12-02T12:22:00+09:00"
     },
     {
-     "title": "【速報】りそな、傘下のリース事業3社を合併",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBTWkd1Rjh6RnZ6RGxiNWF2YU5RQTRnbXFyMlctSjk0Uk0yQzUyRlNpWHBJMmhrNVIyTnlWR2FGLWxuVDNyd01UX1J1Yw?oc=5",
-     "source": "47NEWS",
-     "published": "2026-12-01T17:35:12+09:00"
+     "title": "オンラインセミナー「5社の解説を一度に聴ける、SCS★3対策セミナー【無料の簡易診断付き】」12/15開催、HENNGE 川田氏登壇",
+     "url": "https://scan.netsecurity.ne.jp/article/2026/12/02/56943.html",
+     "source": "ScanNetSecurity",
+     "published": "2026-12-02T08:00:03+09:00"
     },
     {
-     "title": "食品の流通多い年末に合わせ…「豊橋魚市場」で事業者の一斉取り締まり 市は約70カ所で立ち入り検査行う方針",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9sWEdfSE1xYlM0NTloOEZrU2JLanFFbEw1RUFva0FuRjJuZWpaR1hKTmdhZ3hCQnBSbFVQQ3htVmZ0NnRpOHNuY2dxQjBHdw?oc=5",
-     "source": "FNNプライムオンライン",
-     "published": "2026-12-01T16:28:26+09:00"
+     "title": "京都市、東京で企業誘致セミナー 市長「ビジネス都市として発展」",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFByVmZPTWNPaUl3clpwd3RSNEtpaUNremhObDhWMnJwMHNIeWd5QjNrYUJ4Q3FCT1JWQjlwVVc4UkRXenFoWTYwSU9GV0ZzY0Q4cHhVNEdtNExBejFIcksybjUxYjdtM2hRM3AxVA?oc=5",
+     "source": "日本経済新聞",
+     "published": "2026-12-01T20:07:33+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-10-13T20:49:50.638112+09:00"
+  },
+  {
+   "kw": "求刑",
+   "level": "rising",
+   "d24": 3,
+   "baseline": 0.2,
+   "ratio": 6.0,
+   "consecutive": 1,
+   "days": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    3
+   ],
+   "latest": [
+    "【詳しく】ルフィ強盗事件 死刑求刑 詐欺グループトップに",
+    "https://news.web.nhk/newsweb/na/nd-20261202de84812"
+   ],
+   "samples": [
+    {
+     "title": "【詳しく】ルフィ強盗事件 死刑求刑 詐欺グループトップに",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261202de84812",
+     "source": "NHK 主要",
+     "published": "2026-12-02T19:34:15+09:00"
+    },
+    {
+     "title": "自民党本部・官邸襲撃事件 被告に懲役15年を求刑",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261202de84972",
+     "source": "NHK 社会",
+     "published": "2026-12-02T14:34:00+09:00"
+    },
+    {
+     "title": "“ルフィ”広域強盗事件 詐欺グループトップにきょう求刑",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261201de84699",
+     "source": "NHK 社会",
+     "published": "2026-12-02T04:36:00+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-10-29T20:07:00.948784+09:00"
+  },
+  {
+   "kw": "グルメ",
+   "level": "rising",
+   "d24": 3,
+   "baseline": 0.5,
+   "ratio": 6.0,
+   "consecutive": 1,
+   "days": [
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    3
+   ],
+   "latest": [
+    "今年の一皿は「背徳グルメ」　物価高・節約志向の反動が背景か",
+    "https://news.web.nhk/newsweb/na/nd-20261202de84813"
+   ],
+   "samples": [
+    {
+     "title": "今年の一皿は「背徳グルメ」　物価高・節約志向の反動が背景か",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261202de84813",
+     "source": "NHK 主要",
+     "published": "2026-12-02T19:38:00+09:00"
+    },
+    {
+     "title": "福岡グルメ相次ぎ買収 地元は複雑",
+     "url": "https://news.yahoo.co.jp/pickup/6604824?source=rss",
+     "source": "Yahoo 経済",
+     "published": "2026-12-02T18:51:27+09:00"
+    },
+    {
+     "title": "今年の一皿は「背徳グルメ」発表",
+     "url": "https://news.yahoo.co.jp/pickup/6604786?source=rss",
+     "source": "Yahoo 経済",
+     "published": "2026-12-02T14:27:33+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-10-26T02:10:28.066344+09:00"
+  },
+  {
+   "kw": "バフェット",
+   "level": "rising",
+   "d24": 3,
+   "baseline": 0.0,
+   "ratio": 6.0,
+   "consecutive": 1,
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3
+   ],
+   "latest": [
+    "“投資の神様”バフェット氏 死去 96歳 国内外から追悼",
+    "https://news.web.nhk/newsweb/na/nd-20261202de84773"
+   ],
+   "samples": [
+    {
+     "title": "“投資の神様”バフェット氏 死去 96歳 国内外から追悼",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261202de84773",
+     "source": "NHK 経済",
+     "published": "2026-12-02T19:45:36+09:00"
+    },
+    {
+     "title": "バフェット氏死去 生前巨額の寄付",
+     "url": "https://news.yahoo.co.jp/pickup/6604780?source=rss",
+     "source": "Yahoo 経済",
+     "published": "2026-12-02T12:59:17+09:00"
+    },
+    {
+     "title": "「投資の神様」バフェット氏死去",
+     "url": "https://news.yahoo.co.jp/pickup/6604747?source=rss",
+     "source": "Yahoo 経済",
+     "published": "2026-12-02T08:25:42+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-12-02T19:57:49.646118+09:00"
+  },
+  {
+   "kw": "他人",
+   "level": "rising",
+   "d24": 3,
+   "baseline": 0.5,
+   "ratio": 6.0,
+   "consecutive": 2,
+   "days": [
+    0,
+    2,
+    1,
+    0,
+    0,
+    0,
+    3
+   ],
+   "latest": [
+    "通信アプリで他人のクレカ情報提供か　容疑で男子高校生逮捕　約475万件無料公開も",
+    "https://www.itmedia.co.jp/news/article/2612/02/2000003646/"
+   ],
+   "samples": [
+    {
+     "title": "通信アプリで他人のクレカ情報提供か　容疑で男子高校生逮捕　約475万件無料公開も",
+     "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003646/",
+     "source": "ITmedia",
+     "published": "2026-12-02T17:20:27+09:00"
+    },
+    {
+     "title": "他人のクレカ情報でゲーム機など600万円分購入か 3人逮捕 70人以上の情報入手か",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5nS0Y2R0pDb0J4VTVfRkhQZDZWQVBEWkFoOEJvLVlUcl9HYmpQZk5VQ2FCQUw0cFY0Z184WnhRWXJxVkZ2RFVPRlVOV1ZoRktuZWpkeDZRYmxZTURMSXJucWZfRmN1RDAtN0NfMU1yN2FLQQ?oc=5",
+     "source": "テレ朝NEWS",
+     "published": "2026-12-01T20:32:08+09:00"
+    },
+    {
+     "title": "被害に遭わないためには？ 他人のクレカや電子決済サービスを乗っ取り使用 中国籍の男3人逮捕",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1iZzdCNFhCQWd2el9Sc083NkZyMzVKdElwZ2NXbDdVZl9wYmpKbmUwTW5wenQtcVg1MW9zQ29SNk81V3JScm1Dc2ZfODZPdFMwX0RpVTF5SQ?oc=5",
+     "source": "TBS NEWS DIG",
+     "published": "2026-12-01T20:15:00+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-12-02T19:57:49.646118+09:00"
+  },
+  {
+   "kw": "バス",
+   "level": "rising",
+   "d24": 3,
+   "baseline": 0.7,
+   "ratio": 4.5,
+   "consecutive": 1,
+   "days": [
+    0,
+    1,
+    0,
+    0,
+    2,
+    1,
+    3
+   ],
+   "latest": [
+    "半導体量産へ膨らむ通勤需要に連節バス 通常の1.7倍で130人乗車 朝8時台は全便満車の路線で実証実験",
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9memZEUUdkWk5ESTIzdUZOWGRZS3FJVkY4eHYwc0EtWW1PWUFXTEJBVUZLRnhPM2U2SS1UVmwzZG1reVdFNEMwemJHYWhjNXhiNlRfckVZSVo1WkdldktkLXA0WWQ?oc=5"
+   ],
+   "samples": [
+    {
+     "title": "半導体量産へ膨らむ通勤需要に連節バス 通常の1.7倍で130人乗車 朝8時台は全便満車の路線で実証実験",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9memZEUUdkWk5ESTIzdUZOWGRZS3FJVkY4eHYwc0EtWW1PWUFXTEJBVUZLRnhPM2U2SS1UVmwzZG1reVdFNEMwemJHYWhjNXhiNlRfckVZSVo1WkdldktkLXA0WWQ?oc=5",
+     "source": "TBS NEWS DIG",
+     "published": "2026-12-01T21:05:00+09:00"
+    },
+    {
+     "title": "【12月も値上げの波】「春先にかけて値上げラッシュが続く見通し」 食品に加え県内はバス運賃も 山梨",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE15eE5QamgxUmVkSDdjazFlc01idkFKaFRaSnBwNzhUOURJNmQ3S2pOTTJoaFd0em5aZ1ctX2J4dmt3TVU1UlFiY3RfaklmWnh5bVNheWUySQ?oc=5",
+     "source": "TBS NEWS DIG",
+     "published": "2026-12-01T20:30:00+09:00"
+    },
+    {
+     "title": "【速報】路線バスと自転車と衝突 負傷者がいる模様＝静岡市",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE83SUFXTjZUYlZaX1c5a3hucEw0eXJqR09sd2lZdTNzaEh1SUJkM1B5aHZsU0x3amNDbHp0Rk9wa2hwdFNwUDB2eURPbG9pZ3hNSDBNMEc0UQ?oc=5",
+     "source": "TBS NEWS DIG",
+     "published": "2026-12-01T20:15:00+09:00"
     }
    ],
    "watch": false,
    "alerted_at": "2026-10-14T03:31:38.083820+09:00"
   },
   {
-   "kw": "埼玉",
-   "level": "high",
-   "d24": 6,
-   "baseline": 4.3,
-   "ratio": 1.4,
-   "consecutive": 6,
+   "kw": "クレカ",
+   "level": "rising",
+   "d24": 3,
+   "baseline": 0.7,
+   "ratio": 4.5,
+   "consecutive": 2,
    "days": [
-    10,
-    4,
     3,
     1,
-    3,
-    5,
-    6
+    0,
+    0,
+    0,
+    0,
+    3
    ],
    "latest": [
-    "福島から埼玉の中学校へ片道約3時間…週末ごとに通う65歳・剣道七段の地域指導員 部活動改革で初心者ばかりの剣道部が急成長（FNNプライムオンライン）",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IeGt5Vkx6WVkwQUMyazVRbXlrZ0U3eUNGVUtqSF85M1YxcW96dUNidlRCbFNnZktNeThiMVFfSTNhdk1EcE9kQ01ZQ2FTeUJrdjVjRjBfeHk3RkNGRDdpTnlZYS1Eend4S1pBekI0a2xCMzk0WFBWMEV1eGduTlE?oc=5"
+    "通信アプリで他人のクレカ情報提供か　容疑で男子高校生逮捕　約475万件無料公開も",
+    "https://www.itmedia.co.jp/news/article/2612/02/2000003646/"
    ],
    "samples": [
     {
-     "title": "福島から埼玉の中学校へ片道約3時間…週末ごとに通う65歳・剣道七段の地域指導員 部活動改革で初心者ばかりの剣道部が急成長（FNNプライムオンライン）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IeGt5Vkx6WVkwQUMyazVRbXlrZ0U3eUNGVUtqSF85M1YxcW96dUNidlRCbFNnZktNeThiMVFfSTNhdk1EcE9kQ01ZQ2FTeUJrdjVjRjBfeHk3RkNGRDdpTnlZYS1Eend4S1pBekI0a2xCMzk0WFBWMEV1eGduTlE?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-01T19:41:23+09:00"
+     "title": "通信アプリで他人のクレカ情報提供か　容疑で男子高校生逮捕　約475万件無料公開も",
+     "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003646/",
+     "source": "ITmedia",
+     "published": "2026-12-02T17:20:27+09:00"
     },
     {
-     "title": "【埼玉県】12/2の天気予報（FNNプライムオンライン（フジテレビ系））",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwSkJXYTlONHNsOHduWS0zLVFLT0lHUHRjWDc1OUthV1cwVW1fWTc5Tk1RMS03aXFlYTJNNlVfYXhJbTNTTXFvU0J1bTdEcm5fcVR6cU1BcFJIclN6WHptN19lVHg5dUJUMy1LdTNlSlcyaXhIbFpCTzZHcGtfS2M?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-01T19:30:44+09:00"
-    },
-    {
-     "title": "埼玉・杉戸町の養鶏場で鳥インフル感染 約1万7500羽を殺処分へ",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE16YVVpZmNiZkdHNXVZU1lad1NlY1IwTFFVaHJwNVFxYXNRUWl5R3UtZVpCM3R4ZmJiektSNEhJMkZIQ1hQSnMwZ1ZaX202eFI5ZkhEVmZwLWQ2emVZMHdoVERyQVRyQ0NnVDdqQ3A2a0ZPZw?oc=5",
+     "title": "他人のクレカ情報でゲーム機など600万円分購入か 3人逮捕 70人以上の情報入手か",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5nS0Y2R0pDb0J4VTVfRkhQZDZWQVBEWkFoOEJvLVlUcl9HYmpQZk5VQ2FCQUw0cFY0Z184WnhRWXJxVkZ2RFVPRlVOV1ZoRktuZWpkeDZRYmxZTURMSXJucWZfRmN1RDAtN0NfMU1yN2FLQQ?oc=5",
      "source": "テレ朝NEWS",
-     "published": "2026-12-01T18:54:30+09:00"
+     "published": "2026-12-01T20:32:08+09:00"
+    },
+    {
+     "title": "被害に遭わないためには？ 他人のクレカや電子決済サービスを乗っ取り使用 中国籍の男3人逮捕",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1iZzdCNFhCQWd2el9Sc083NkZyMzVKdElwZ2NXbDdVZl9wYmpKbmUwTW5wenQtcVg1MW9zQ29SNk81V3JScm1Dc2ZfODZPdFMwX0RpVTF5SQ?oc=5",
+     "source": "TBS NEWS DIG",
+     "published": "2026-12-01T20:15:00+09:00"
     }
    ],
    "watch": false,
-   "alerted_at": "2026-10-14T21:52:59.861526+09:00"
+   "alerted_at": "2026-10-17T15:13:48.744681+09:00"
   },
   {
-   "kw": "海外",
-   "level": "high",
-   "d24": 6,
-   "baseline": 4.2,
-   "ratio": 1.4,
-   "consecutive": 6,
-   "days": [
-    5,
-    5,
-    6,
-    0,
-    1,
-    8,
-    6
-   ],
-   "latest": [
-    "海外企業の上場誘致、東証の枠組みに外務省が参画",
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kdnJtS0xhTTlIM3pSZjVfNXVqay1idlI4WmR2dWRrSmZiTG4xS0JRVEJOeDZlQmxJWGZVQW03NGg3M0VaUi1zU25VT1RUU1RKdExCa3BWVDExdHdPZ0hxd0NnT1NpVVoweWMySw?oc=5"
-   ],
-   "samples": [
-    {
-     "title": "海外企業の上場誘致、東証の枠組みに外務省が参画",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kdnJtS0xhTTlIM3pSZjVfNXVqay1idlI4WmR2dWRrSmZiTG4xS0JRVEJOeDZlQmxJWGZVQW03NGg3M0VaUi1zU25VT1RUU1RKdExCa3BWVDExdHdPZ0hxd0NnT1NpVVoweWMySw?oc=5",
-     "source": "日本経済新聞",
-     "published": "2026-12-01T20:06:29+09:00"
-    },
-    {
-     "title": "NHK歳末・海外たすけあい 始まる",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261201de84477",
-     "source": "NHK 社会",
-     "published": "2026-12-01T17:14:09+09:00"
-    },
-    {
-     "title": "海外アカウントで日本人装う体験談投稿が大量に 外国人差別も",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261201de84134",
-     "source": "NHK 主要",
-     "published": "2026-12-01T11:37:00+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-10-15T06:19:34.937122+09:00"
-  },
-  {
-   "kw": "イラン",
-   "level": "high",
+   "kw": "予約",
+   "level": "rising",
    "d24": 4,
-   "baseline": 2.8,
-   "ratio": 1.4,
-   "consecutive": 7,
+   "baseline": 1.0,
+   "ratio": 4.0,
+   "consecutive": 2,
    "days": [
-    3,
+    0,
+    0,
     0,
     1,
-    1,
     3,
-    9,
+    2,
     4
    ],
    "latest": [
-    "イランの脅威 トランプ氏と電話会談 イスラエル新政権樹立目指すアイゼンコット氏",
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTE5NU2htd01lckJ1QXpZOVo0ZUpUYTBkRzRjcHdsTlF0bDNMLS01Wll0aGxHQkNvSENnRmdRSlR5V25XRG83TWJjbUJzd3E3VTVSbFdJOUhBZ00za1lRUU55eW5EeWtORFp4MzdEWF9QQUJ2YjBMY25ZNXJ3?oc=5"
+    "医療機関予約のメディカルノート 予約者などの情報漏えい",
+    "https://news.web.nhk/newsweb/na/nd-20261202de85164"
    ],
    "samples": [
     {
-     "title": "イランの脅威 トランプ氏と電話会談 イスラエル新政権樹立目指すアイゼンコット氏",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5NU2htd01lckJ1QXpZOVo0ZUpUYTBkRzRjcHdsTlF0bDNMLS01Wll0aGxHQkNvSENnRmdRSlR5V25XRG83TWJjbUJzd3E3VTVSbFdJOUhBZ00za1lRUU55eW5EeWtORFp4MzdEWF9QQUJ2YjBMY25ZNXJ3?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-01T19:43:12+09:00"
+     "title": "医療機関予約のメディカルノート 予約者などの情報漏えい",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261202de85164",
+     "source": "NHK 社会",
+     "published": "2026-12-02T18:28:00+09:00"
     },
     {
-     "title": "ネタニヤフ首相が「今週中のイラン攻撃」を野党党首に支持要請か（TBS NEWS DIG Powered by JNN）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vT1NqZ3lhU2ItLUptVWV0dVJrQTBxNDlISDB3eGNMREU2N25BVEhkUEIwdGJsREVoLU5JV0lxV21ZMmhTLWZTRmZja2RTNXY5TmlnOFk5LUlidGN4eVlRMXlrVURtWHBneVk3c01ueDlCM0RQVk9pQWpLSUl5ZFk?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-01T02:26:00+09:00"
+     "title": "病院Web予約システムに不正アクセス、患者の氏名や予約内容1万2428件漏えいか　富山赤十字病院など",
+     "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003619/",
+     "source": "ITmedia",
+     "published": "2026-12-02T09:37:59+09:00"
     },
     {
-     "title": "ネタニヤフ首相が「今週中のイラン攻撃」を野党党首に支持要請か",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE45QmdKWHBBN254MkdFeXpldzVMb1cwVkh1VWYxS2FNaFgyUzlqYjJmeEVyTXBsTWNDRllPcTVMZVhMcWtSUnU4aktxaGxjSzhZeEdzamx0WQ?oc=5",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-01T02:18:35+09:00"
+     "title": "異常な予約データの登録で不正アクセスが発覚、「モスのネット注文」で最大10万件漏えいの可能性",
+     "url": "https://scan.netsecurity.ne.jp/article/2026/12/02/56947.html",
+     "source": "ScanNetSecurity",
+     "published": "2026-12-02T08:05:08+09:00"
     }
    ],
    "watch": false,
    "alerted_at": "2026-10-15T13:38:52.049196+09:00"
   },
   {
-   "kw": "予報",
-   "level": "high",
-   "d24": 34,
-   "baseline": 27.2,
-   "ratio": 1.3,
-   "consecutive": 44,
+   "kw": "無料",
+   "level": "rising",
+   "d24": 4,
+   "baseline": 1.0,
+   "ratio": 4.0,
+   "consecutive": 2,
    "days": [
-    19,
-    27,
-    25,
-    32,
-    36,
-    24,
-    34
+    1,
+    0,
+    0,
+    1,
+    2,
+    2,
+    4
    ],
    "latest": [
-    "“10年に1度”の暖かい12月…東京20℃超に28年ぶり長雨も 原因は規格外「ゴジラエルニーニョ」か 気象予報士が解説【Nスタ解説】",
-    "https://news.google.com/rss/articles/CBMiV0FVX3lxTE01SDBiTklzb0xrb3puT3dIRV9STDd1endOQkFYRGYxUmdrWTZRTnpacVhaNEpQX3dhdFVfSUlHV1JvMUh1UG1sNXkxd0dzYm1RSGVJbzF3VQ?oc=5"
+    "全世帯にホタテとバター無料配付 北海道 標津町",
+    "https://news.web.nhk/newsweb/na/nd-20261202de85271"
    ],
    "samples": [
     {
-     "title": "“10年に1度”の暖かい12月…東京20℃超に28年ぶり長雨も 原因は規格外「ゴジラエルニーニョ」か 気象予報士が解説【Nスタ解説】",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE01SDBiTklzb0xrb3puT3dIRV9STDd1endOQkFYRGYxUmdrWTZRTnpacVhaNEpQX3dhdFVfSUlHV1JvMUh1UG1sNXkxd0dzYm1RSGVJbzF3VQ?oc=5",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-01T20:12:00+09:00"
+     "title": "全世帯にホタテとバター無料配付 北海道 標津町",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261202de85271",
+     "source": "NHK 社会",
+     "published": "2026-12-02T19:32:25+09:00"
     },
     {
-     "title": "【東京都】12/2の天気予報（FNNプライムオンライン（フジテレビ系））",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5d0QyN1FLVUJUcks2b01lNGJoMTNVbEVZX0ZwcWxBRF9PR2Z4TG5ocXh2TVRhUnNuMFgzNXU2RElCcVdTa09LNGtQWTB6VUZqTm1wblVmOG1QNHZyaG1MVUlIY3pyX2xPX2xsb1ZST0t2MGNqU1g0X1VGR2lOVU0?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-01T19:30:51+09:00"
+     "title": "通信アプリで他人のクレカ情報提供か　容疑で男子高校生逮捕　約475万件無料公開も",
+     "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003646/",
+     "source": "ITmedia",
+     "published": "2026-12-02T17:20:27+09:00"
     },
     {
-     "title": "【千葉県】12/2の天気予報（FNNプライムオンライン（フジテレビ系））",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXTjZpbjZoMjQ1UDhEeHhGdmxLYnZVXzR0ejJYT3lZSGVoVXhWVWxJUXUxUDc0eHdqRkFPampwNGh0Vk91eEp0d0YwQ3hHOHVTemcwdWZvSjlkdjM0Z2M5SXM2REo3ZEU0R3hFNDd2WXZPT042R2NvX1dldDk5Tk0?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-01T19:30:49+09:00"
+     "title": "制御システムのリスク分析を学べる無料オンラインセミナー",
+     "url": "https://www.security-next.com/193650",
+     "source": "Security NEXT",
+     "published": "2026-12-02T12:22:00+09:00"
     }
    ],
    "watch": false,
-   "alerted_at": "2026-10-13T20:49:50.638112+09:00"
+   "alerted_at": "2026-10-14T03:31:38.083820+09:00"
+  },
+  {
+   "kw": "陽気",
+   "level": "rising",
+   "d24": 2,
+   "baseline": 0.5,
+   "ratio": 4.0,
+   "consecutive": 1,
+   "days": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    2
+   ],
+   "latest": [
+    "富士山とイチョウ ぽかぽか陽気の12月のはじまり 1日午後0時半・静岡県富士市",
+    "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zN2VnUVdjM0ZaaWpabXc2bllsLU9NMjVvck1VMk9LZEtHcTdOX3BibVBkcjRibWNuSkF0WnYzOHg5SGVOS05kb1lrNXJpZw?oc=5"
+   ],
+   "samples": [
+    {
+     "title": "富士山とイチョウ ぽかぽか陽気の12月のはじまり 1日午後0時半・静岡県富士市",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zN2VnUVdjM0ZaaWpabXc2bllsLU9NMjVvck1VMk9LZEtHcTdOX3BibVBkcjRibWNuSkF0WnYzOHg5SGVOS05kb1lrNXJpZw?oc=5",
+     "source": "FNNプライムオンライン",
+     "published": "2026-12-01T20:30:00+09:00"
+    },
+    {
+     "title": "12月なのに、半袖の外国人も…国宝・松本城では恒例「冬囲い」19度まで気温上がり、長野県内の広い範囲で10月並みの陽気に",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE96N0tuVm5DbG9mclJURmlud1IxR3FKamtxYWNybEVnM0FqM18xRUtwbWdzY0VjbjQteUcyY21VRHROaEoxWml5Mk9WTF90LWtiR2E4bTF6VQ?oc=5",
+     "source": "TBS NEWS DIG",
+     "published": "2026-12-01T20:00:00+09:00"
+    },
+    {
+     "title": "あすも晴れてポカポカ陽気 厚手の上着は邪魔に？大阪20℃予想 季節外れの暖かさは1週間程度続く見込み しばらく冬コートの出番なし【12月2日の天気】",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE80SnNaZGh3UmltX1YzQlViemxReTBXX1hwQzBJWGV2RmZSVmdrZFRiUHFhcUFsQkVkYUt0eDgtdFUwMDBnUzlyOFoxLXlTMDlqV1d2eS13aw?oc=5",
+     "source": "TBS NEWS DIG",
+     "published": "2026-12-01T19:40:00+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-12-01T21:14:07.082788+09:00"
+  },
+  {
+   "kw": "原則",
+   "level": "rising",
+   "d24": 2,
+   "baseline": 0.5,
+   "ratio": 4.0,
+   "consecutive": 1,
+   "days": [
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    2
+   ],
+   "latest": [
+    "自民安保調査会 幹部会合 原子力潜水艦や非核三原則めぐり議論",
+    "https://news.web.nhk/newsweb/na/nd-20261201de84562"
+   ],
+   "samples": [
+    {
+     "title": "自民安保調査会 幹部会合 原子力潜水艦や非核三原則めぐり議論",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261201de84562",
+     "source": "NHK 社会",
+     "published": "2026-12-01T21:00:02+09:00"
+    },
+    {
+     "title": "【沖縄と核】非核三原則見直しへー 政府の議論から見えるものは",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54Y0JnRVU5SjlUNTFUakZWUkFnV05UQ3l1S0dsNW52ZHNPZDktNjNBYWswX2o3MzBKZDYyWUliOUxRUHFIMFphWGxMb01MbFI0QUdYVUVFSDBCZXVtWHVyY1N2OTY?oc=5",
+     "source": "TBS NEWS DIG",
+     "published": "2026-12-01T20:30:00+09:00"
+    },
+    {
+     "title": "自民作業チーム 消費税減税の財源“基金残高は原則国庫返納”",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261201de84622",
+     "source": "NHK 経済",
+     "published": "2026-12-01T19:09:54+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-11-05T02:46:58.232907+09:00"
+  },
+  {
+   "kw": "医療",
+   "level": "rising",
+   "d24": 3,
+   "baseline": 0.8,
+   "ratio": 3.6,
+   "consecutive": 2,
+   "days": [
+    1,
+    0,
+    2,
+    1,
+    0,
+    1,
+    3
+   ],
+   "latest": [
+    "医療機関予約のメディカルノート 予約者などの情報漏えい",
+    "https://news.web.nhk/newsweb/na/nd-20261202de85164"
+   ],
+   "samples": [
+    {
+     "title": "医療機関予約のメディカルノート 予約者などの情報漏えい",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261202de85164",
+     "source": "NHK 社会",
+     "published": "2026-12-02T18:28:00+09:00"
+    },
+    {
+     "title": "災害時に医療・福祉の情報収集や支援調整の訓練 今回は初めて調整本部の立ち上げから実施 山梨",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBid3dyRUFpWGdEWDliV0daV3lyMEJ5d0l3cjdKUkFMLXdWTlM4WXYxTE5PU19vNkFKYjNLcWlzanNZT2Y3MmphOFNuMVY2aGdjOWE5eXNGNA?oc=5",
+     "source": "TBS NEWS DIG",
+     "published": "2026-12-01T20:32:00+09:00"
+    },
+    {
+     "title": "糖尿病治療薬「マンジャロ」不適正な医療機関への供給制限を開始 田辺ファーマ",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE00T0tkeDJjN2lnYVZCcU40aS1EMHdFVGZIM2xUcXM5dUJyRVZFWUVQU1pSajFjZ1JfaXNRRHVuUkV0NldPN0UwNWdoV0I0b21ySVNwTnp0QWZNLVg0ZVo4SVZCVnRUQ05UemU5MVZPRUpIUQ?oc=5",
+     "source": "テレ朝NEWS",
+     "published": "2026-12-01T20:23:09+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-10-15T18:27:36.449317+09:00"
+  },
+  {
+   "kw": "スマホ",
+   "level": "rising",
+   "d24": 3,
+   "baseline": 1.0,
+   "ratio": 3.0,
+   "consecutive": 2,
+   "days": [
+    2,
+    1,
+    2,
+    0,
+    0,
+    1,
+    3
+   ],
+   "latest": [
+    "スマホのロック解除だけ求めデータ抽出は「違法」　電磁的記録提供命令巡り最高裁が初判断",
+    "https://www.itmedia.co.jp/news/article/2612/02/2000003647/"
+   ],
+   "samples": [
+    {
+     "title": "スマホのロック解除だけ求めデータ抽出は「違法」　電磁的記録提供命令巡り最高裁が初判断",
+     "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003647/",
+     "source": "ITmedia",
+     "published": "2026-12-02T17:38:42+09:00"
+    },
+    {
+     "title": "宮城山中に女性2人遺体 女子高校生のスマホ見つからず 処分か",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261202de84897",
+     "source": "NHK 社会",
+     "published": "2026-12-02T13:45:15+09:00"
+    },
+    {
+     "title": "スマホ記録抽出令状巡り 違法判断",
+     "url": "https://news.yahoo.co.jp/pickup/6604768?source=rss",
+     "source": "Yahoo 国内",
+     "published": "2026-12-02T12:20:25+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-10-16T18:18:50.186088+09:00"
+  },
+  {
+   "kw": "実証",
+   "level": "rising",
+   "d24": 3,
+   "baseline": 1.0,
+   "ratio": 3.0,
+   "consecutive": 2,
+   "days": [
+    2,
+    1,
+    0,
+    1,
+    1,
+    1,
+    3
+   ],
+   "latest": [
+    "ローソンで出来たてラーメン 実証",
+    "https://news.yahoo.co.jp/pickup/6604804?source=rss"
+   ],
+   "samples": [
+    {
+     "title": "ローソンで出来たてラーメン 実証",
+     "url": "https://news.yahoo.co.jp/pickup/6604804?source=rss",
+     "source": "Yahoo 経済",
+     "published": "2026-12-02T17:31:04+09:00"
+    },
+    {
+     "title": "NTTら3社、Open APNに対応する光ネットワークコントローラ技術を開発、大規模実証を実施",
+     "url": "https://internet.watch.impress.co.jp/docs/news/2160866.html",
+     "source": "INTERNET Watch",
+     "published": "2026-12-02T06:00:00+09:00"
+    },
+    {
+     "title": "半導体量産へ膨らむ通勤需要に連節バス 通常の1.7倍で130人乗車 朝8時台は全便満車の路線で実証実験",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9memZEUUdkWk5ESTIzdUZOWGRZS3FJVkY4eHYwc0EtWW1PWUFXTEJBVUZLRnhPM2U2SS1UVmwzZG1reVdFNEMwemJHYWhjNXhiNlRfckVZSVo1WkdldktkLXA0WWQ?oc=5",
+     "source": "TBS NEWS DIG",
+     "published": "2026-12-01T21:05:00+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-11-11T03:29:09.956248+09:00"
+  },
+  {
+   "kw": "Amazonブラックフライデー",
+   "level": "rising",
+   "d24": 5,
+   "baseline": 1.8,
+   "ratio": 2.7,
+   "consecutive": 2,
+   "days": [
+    0,
+    3,
+    0,
+    0,
+    4,
+    4,
+    5
+   ],
+   "latest": [
+    "SanDisk製microSD/SDカードがセール中！　Amazonブラックフライデー　UHS-I・U1・Class10対応のmicroSD「SanDisk Ultra」（128GB）が3867円",
+    "https://internet.watch.impress.co.jp/docs/shopping/2161065.html"
+   ],
+   "samples": [
+    {
+     "title": "SanDisk製microSD/SDカードがセール中！　Amazonブラックフライデー　UHS-I・U1・Class10対応のmicroSD「SanDisk Ultra」（128GB）が3867円",
+     "url": "https://internet.watch.impress.co.jp/docs/shopping/2161065.html",
+     "source": "INTERNET Watch",
+     "published": "2026-12-02T14:30:00+09:00"
+    },
+    {
+     "title": "電動ドライバーなど、メイカーズ製品がセール中。Amazonブラックフライデー　3段階可変トルクに対応した電動ドライバーは7104円に",
+     "url": "https://internet.watch.impress.co.jp/docs/shopping/2161063.html",
+     "source": "INTERNET Watch",
+     "published": "2026-12-02T12:30:00+09:00"
+    },
+    {
+     "title": "日本通信の格安SIM/eSIMの申込パックが2100円に！　Amazonブラックフライデー　音声＋データ、またはネットだけの4プランから選択できる「NT-ST2-P」が安い",
+     "url": "https://internet.watch.impress.co.jp/docs/shopping/2161062.html",
+     "source": "INTERNET Watch",
+     "published": "2026-12-02T11:30:00+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-11-28T00:05:23.612777+09:00"
+  },
+  {
+   "kw": "山梨",
+   "level": "rising",
+   "d24": 5,
+   "baseline": 1.8,
+   "ratio": 2.7,
+   "consecutive": 2,
+   "days": [
+    3,
+    1,
+    6,
+    0,
+    1,
+    0,
+    5
+   ],
+   "latest": [
+    "山梨 笹子トンネル天井板崩落事故から14年 遺族らが追悼",
+    "https://news.web.nhk/newsweb/na/nd-20261202de85127"
+   ],
+   "samples": [
+    {
+     "title": "山梨 笹子トンネル天井板崩落事故から14年 遺族らが追悼",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261202de85127",
+     "source": "NHK 社会",
+     "published": "2026-12-02T18:09:00+09:00"
+    },
+    {
+     "title": "【あなたの今年の流行語は？】新語・流行語大賞は【りくりゅう】 街で聞いた印象に残った言葉は『ドパガキ』 山梨",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1EOHpTTWJaRlo2SWkwdzlROExfd180ZDhkY29nWXZwMkR4ajJ0SXd6bk4tNXhMRng4T3ptVlpnTUlWaHNoa3A3d3hiR0RESGpOenFraFVLWQ?oc=5",
+     "source": "TBS NEWS DIG",
+     "published": "2026-12-01T20:47:00+09:00"
+    },
+    {
+     "title": "【知事選の動き】 連合山梨が緊急の執行委員会 中島克仁前衆院議員の推薦を全会一致で決定 山梨",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01VXgxZ2NWV2JNT2FDT2lpOFg3TzB6TGxkOF9FaXB5T1EtYTliVEFTNnZmbGhyeEctdHNkQkVsVnRaeW1LLWdMUTYtTWhqckV5aVdSak9adWxYWHo3bHh6aVF4bms?oc=5",
+     "source": "TBS NEWS DIG",
+     "published": "2026-12-01T20:37:00+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-10-18T20:33:50.539875+09:00"
+  },
+  {
+   "kw": "違法",
+   "level": "rising",
+   "d24": 3,
+   "baseline": 1.3,
+   "ratio": 2.2,
+   "consecutive": 1,
+   "days": [
+    2,
+    4,
+    1,
+    0,
+    0,
+    1,
+    3
+   ],
+   "latest": [
+    "電磁的記録提供命令めぐる令状請求で違法の初判断",
+    "https://news.web.nhk/newsweb/na/nd-20261202de84810"
+   ],
+   "samples": [
+    {
+     "title": "電磁的記録提供命令めぐる令状請求で違法の初判断",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261202de84810",
+     "source": "NHK 社会",
+     "published": "2026-12-02T19:05:38+09:00"
+    },
+    {
+     "title": "スマホのロック解除だけ求めデータ抽出は「違法」　電磁的記録提供命令巡り最高裁が初判断",
+     "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003647/",
+     "source": "ITmedia",
+     "published": "2026-12-02T17:38:42+09:00"
+    },
+    {
+     "title": "スマホ記録抽出令状巡り 違法判断",
+     "url": "https://news.yahoo.co.jp/pickup/6604768?source=rss",
+     "source": "Yahoo 国内",
+     "published": "2026-12-02T12:20:25+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-10-14T10:55:08.346362+09:00"
+  },
+  {
+   "kw": "修正",
+   "level": "rising",
+   "d24": 3,
+   "baseline": 1.5,
+   "ratio": 2.0,
+   "consecutive": 4,
+   "days": [
+    3,
+    1,
+    1,
+    0,
+    1,
+    3,
+    3
+   ],
+   "latest": [
+    "「Exim」に脆弱性 - 修正不十分で再アップデート",
+    "https://www.security-next.com/193658"
+   ],
+   "samples": [
+    {
+     "title": "「Exim」に脆弱性 - 修正不十分で再アップデート",
+     "url": "https://www.security-next.com/193658",
+     "source": "Security NEXT",
+     "published": "2026-12-02T19:01:24+09:00"
+    },
+    {
+     "title": "AI生成の“修正パッチ”、4回に3回は「欠陥あり」　1PasswordがChatGPT＆Claudeで6080件検証",
+     "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003599/",
+     "source": "ITmedia",
+     "published": "2026-12-02T12:00:00+09:00"
+    },
+    {
+     "title": "「Chrome」が脆弱性229件を修正 - 21件が「クリティカル」",
+     "url": "https://www.security-next.com/193637",
+     "source": "Security NEXT",
+     "published": "2026-12-02T11:41:13+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-10-14T21:52:59.861526+09:00"
+  },
+  {
+   "kw": "記録",
+   "level": "rising",
+   "d24": 4,
+   "baseline": 2.2,
+   "ratio": 1.8,
+   "consecutive": 3,
+   "days": [
+    3,
+    0,
+    5,
+    3,
+    0,
+    2,
+    4
+   ],
+   "latest": [
+    "電磁的記録提供命令めぐる令状請求で違法の初判断",
+    "https://news.web.nhk/newsweb/na/nd-20261202de84810"
+   ],
+   "samples": [
+    {
+     "title": "電磁的記録提供命令めぐる令状請求で違法の初判断",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261202de84810",
+     "source": "NHK 社会",
+     "published": "2026-12-02T19:05:38+09:00"
+    },
+    {
+     "title": "スマホのロック解除だけ求めデータ抽出は「違法」　電磁的記録提供命令巡り最高裁が初判断",
+     "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003647/",
+     "source": "ITmedia",
+     "published": "2026-12-02T17:38:42+09:00"
+    },
+    {
+     "title": "スマホ記録抽出令状巡り 違法判断",
+     "url": "https://news.yahoo.co.jp/pickup/6604768?source=rss",
+     "source": "Yahoo 国内",
+     "published": "2026-12-02T12:20:25+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-10-15T23:20:58.411186+09:00"
+  },
+  {
+   "kw": "脆弱",
+   "level": "rising",
+   "d24": 8,
+   "baseline": 5.0,
+   "ratio": 1.6,
+   "consecutive": 5,
+   "days": [
+    5,
+    10,
+    1,
+    0,
+    7,
+    7,
+    8
+   ],
+   "latest": [
+    "「Exim」に脆弱性 - 修正不十分で再アップデート",
+    "https://www.security-next.com/193658"
+   ],
+   "samples": [
+    {
+     "title": "「Exim」に脆弱性 - 修正不十分で再アップデート",
+     "url": "https://www.security-next.com/193658",
+     "source": "Security NEXT",
+     "published": "2026-12-02T19:01:24+09:00"
+    },
+    {
+     "title": "「Chrome」が脆弱性229件を修正 - 21件が「クリティカル」",
+     "url": "https://www.security-next.com/193637",
+     "source": "Security NEXT",
+     "published": "2026-12-02T11:41:13+09:00"
+    },
+    {
+     "title": "「HPE Networking COP」に複数の脆弱性 - クリティカルが12件",
+     "url": "https://www.security-next.com/193627",
+     "source": "Security NEXT",
+     "published": "2026-12-02T11:00:17+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-10-22T08:19:26.627690+09:00"
+  },
+  {
+   "kw": "調整",
+   "level": "rising",
+   "d24": 4,
+   "baseline": 2.5,
+   "ratio": 1.6,
+   "consecutive": 3,
+   "days": [
+    2,
+    3,
+    4,
+    1,
+    2,
+    3,
+    4
+   ],
+   "latest": [
+    "SNS年齢制限 導入見送りで調整",
+    "https://news.yahoo.co.jp/pickup/6604829?source=rss"
+   ],
+   "samples": [
+    {
+     "title": "SNS年齢制限 導入見送りで調整",
+     "url": "https://news.yahoo.co.jp/pickup/6604829?source=rss",
+     "source": "Yahoo 国内",
+     "published": "2026-12-02T19:14:01+09:00"
+    },
+    {
+     "title": "防衛費 関連経費あわせて2031年度GDP比3％程度に 調整続く",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261202de84738",
+     "source": "NHK 政治",
+     "published": "2026-12-02T12:16:55+09:00"
+    },
+    {
+     "title": "プラグが180°回転して向きを自在に調整できる回転タップ、サンワサプライが発売",
+     "url": "https://internet.watch.impress.co.jp/docs/news/2160828.html",
+     "source": "INTERNET Watch",
+     "published": "2026-12-02T08:30:00+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-10-16T13:32:27.978914+09:00"
   }
  ],
  "events": [
+  {
+   "id": "f060b49f8db8381e",
+   "title": "支援金は年27万円超も 財務相示唆",
+   "url": "https://news.yahoo.co.jp/pickup/6604831?source=rss",
+   "source": "Yahoo 国内",
+   "published": "2026-12-02T19:55:35+09:00",
+   "keywords": [
+    "支援"
+   ]
+  },
+  {
+   "id": "ff89bc1ea4ef456b",
+   "title": "馬喰町駅殺人事件 “当日夕方に突き落とすこと決めた”供述",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de85223",
+   "source": "NHK 主要",
+   "published": "2026-12-02T19:50:25+09:00",
+   "keywords": []
+  },
+  {
+   "id": "1c5387806a93131c",
+   "title": "広島のかき味わう催し4つ中止へ 養殖かきの大量死の被害で",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de85274",
+   "source": "NHK 社会",
+   "published": "2026-12-02T19:50:01+09:00",
+   "keywords": [
+    "被害"
+   ]
+  },
+  {
+   "id": "57b579ebb029c876",
+   "title": "“投資の神様”バフェット氏 死去 96歳 国内外から追悼",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84773",
+   "source": "NHK 経済",
+   "published": "2026-12-02T19:45:36+09:00",
+   "keywords": [
+    "バフェット",
+    "投資"
+   ]
+  },
+  {
+   "id": "6e03d07565d73405",
+   "title": "今年の一皿は「背徳グルメ」　物価高・節約志向の反動が背景か",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84813",
+   "source": "NHK 主要",
+   "published": "2026-12-02T19:38:00+09:00",
+   "keywords": [
+    "グルメ"
+   ]
+  },
+  {
+   "id": "242fc2fb46b7383c",
+   "title": "出産無償化へ論点素案 “基本単価 全国一律ルールで設定を”",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de85272",
+   "source": "NHK 主要",
+   "published": "2026-12-02T19:36:23+09:00",
+   "keywords": []
+  },
+  {
+   "id": "2c71db2bd637748f",
+   "title": "【詳しく】ルフィ強盗事件 死刑求刑 詐欺グループトップに",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84812",
+   "source": "NHK 主要",
+   "published": "2026-12-02T19:34:15+09:00",
+   "keywords": [
+    "求刑"
+   ]
+  },
+  {
+   "id": "ab31608af2570c4d",
+   "title": "全世帯にホタテとバター無料配付 北海道 標津町",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de85271",
+   "source": "NHK 社会",
+   "published": "2026-12-02T19:32:25+09:00",
+   "keywords": [
+    "無料"
+   ]
+  },
+  {
+   "id": "04d8ddc81e99e613",
+   "title": "北朝鮮キム総書記と中国習主席が再び意見交わす",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84745",
+   "source": "NHK 主要",
+   "published": "2026-12-02T19:30:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "7fb2c313568fa689",
+   "title": "中司規制改革相 成長戦略関連の規制改革で“切り込み議論を”",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de85265",
+   "source": "NHK 主要",
+   "published": "2026-12-02T19:26:37+09:00",
+   "keywords": []
+  },
+  {
+   "id": "6968fcd2ed72c859",
+   "title": "SNS年齢制限 導入見送りで調整",
+   "url": "https://news.yahoo.co.jp/pickup/6604829?source=rss",
+   "source": "Yahoo 国内",
+   "published": "2026-12-02T19:14:01+09:00",
+   "keywords": [
+    "調整"
+   ]
+  },
+  {
+   "id": "6caa4edaa72c40ae",
+   "title": "京都銀行 1万人超個人情報漏えい",
+   "url": "https://news.yahoo.co.jp/pickup/6604828?source=rss",
+   "source": "Yahoo IT",
+   "published": "2026-12-02T19:13:04+09:00",
+   "keywords": [
+    "漏えい"
+   ]
+  },
+  {
+   "id": "8b0fd7a27dd347a2",
+   "title": "「花博」機運醸成へ 議連メンバーが公式マスコットとPR",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de85266",
+   "source": "NHK 主要",
+   "published": "2026-12-02T19:11:37+09:00",
+   "keywords": []
+  },
+  {
+   "id": "d0c4699bd4d6a6c2",
+   "title": "訪中の金氏 身体情報漏えい警戒か",
+   "url": "https://news.yahoo.co.jp/pickup/6604826?source=rss",
+   "source": "Yahoo 主要",
+   "published": "2026-12-02T19:07:33+09:00",
+   "keywords": [
+    "漏えい"
+   ]
+  },
+  {
+   "id": "88c4a0f9fb6b9b01",
+   "title": "電磁的記録提供命令めぐる令状請求で違法の初判断",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84810",
+   "source": "NHK 社会",
+   "published": "2026-12-02T19:05:38+09:00",
+   "keywords": [
+    "記録",
+    "違法"
+   ]
+  },
+  {
+   "id": "ac68d20aca5d86b2",
+   "title": "「Exim」に脆弱性 - 修正不十分で再アップデート",
+   "url": "https://www.security-next.com/193658",
+   "source": "Security NEXT",
+   "published": "2026-12-02T19:01:24+09:00",
+   "keywords": [
+    "修正",
+    "脆弱"
+   ]
+  },
+  {
+   "id": "e09efbb060ba7650",
+   "title": "福岡グルメ相次ぎ買収 地元は複雑",
+   "url": "https://news.yahoo.co.jp/pickup/6604824?source=rss",
+   "source": "Yahoo 経済",
+   "published": "2026-12-02T18:51:27+09:00",
+   "keywords": [
+    "グルメ"
+   ]
+  },
+  {
+   "id": "ef5056e591141745",
+   "title": "円下落 一時1ドル161円台前半に",
+   "url": "https://news.yahoo.co.jp/pickup/6604825?source=rss",
+   "source": "Yahoo 経済",
+   "published": "2026-12-02T18:46:27+09:00",
+   "keywords": []
+  },
+  {
+   "id": "a9d3ab23ead76d5f",
+   "title": "ロックアウト 織田翔希への影響は",
+   "url": "https://news.yahoo.co.jp/pickup/6604823?source=rss",
+   "source": "Yahoo 主要",
+   "published": "2026-12-02T18:46:27+09:00",
+   "keywords": []
+  },
+  {
+   "id": "b899ee0f467933ea",
+   "title": "財務相 消費税減税法案 支援金対象外の人への支援あり方検討",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de85235",
+   "source": "NHK 政治",
+   "published": "2026-12-02T18:43:10+09:00",
+   "keywords": [
+    "支援"
+   ]
+  },
+  {
+   "id": "d572123d47d8124e",
+   "title": "政府 データセンター誘致に積極関与の方針を正式表明",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de85254",
+   "source": "NHK 経済",
+   "published": "2026-12-02T18:42:15+09:00",
+   "keywords": []
+  },
+  {
+   "id": "3fdfff68739326c0",
+   "title": "円相場 4か月ぶりの円安水準に 夕方には1ドル＝161円台",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84790",
+   "source": "NHK 経済",
+   "published": "2026-12-02T18:33:42+09:00",
+   "keywords": []
+  },
+  {
+   "id": "efdfad56cc618f3f",
+   "title": "医療機関予約のメディカルノート 予約者などの情報漏えい",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de85164",
+   "source": "NHK 社会",
+   "published": "2026-12-02T18:28:00+09:00",
+   "keywords": [
+    "予約",
+    "医療",
+    "漏えい"
+   ]
+  },
+  {
+   "id": "43d9850b45f395de",
+   "title": "ラクスルで情報漏えいの可能性 外部サービスに不正アクセス",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de85168",
+   "source": "NHK 社会",
+   "published": "2026-12-02T18:20:00+09:00",
+   "keywords": [
+    "サービス",
+    "不正アクセス",
+    "可能",
+    "漏えい"
+   ]
+  },
+  {
+   "id": "935cc50488efa43e",
+   "title": "高市首相「いい肉の日」のSNS投稿“一部写真 権利者了承得ず”",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84934",
+   "source": "NHK 政治",
+   "published": "2026-12-02T18:13:07+09:00",
+   "keywords": []
+  },
+  {
+   "id": "31999b92c62b0185",
+   "title": "富国生命 契約者の情報漏えい 最大52万人分の可能性",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de85174",
+   "source": "NHK 社会",
+   "published": "2026-12-02T18:09:28+09:00",
+   "keywords": [
+    "可能",
+    "最大",
+    "漏えい"
+   ]
+  },
+  {
+   "id": "4cc3c31350966af7",
+   "title": "山梨 笹子トンネル天井板崩落事故から14年 遺族らが追悼",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de85127",
+   "source": "NHK 社会",
+   "published": "2026-12-02T18:09:00+09:00",
+   "keywords": [
+    "山梨"
+   ]
+  },
+  {
+   "id": "4e711e957311d8af",
+   "title": "部屋に遺体 殺人容疑で26歳女逮捕",
+   "url": "https://news.yahoo.co.jp/pickup/6604802?source=rss",
+   "source": "Yahoo 主要",
+   "published": "2026-12-02T18:06:10+09:00",
+   "keywords": [
+    "容疑",
+    "遺体"
+   ]
+  },
+  {
+   "id": "c602dd6de5b8b404",
+   "title": "「トクリュウ」対策法が成立 通信内容の遠隔把握が可能に",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84939",
+   "source": "NHK 社会",
+   "published": "2026-12-02T18:05:59+09:00",
+   "keywords": [
+    "可能"
+   ]
+  },
+  {
+   "id": "02ec11e53fca8a47",
+   "title": "JR東日本の子会社 ビューカードに不正アクセス 個人情報漏えい",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de85157",
+   "source": "NHK 社会",
+   "published": "2026-12-02T18:01:20+09:00",
+   "keywords": [
+    "不正アクセス",
+    "漏えい"
+   ]
+  },
+  {
+   "id": "7a5003e3e603c201",
+   "title": "作業員2人はねた疑い 運転手逮捕",
+   "url": "https://news.yahoo.co.jp/pickup/6604810?source=rss",
+   "source": "Yahoo 主要",
+   "published": "2026-12-02T17:56:03+09:00",
+   "keywords": [
+    "疑い"
+   ]
+  },
+  {
+   "id": "47405857e6519005",
+   "title": "アフリカ初の「少女像」除幕中止",
+   "url": "https://news.yahoo.co.jp/pickup/6604808?source=rss",
+   "source": "Yahoo 主要",
+   "published": "2026-12-02T17:50:45+09:00",
+   "keywords": []
+  },
+  {
+   "id": "d94f36c490b52f54",
+   "title": "日本語の舞台「千と千尋の神隠し」ワールドツアーへ 背景は？",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84981",
+   "source": "NHK 科学文化",
+   "published": "2026-12-02T17:45:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "189c1a82dbbe8ff4",
+   "title": "栃木 芳賀町 県道で除草作業中の2人 トラックにはねられ重体",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de85089",
+   "source": "NHK 社会",
+   "published": "2026-12-02T17:41:52+09:00",
+   "keywords": []
+  },
+  {
+   "id": "4b08ccf849a9afbd",
+   "title": "スマホのロック解除だけ求めデータ抽出は「違法」　電磁的記録提供命令巡り最高裁が初判断",
+   "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003647/",
+   "source": "ITmedia",
+   "published": "2026-12-02T17:38:42+09:00",
+   "keywords": [
+    "スマホ",
+    "記録",
+    "違法"
+   ]
+  },
+  {
+   "id": "01df8f3f1af69a24",
+   "title": "維新 藤田共同代表“防衛費財源 増税頼らず行財政改革で捻出”",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de85149",
+   "source": "NHK 政治",
+   "published": "2026-12-02T17:37:03+09:00",
+   "keywords": [
+    "防衛"
+   ]
+  },
+  {
+   "id": "ab54d236eaa9bb44",
+   "title": "ローソンで出来たてラーメン 実証",
+   "url": "https://news.yahoo.co.jp/pickup/6604804?source=rss",
+   "source": "Yahoo 経済",
+   "published": "2026-12-02T17:31:04+09:00",
+   "keywords": [
+    "実証"
+   ]
+  },
+  {
+   "id": "90e27a883537a931",
+   "title": "関文科相 ことしのパーティー2回に防衛省や経産省の職員が参加",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84912",
+   "source": "NHK 政治",
+   "published": "2026-12-02T17:28:00+09:00",
+   "keywords": [
+    "防衛"
+   ]
+  },
+  {
+   "id": "f9319c55802f057c",
+   "title": "通信アプリで他人のクレカ情報提供か　容疑で男子高校生逮捕　約475万件無料公開も",
+   "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003646/",
+   "source": "ITmedia",
+   "published": "2026-12-02T17:20:27+09:00",
+   "keywords": [
+    "クレカ",
+    "他人",
+    "公開",
+    "容疑",
+    "無料"
+   ]
+  },
+  {
+   "id": "5ca16d266d04c9e4",
+   "title": "フォード 独での乗用車生産終了へ",
+   "url": "https://news.yahoo.co.jp/pickup/6604800?source=rss",
+   "source": "Yahoo 経済",
+   "published": "2026-12-02T17:08:10+09:00",
+   "keywords": []
+  },
+  {
+   "id": "96eff0377a962056",
+   "title": "「出社したら1日5000円」──HENNGEが年間2.5億円をかけてまで“雑談できるオフィス”にこだわるワケ",
+   "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003645/",
+   "source": "ITmedia",
+   "published": "2026-12-02T17:00:15+09:00",
+   "keywords": []
+  },
+  {
+   "id": "a99f6c69b2a3dbe7",
+   "title": "自民“消費税 定数削減の並行審議を” 立民“丁寧な審議必要”",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de85092",
+   "source": "NHK 政治",
+   "published": "2026-12-02T16:58:49+09:00",
+   "keywords": []
+  },
+  {
+   "id": "1192934ee6260a5a",
+   "title": "支援金概要 “支給対象は勤労者の半数以上になるよう検討”",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de85056",
+   "source": "NHK 政治",
+   "published": "2026-12-02T16:22:00+09:00",
+   "keywords": [
+    "支援"
+   ]
+  },
+  {
+   "id": "dd1daae889664a3d",
+   "title": "株価 値上がり 午後は利益確定の動き",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84892",
+   "source": "NHK 経済",
+   "published": "2026-12-02T16:00:44+09:00",
+   "keywords": []
+  },
+  {
+   "id": "a633c15a6fb9ca71",
+   "title": "安全保障上重要な土地の取得規制法案 参院で審議入り",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de85013",
+   "source": "NHK 政治",
+   "published": "2026-12-02T15:58:46+09:00",
+   "keywords": []
+  },
+  {
+   "id": "646729ce98f66be1",
+   "title": "薬価改定引き下げへ 市場価格が公定価格を平均4.4％下回る",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de85017",
+   "source": "NHK 政治",
+   "published": "2026-12-02T15:51:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "e4d14e574b20b6d6",
+   "title": "北朝鮮で物価が60%上昇 韓国銀行",
+   "url": "https://news.yahoo.co.jp/pickup/6604792?source=rss",
+   "source": "Yahoo 経済",
+   "published": "2026-12-02T15:42:04+09:00",
+   "keywords": []
+  },
+  {
+   "id": "de2a5f7a147269f5",
+   "title": "AWSからAIネイティブなオフィススイート　「Quick Docs」「Quick Sheets」「Quick Slides」提供へ",
+   "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003640/",
+   "source": "ITmedia",
+   "published": "2026-12-02T15:21:43+09:00",
+   "keywords": [
+    "AI"
+   ]
+  },
+  {
+   "id": "52c067c05a1df799",
+   "title": "ビューカード会員の個人情報4838件漏えい　会員サイト「VIEW's NET」に不正アクセス、サービス停止",
+   "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003639/",
+   "source": "ITmedia",
+   "published": "2026-12-02T15:08:55+09:00",
+   "keywords": [
+    "サービス",
+    "不正アクセス",
+    "漏えい"
+   ]
+  },
+  {
+   "id": "97579033ba232902",
+   "title": "エヌビディア フアンCEO 議会下院の非公開聴取に疑惑否定",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84746",
+   "source": "NHK 経済",
+   "published": "2026-12-02T14:41:55+09:00",
+   "keywords": []
+  },
+  {
+   "id": "f7ebed623eb2cdcb",
+   "title": "自民党本部・官邸襲撃事件 被告に懲役15年を求刑",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84972",
+   "source": "NHK 社会",
+   "published": "2026-12-02T14:34:00+09:00",
+   "keywords": [
+    "求刑"
+   ]
+  },
+  {
+   "id": "9b3322afd951b8c5",
+   "title": "Google、AI検索からのクリック数やクリック率を「Search Console」で確認可能に",
+   "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003635/",
+   "source": "ITmedia",
+   "published": "2026-12-02T14:32:51+09:00",
+   "keywords": [
+    "AI",
+    "可能"
+   ]
+  },
+  {
+   "id": "ff1409229eae9526",
+   "title": "SanDisk製microSD/SDカードがセール中！　Amazonブラックフライデー　UHS-I・U1・Class10対応のmicroSD「SanDisk Ultra」（128GB）が3867円",
+   "url": "https://internet.watch.impress.co.jp/docs/shopping/2161065.html",
+   "source": "INTERNET Watch",
+   "published": "2026-12-02T14:30:00+09:00",
+   "keywords": [
+    "Amazonブラックフライデー"
+   ]
+  },
+  {
+   "id": "4f1d85811575dbfe",
+   "title": "今年の一皿は「背徳グルメ」発表",
+   "url": "https://news.yahoo.co.jp/pickup/6604786?source=rss",
+   "source": "Yahoo 経済",
+   "published": "2026-12-02T14:27:33+09:00",
+   "keywords": [
+    "グルメ"
+   ]
+  },
+  {
+   "id": "a28bea7924a14841",
+   "title": "クロマグロ 日本の「大型魚は漁獲枠25%増」案 最終的に採択",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84957",
+   "source": "NHK 経済",
+   "published": "2026-12-02T14:24:43+09:00",
+   "keywords": []
+  },
+  {
+   "id": "5ad0d277bf5aed52",
+   "title": "カナダ 軍の機密情報も含まれるシステムにサイバー攻撃",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84947",
+   "source": "NHK 社会",
+   "published": "2026-12-02T14:19:59+09:00",
+   "keywords": []
+  },
+  {
+   "id": "c484bf4b67be5704",
+   "title": "【動画】Pickup NEWS（12月2日）",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84650",
+   "source": "NHK 社会",
+   "published": "2026-12-02T14:12:36+09:00",
+   "keywords": [
+    "動画"
+   ]
+  },
+  {
+   "id": "2003affe8e33f0fe",
+   "title": "連合 来年春闘の方針決定「6％中心に5％以上」賃上げ要求",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84948",
+   "source": "NHK 社会",
+   "published": "2026-12-02T14:01:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "5e755fcfcad83267",
+   "title": "宮城山中に女性2人遺体 女子高校生のスマホ見つからず 処分か",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84897",
+   "source": "NHK 社会",
+   "published": "2026-12-02T13:45:15+09:00",
+   "keywords": [
+    "スマホ",
+    "遺体"
+   ]
+  },
+  {
+   "id": "b74bf9bc8192b3a7",
+   "title": "109シネマズ オンラインでのチケット販売停止 不正アクセスか",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84952",
+   "source": "NHK 社会",
+   "published": "2026-12-02T13:43:06+09:00",
+   "keywords": [
+    "オンライン",
+    "不正アクセス"
+   ]
+  },
+  {
+   "id": "ccd353c56fa4abbd",
+   "title": "高市氏 Xに写真「了承得ず」掲載",
+   "url": "https://news.yahoo.co.jp/pickup/6604783?source=rss",
+   "source": "Yahoo 国内",
+   "published": "2026-12-02T13:37:47+09:00",
+   "keywords": []
+  },
+  {
+   "id": "8ef7ab591a2bdb25",
+   "title": "ことし9月の生活保護申請2万1000件余 前年同月比4.8％減少",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84896",
+   "source": "NHK 社会",
+   "published": "2026-12-02T13:17:59+09:00",
+   "keywords": []
+  },
+  {
+   "id": "dd2aeb519d6be472",
+   "title": "高市首相動静 2026年12月1日",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84893",
+   "source": "NHK 政治",
+   "published": "2026-12-02T13:07:40+09:00",
+   "keywords": []
+  },
+  {
+   "id": "13a141ede661ec4c",
+   "title": "馬喰町突き落とし殺人事件“男性なら道連れにされるかも”供述",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84860",
+   "source": "NHK 社会",
+   "published": "2026-12-02T13:06:14+09:00",
+   "keywords": []
+  },
+  {
+   "id": "5daaca39144eba9c",
+   "title": "バフェット氏死去 生前巨額の寄付",
+   "url": "https://news.yahoo.co.jp/pickup/6604780?source=rss",
+   "source": "Yahoo 経済",
+   "published": "2026-12-02T12:59:17+09:00",
+   "keywords": [
+    "バフェット"
+   ]
+  },
+  {
+   "id": "985b87307e8516a9",
+   "title": "茂木外相 ICC分担金 額が決まり次第 速やかに送金の考え",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84926",
+   "source": "NHK 政治",
+   "published": "2026-12-02T12:56:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "1070dce58bfc8096",
+   "title": "米エヌビディア スペースXと連携し宇宙でデータセンター構築へ",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84874",
+   "source": "NHK 科学文化",
+   "published": "2026-12-02T12:53:46+09:00",
+   "keywords": []
+  },
+  {
+   "id": "86aaa0c2f0f9689d",
+   "title": "【きょうのおはBiz12月2日(水)】サイバーセキュリティー最前線",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84789",
+   "source": "NHK 経済",
+   "published": "2026-12-02T12:31:24+09:00",
+   "keywords": []
+  },
+  {
+   "id": "f0e653fc5764e691",
+   "title": "電動ドライバーなど、メイカーズ製品がセール中。Amazonブラックフライデー　3段階可変トルクに対応した電動ドライバーは7104円に",
+   "url": "https://internet.watch.impress.co.jp/docs/shopping/2161063.html",
+   "source": "INTERNET Watch",
+   "published": "2026-12-02T12:30:00+09:00",
+   "keywords": [
+    "Amazonブラックフライデー"
+   ]
+  },
+  {
+   "id": "d74fc6fc1e56b635",
+   "title": "制御システムのリスク分析を学べる無料オンラインセミナー",
+   "url": "https://www.security-next.com/193650",
+   "source": "Security NEXT",
+   "published": "2026-12-02T12:22:00+09:00",
+   "keywords": [
+    "オンライン",
+    "セミナー",
+    "無料"
+   ]
+  },
+  {
+   "id": "040c671467310f76",
+   "title": "スマホ記録抽出令状巡り 違法判断",
+   "url": "https://news.yahoo.co.jp/pickup/6604768?source=rss",
+   "source": "Yahoo 国内",
+   "published": "2026-12-02T12:20:25+09:00",
+   "keywords": [
+    "スマホ",
+    "記録",
+    "違法"
+   ]
+  },
+  {
+   "id": "bf11a890786d40b0",
+   "title": "千葉 女性殺害 元交際相手に警察が女性に連絡しないよう指導",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84908",
+   "source": "NHK 社会",
+   "published": "2026-12-02T12:19:00+09:00",
+   "keywords": [
+    "千葉"
+   ]
+  },
+  {
+   "id": "304ec4def777a36f",
+   "title": "防衛費 関連経費あわせて2031年度GDP比3％程度に 調整続く",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84738",
+   "source": "NHK 政治",
+   "published": "2026-12-02T12:16:55+09:00",
+   "keywords": [
+    "調整",
+    "防衛"
+   ]
+  },
+  {
+   "id": "b939fc2eef37bcf7",
+   "title": "米山隆一元衆院議員 中道を離党へ",
+   "url": "https://news.yahoo.co.jp/pickup/6604765?source=rss",
+   "source": "Yahoo 国内",
+   "published": "2026-12-02T12:00:16+09:00",
+   "keywords": []
+  },
+  {
+   "id": "a5a4d61b12658a49",
+   "title": "「AIを月200回使え、未達なら罰金」　社員5000人に義務付けた企業の結末",
+   "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003598/",
+   "source": "ITmedia",
+   "published": "2026-12-02T12:00:00+09:00",
+   "keywords": [
+    "AI"
+   ]
+  },
+  {
+   "id": "3e0d4a16ad3866ca",
+   "title": "AI生成の“修正パッチ”、4回に3回は「欠陥あり」　1PasswordがChatGPT＆Claudeで6080件検証",
+   "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003599/",
+   "source": "ITmedia",
+   "published": "2026-12-02T12:00:00+09:00",
+   "keywords": [
+    "AI",
+    "修正"
+   ]
+  },
+  {
+   "id": "f63c2bff28ce0d4d",
+   "title": "関文科相 パーティー指摘で陳謝 “今後も丁寧に説明\"",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84831",
+   "source": "NHK 政治",
+   "published": "2026-12-02T11:52:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "07e8ff30ac936467",
+   "title": "「Chrome」が脆弱性229件を修正 - 21件が「クリティカル」",
+   "url": "https://www.security-next.com/193637",
+   "source": "Security NEXT",
+   "published": "2026-12-02T11:41:13+09:00",
+   "keywords": [
+    "修正",
+    "脆弱"
+   ]
+  },
+  {
+   "id": "3ca1bc85ec2fe1f7",
+   "title": "Amazon、1.1兆パラメータのオープンウェイトモデル「Ergo」公開　商用利用可、コーディングやAIエージェント向け",
+   "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003627/",
+   "source": "ITmedia",
+   "published": "2026-12-02T11:40:52+09:00",
+   "keywords": [
+    "AI",
+    "公開",
+    "利用"
+   ]
+  },
+  {
+   "id": "bc1d6fb2eb34d7b8",
+   "title": "インド版Kindleストア、突然のサービス終了発表。購入済みコンテンツはどうなる？【やじうまWatch】",
+   "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2161098.html",
+   "source": "INTERNET Watch",
+   "published": "2026-12-02T11:32:39+09:00",
+   "keywords": [
+    "サービス"
+   ]
+  },
+  {
+   "id": "75e58623c3a98132",
+   "title": "プリンターに貼られているサポート用QRコードからアダルトサイトに転送される事例が英国で発生【やじうまWatch】",
+   "url": "https://internet.watch.impress.co.jp/docs/yajiuma/2161095.html",
+   "source": "INTERNET Watch",
+   "published": "2026-12-02T11:31:45+09:00",
+   "keywords": []
+  },
+  {
+   "id": "421bc2c9e9fec87e",
+   "title": "日本通信の格安SIM/eSIMの申込パックが2100円に！　Amazonブラックフライデー　音声＋データ、またはネットだけの4プランから選択できる「NT-ST2-P」が安い",
+   "url": "https://internet.watch.impress.co.jp/docs/shopping/2161062.html",
+   "source": "INTERNET Watch",
+   "published": "2026-12-02T11:30:00+09:00",
+   "keywords": [
+    "Amazonブラックフライデー",
+    "ネット"
+   ]
+  },
+  {
+   "id": "6bef43da5371829e",
+   "title": "陸自再編案 10年で定員1万人減",
+   "url": "https://news.yahoo.co.jp/pickup/6604760?source=rss",
+   "source": "Yahoo 国内",
+   "published": "2026-12-02T11:03:46+09:00",
+   "keywords": []
+  },
+  {
+   "id": "3b929e71910c4f80",
+   "title": "「HPE Networking COP」に複数の脆弱性 - クリティカルが12件",
+   "url": "https://www.security-next.com/193627",
+   "source": "Security NEXT",
+   "published": "2026-12-02T11:00:17+09:00",
+   "keywords": [
+    "脆弱"
+   ]
+  },
+  {
+   "id": "5b1278dc298add9d",
+   "title": "身寄りのない高齢者 搬送時の実態",
+   "url": "https://news.yahoo.co.jp/pickup/6604759?source=rss",
+   "source": "Yahoo 国内",
+   "published": "2026-12-02T10:59:12+09:00",
+   "keywords": []
+  },
+  {
+   "id": "28dd000a81a0a9ba",
+   "title": "メディアプレイヤー「Fire TV」シリーズが安い！　Amazonブラックフライデー　4K／Wi-Fi 6対応の「Fire TV Stick 4K Plus」は46％OFFの6980円",
+   "url": "https://internet.watch.impress.co.jp/docs/shopping/2161059.html",
+   "source": "INTERNET Watch",
+   "published": "2026-12-02T10:30:00+09:00",
+   "keywords": [
+    "Amazonブラックフライデー"
+   ]
+  },
+  {
+   "id": "49963b7348a72a0c",
+   "title": "NVIDIA、宇宙データセンター向け基盤「Kyber Galaxy」発表　SpaceXと共同設計",
+   "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003621/",
+   "source": "ITmedia",
+   "published": "2026-12-02T10:23:25+09:00",
+   "keywords": []
+  },
+  {
+   "id": "d20655469f596965",
+   "title": "新教科書はデジタル併用 大臣指針",
+   "url": "https://news.yahoo.co.jp/pickup/6604752?source=rss",
+   "source": "Yahoo 国内",
+   "published": "2026-12-02T09:54:52+09:00",
+   "keywords": []
+  },
+  {
+   "id": "a034c1ba640a03e6",
+   "title": "病院Web予約システムに不正アクセス、患者の氏名や予約内容1万2428件漏えいか　富山赤十字病院など",
+   "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003619/",
+   "source": "ITmedia",
+   "published": "2026-12-02T09:37:59+09:00",
+   "keywords": [
+    "不正アクセス",
+    "予約",
+    "漏えい"
+   ]
+  },
+  {
+   "id": "554896264be4529e",
+   "title": "Metaのたまごっちのような「Muse Charm」、299ドルで発売",
+   "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003618/",
+   "source": "ITmedia",
+   "published": "2026-12-02T09:30:41+09:00",
+   "keywords": []
+  },
+  {
+   "id": "4f646296d0690ed6",
+   "title": "ZTEのWi-Fiルーターが安い！　Amazonブラックフライデー　Wi-Fi 7ゲーミングルーター「Inazuma BE7200 Pro＋」は1万6999円",
+   "url": "https://internet.watch.impress.co.jp/docs/shopping/2161053.html",
+   "source": "INTERNET Watch",
+   "published": "2026-12-02T09:30:00+09:00",
+   "keywords": [
+    "Amazonブラックフライデー"
+   ]
+  },
+  {
+   "id": "0eea88708f0f2d27",
+   "title": "「Red Hat OpenShift」にクラスタ管理権限を奪われる脆弱性",
+   "url": "https://www.security-next.com/193616",
+   "source": "Security NEXT",
+   "published": "2026-12-02T09:24:49+09:00",
+   "keywords": [
+    "脆弱"
+   ]
+  },
+  {
+   "id": "a2dfacbe4b32471d",
+   "title": "「Joomla」にあらたな脆弱性 - 前回から1週間で再度更新",
+   "url": "https://www.security-next.com/193621",
+   "source": "Security NEXT",
+   "published": "2026-12-02T09:24:00+09:00",
+   "keywords": [
+    "脆弱"
+   ]
+  },
+  {
+   "id": "dd4f4a554080efcc",
+   "title": "全国の警察に「サイバー被害110番」　企業向け通報窓口、専門人材が受け付け",
+   "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003615/",
+   "source": "ITmedia",
+   "published": "2026-12-02T08:50:01+09:00",
+   "keywords": [
+    "被害"
+   ]
+  },
+  {
+   "id": "7d7781996a0252e0",
+   "title": "AWS、AIエージェントのルール違反を自動推論で防ぐ「AWS Greenlight」をプレビュー公開",
+   "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003614/",
+   "source": "ITmedia",
+   "published": "2026-12-02T08:43:53+09:00",
+   "keywords": [
+    "AI",
+    "公開"
+   ]
+  },
+  {
+   "id": "b10f51ddd0a275a0",
+   "title": "「109シネマズ」不正アクセスのおそれ、チケットオンライン販売停止　劇場での当日販売のみに",
+   "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003613/",
+   "source": "ITmedia",
+   "published": "2026-12-02T08:39:03+09:00",
+   "keywords": [
+    "オンライン",
+    "不正アクセス"
+   ]
+  },
+  {
+   "id": "839f830fe06d0a05",
+   "title": "プラグが180°回転して向きを自在に調整できる回転タップ、サンワサプライが発売",
+   "url": "https://internet.watch.impress.co.jp/docs/news/2160828.html",
+   "source": "INTERNET Watch",
+   "published": "2026-12-02T08:30:00+09:00",
+   "keywords": [
+    "調整"
+   ]
+  },
+  {
+   "id": "7a3ce787dd572716",
+   "title": "「投資の神様」バフェット氏死去",
+   "url": "https://news.yahoo.co.jp/pickup/6604747?source=rss",
+   "source": "Yahoo 経済",
+   "published": "2026-12-02T08:25:42+09:00",
+   "keywords": [
+    "バフェット",
+    "投資"
+   ]
+  },
+  {
+   "id": "1d30a04bd347fbdc",
+   "title": "Metabase のパスワードリセット機能における SQL Injection の脆弱性（Scan Tech Report）",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/02/56950.html",
+   "source": "ScanNetSecurity",
+   "published": "2026-12-02T08:15:02+09:00",
+   "keywords": [
+    "脆弱"
+   ]
+  },
+  {
+   "id": "660fae4564c646db",
+   "title": "Okta Blog 第22回 最先端AIモデル「GPT 5.5 Cyber」と「Mythos」を用いた脆弱性探索パイプライン構築と人との協調",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/02/56949.html",
+   "source": "ScanNetSecurity",
+   "published": "2026-12-02T08:10:02+09:00",
+   "keywords": [
+    "AI",
+    "脆弱"
+   ]
+  },
+  {
+   "id": "58f5cae144c05150",
+   "title": "同環境のブログ用ソフトの脆弱性を悪用か ～「RAGTAG Online」不正アクセスで延べ約120万件流出の可能性",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/02/56948.html",
+   "source": "ScanNetSecurity",
+   "published": "2026-12-02T08:05:11+09:00",
+   "keywords": [
+    "不正アクセス",
+    "可能",
+    "脆弱"
+   ]
+  },
+  {
+   "id": "134ba20505e80156",
+   "title": "異常な予約データの登録で不正アクセスが発覚、「モスのネット注文」で最大10万件漏えいの可能性",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/02/56947.html",
+   "source": "ScanNetSecurity",
+   "published": "2026-12-02T08:05:08+09:00",
+   "keywords": [
+    "ネット",
+    "不正アクセス",
+    "予約",
+    "可能",
+    "最大",
+    "漏えい"
+   ]
+  },
+  {
+   "id": "c9165d4863539be2",
+   "title": "三菱UFJ eスマート証券がメンテナンス作業中に実際の取引と異なる「約定通知」「失効通知」を誤送信",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/02/56946.html",
+   "source": "ScanNetSecurity",
+   "published": "2026-12-02T08:05:05+09:00",
+   "keywords": []
+  },
+  {
+   "id": "75e66288c1a80e50",
+   "title": "エポスカード利用者の個人情報が漏えい ～ 丸井グループが利用するマーケティング支援ツール「KARTE」に不正アクセス",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/02/56945.html",
+   "source": "ScanNetSecurity",
+   "published": "2026-12-02T08:05:02+09:00",
+   "keywords": [
+    "不正アクセス",
+    "利用",
+    "支援",
+    "漏えい"
+   ]
+  },
+  {
+   "id": "fb92b1dd95eebb20",
+   "title": "GMOサイバーセキュリティ byイエラエ、「AIホワイトハッカー侵入テスト」を100社限定で無償提供",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/02/56944.html",
+   "source": "ScanNetSecurity",
+   "published": "2026-12-02T08:00:08+09:00",
+   "keywords": [
+    "AI"
+   ]
+  },
+  {
+   "id": "d58227881e337daf",
+   "title": "オンラインセミナー「5社の解説を一度に聴ける、SCS★3対策セミナー【無料の簡易診断付き】」12/15開催、HENNGE 川田氏登壇",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/02/56943.html",
+   "source": "ScanNetSecurity",
+   "published": "2026-12-02T08:00:03+09:00",
+   "keywords": [
+    "オンライン",
+    "セミナー",
+    "無料"
+   ]
+  },
+  {
+   "id": "5ad76a1e761f2c5b",
+   "title": "6口個々に「オン／オフする曜日・時間」を設定できるコンセントタイマー「TAP-RT1N」、サンワサプライ発売",
+   "url": "https://internet.watch.impress.co.jp/docs/news/2160825.html",
+   "source": "INTERNET Watch",
+   "published": "2026-12-02T07:30:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "796b43f8d5a2b8b0",
+   "title": "TP-Link、挿したままでも邪魔になりにくい小型USB Wi-Fi 6子機「Archer TX10U Nano」発売　12月9日までの予約で15％オフ",
+   "url": "https://internet.watch.impress.co.jp/docs/news/2160950.html",
+   "source": "INTERNET Watch",
+   "published": "2026-12-02T07:00:00+09:00",
+   "keywords": [
+    "予約"
+   ]
+  },
+  {
+   "id": "c098e4dcce6f7c84",
+   "title": "大阪 堺 2階建て集合住宅が全焼する火事 2人死亡 3人けが",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84768",
+   "source": "NHK 社会",
+   "published": "2026-12-02T06:43:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "12330d08076ce105",
+   "title": "全国の都道府県警察に、法人からのサイバー攻撃被害通報を受け付ける「サイバー被害110番」開設",
+   "url": "https://internet.watch.impress.co.jp/docs/news/2160954.html",
+   "source": "INTERNET Watch",
+   "published": "2026-12-02T06:30:00+09:00",
+   "keywords": [
+    "被害"
+   ]
+  },
+  {
+   "id": "de20e2f66d442846",
+   "title": "海外進出の日系企業“競争相手は中国企業”回答増加 JETRO調査",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84733",
+   "source": "NHK 経済",
+   "published": "2026-12-02T06:23:29+09:00",
+   "keywords": []
+  },
+  {
+   "id": "adedb7652e8f1d4d",
+   "title": "クールジャパン機構は「期限待たず廃止すべき」有識者会議",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84744",
+   "source": "NHK 経済",
+   "published": "2026-12-02T06:22:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "4f7bdcf16ce364ac",
+   "title": "NTTら3社、Open APNに対応する光ネットワークコントローラ技術を開発、大規模実証を実施",
+   "url": "https://internet.watch.impress.co.jp/docs/news/2160866.html",
+   "source": "INTERNET Watch",
+   "published": "2026-12-02T06:00:00+09:00",
+   "keywords": [
+    "実証"
+   ]
+  },
+  {
+   "id": "81981a4afae10d63",
+   "title": "核兵器禁止条約会議で被団協「原爆は悪魔の兵器」廃絶を訴え",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84752",
+   "source": "NHK 社会",
+   "published": "2026-12-02T05:51:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "d8d4f40c6474bbd0",
+   "title": "馬喰町駅 突き落とし ホームドア未設置の別の駅も立ち寄ったか",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84730",
+   "source": "NHK 社会",
+   "published": "2026-12-02T05:14:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "c2a2a6c762dab5ce",
+   "title": "笹子トンネル事故14年 インフラの撤去や集約化の動き広がる",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84675",
+   "source": "NHK 社会",
+   "published": "2026-12-02T04:55:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "c74f46365c02f3ea",
+   "title": "へその緒つながったまま胎児の肺手術成功 国内初 大阪大",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84705",
+   "source": "NHK 科学文化",
+   "published": "2026-12-02T04:52:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "be0a1551b893dc38",
+   "title": "“ルフィ”広域強盗事件 詐欺グループトップにきょう求刑",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84699",
+   "source": "NHK 社会",
+   "published": "2026-12-02T04:36:00+09:00",
+   "keywords": [
+    "求刑"
+   ]
+  },
+  {
+   "id": "9b83295eb9a689e2",
+   "title": "宮城山中2人の遺体 容疑者の車 合流の翌日以降 山に向かったか",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84737",
+   "source": "NHK 社会",
+   "published": "2026-12-02T04:32:00+09:00",
+   "keywords": [
+    "容疑",
+    "遺体"
+   ]
+  },
+  {
+   "id": "e41f152783b62ce8",
+   "title": "定数削減 消費税減税 与党“並行審議を”野党“関大臣を追及”",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84743",
+   "source": "NHK 政治",
+   "published": "2026-12-02T04:30:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "f1e8ea58f02f5e3d",
+   "title": "円相場 一時1ドル＝160円台後半に FRBの利上げ観測で",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261202de84751",
+   "source": "NHK 経済",
+   "published": "2026-12-02T03:35:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "4421a43c5464d734",
+   "title": "経済産業省 データセンター建設適地を紹介で整備加速へ",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84722",
+   "source": "NHK 経済",
+   "published": "2026-12-01T23:21:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "741cceaffed4d47e",
+   "title": "ユーロ圏 11月の消費者物価指数3.7％上昇 利上げの見方強まる",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84712",
+   "source": "NHK 経済",
+   "published": "2026-12-01T23:12:26+09:00",
+   "keywords": []
+  },
+  {
+   "id": "f52106f16b24209d",
+   "title": "コミュニティサイトで登録情報の改ざんや情報流出 - ミツカン",
+   "url": "https://www.security-next.com/193576",
+   "source": "Security NEXT",
+   "published": "2026-12-01T22:59:44+09:00",
+   "keywords": []
+  },
+  {
+   "id": "c3ec089739bce16d",
+   "title": "小林製薬 委託先で削除されなかった顧客情報が漏えい",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84710",
+   "source": "NHK 社会",
+   "published": "2026-12-01T22:44:47+09:00",
+   "keywords": [
+    "漏えい"
+   ]
+  },
+  {
+   "id": "f1b8e0d9845a0ed2",
+   "title": "情報通信ネットワーク・登記簿図書館　顧客情報漏えいか",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84709",
+   "source": "NHK 社会",
+   "published": "2026-12-01T22:43:13+09:00",
+   "keywords": [
+    "漏えい"
+   ]
+  },
+  {
+   "id": "0ab06658cfd2b82e",
+   "title": "個人情報を含む行政文書ファイルが所在不明 - 厚労省",
+   "url": "https://www.security-next.com/193571",
+   "source": "Security NEXT",
+   "published": "2026-12-01T22:35:57+09:00",
+   "keywords": []
+  },
+  {
+   "id": "8edaa49d0f0c32a5",
+   "title": "地域スーパーやガソリンスタンド維持へ 税負担軽減を検討",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84707",
+   "source": "NHK 経済",
+   "published": "2026-12-01T22:27:26+09:00",
+   "keywords": []
+  },
+  {
+   "id": "f21a6a1257352774",
+   "title": "三井ショッピングパークアプリで会員情報が流出",
+   "url": "https://www.security-next.com/193159",
+   "source": "Security NEXT",
+   "published": "2026-12-01T21:36:02+09:00",
+   "keywords": []
+  },
+  {
+   "id": "67ac72207b2d13b2",
+   "title": "サイバー攻撃で受講者の個人情報が流出 - NHK文化センター",
+   "url": "https://www.security-next.com/193565",
+   "source": "Security NEXT",
+   "published": "2026-12-01T21:26:50+09:00",
+   "keywords": []
+  },
   {
    "id": "f9ba3fdb374320e0",
    "title": "半導体量産へ膨らむ通勤需要に連節バス 通常の1.7倍で130人乗車 朝8時台は全便満車の路線で実証実験",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9memZEUUdkWk5ESTIzdUZOWGRZS3FJVkY4eHYwc0EtWW1PWUFXTEJBVUZLRnhPM2U2SS1UVmwzZG1reVdFNEMwemJHYWhjNXhiNlRfckVZSVo1WkdldktkLXA0WWQ?oc=5",
    "source": "TBS NEWS DIG",
    "published": "2026-12-01T21:05:00+09:00",
-   "keywords": []
+   "keywords": [
+    "バス",
+    "実証"
+   ]
   },
   {
    "id": "f50d078ab9463564",
@@ -1740,7 +2981,7 @@
    "published": "2026-12-01T21:02:54+09:00",
    "keywords": [
     "千葉",
-    "女性死亡"
+    "容疑"
    ]
   },
   {
@@ -1749,7 +2990,9 @@
    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84562",
    "source": "NHK 社会",
    "published": "2026-12-01T21:00:02+09:00",
-   "keywords": []
+   "keywords": [
+    "原則"
+   ]
   },
   {
    "id": "f075ec43c2113663",
@@ -1790,8 +3033,7 @@
    "source": "TBS NEWS DIG",
    "published": "2026-12-01T20:47:00+09:00",
    "keywords": [
-    "大賞",
-    "流行"
+    "山梨"
    ]
   },
   {
@@ -1808,7 +3050,9 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01VXgxZ2NWV2JNT2FDT2lpOFg3TzB6TGxkOF9FaXB5T1EtYTliVEFTNnZmbGhyeEctdHNkQkVsVnRaeW1LLWdMUTYtTWhqckV5aVdSak9adWxYWHo3bHh6aVF4bms?oc=5",
    "source": "TBS NEWS DIG",
    "published": "2026-12-01T20:37:00+09:00",
-   "keywords": []
+   "keywords": [
+    "山梨"
+   ]
   },
   {
    "id": "ddde0f3849e41c3b",
@@ -1824,7 +3068,10 @@
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5nS0Y2R0pDb0J4VTVfRkhQZDZWQVBEWkFoOEJvLVlUcl9HYmpQZk5VQ2FCQUw0cFY0Z184WnhRWXJxVkZ2RFVPRlVOV1ZoRktuZWpkeDZRYmxZTURMSXJucWZfRmN1RDAtN0NfMU1yN2FLQQ?oc=5",
    "source": "テレ朝NEWS",
    "published": "2026-12-01T20:32:08+09:00",
-   "keywords": []
+   "keywords": [
+    "クレカ",
+    "他人"
+   ]
   },
   {
    "id": "35edabd4945e3def",
@@ -1832,7 +3079,12 @@
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBid3dyRUFpWGdEWDliV0daV3lyMEJ5d0l3cjdKUkFMLXdWTlM4WXYxTE5PU19vNkFKYjNLcWlzanNZT2Y3MmphOFNuMVY2aGdjOWE5eXNGNA?oc=5",
    "source": "TBS NEWS DIG",
    "published": "2026-12-01T20:32:00+09:00",
-   "keywords": []
+   "keywords": [
+    "医療",
+    "山梨",
+    "支援",
+    "調整"
+   ]
   },
   {
    "id": "fb833f754e5eb76f",
@@ -1848,7 +3100,9 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54Y0JnRVU5SjlUNTFUakZWUkFnV05UQ3l1S0dsNW52ZHNPZDktNjNBYWswX2o3MzBKZDYyWUliOUxRUHFIMFphWGxMb01MbFI0QUdYVUVFSDBCZXVtWHVyY1N2OTY?oc=5",
    "source": "TBS NEWS DIG",
    "published": "2026-12-01T20:30:00+09:00",
-   "keywords": []
+   "keywords": [
+    "原則"
+   ]
   },
   {
    "id": "691717c3d11665d3",
@@ -1857,7 +3111,8 @@
    "source": "TBS NEWS DIG",
    "published": "2026-12-01T20:30:00+09:00",
    "keywords": [
-    "食品"
+    "バス",
+    "山梨"
    ]
   },
   {
@@ -1866,7 +3121,9 @@
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zN2VnUVdjM0ZaaWpabXc2bllsLU9NMjVvck1VMk9LZEtHcTdOX3BibVBkcjRibWNuSkF0WnYzOHg5SGVOS05kb1lrNXJpZw?oc=5",
    "source": "FNNプライムオンライン",
    "published": "2026-12-01T20:30:00+09:00",
-   "keywords": []
+   "keywords": [
+    "陽気"
+   ]
   },
   {
    "id": "11328220aa0beca9",
@@ -1882,9 +3139,7 @@
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WRFBZOFpjNVJlY3BNOHVLcnRVbDF4R25XakRaaHdaN25kSXFQWDdKN3VxcFRiYmctMWw5eW5MX2RlNjJaaFF2aURORVBZWTM3ajZpc3RnSU5iLVo1WF92QXg1M2o3ZkRRdFl3ZjRQZ0kxT1RtVE1KVldBTGpNckE?oc=5",
    "source": "Yahoo!ニュース",
    "published": "2026-12-01T20:26:18+09:00",
-   "keywords": [
-    "選出"
-   ]
+   "keywords": []
   },
   {
    "id": "5d51ade1afc2e1c2",
@@ -1893,1167 +3148,6 @@
    "source": "Yahoo!ニュース",
    "published": "2026-12-01T20:25:28+09:00",
    "keywords": []
-  },
-  {
-   "id": "830b981b3251f9f3",
-   "title": "ベビーシッターなど利用 最大年間10万円減税案 来年度税制改正",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84669",
-   "source": "NHK 主要",
-   "published": "2026-12-01T20:23:18+09:00",
-   "keywords": []
-  },
-  {
-   "id": "3a0904752f9287f4",
-   "title": "糖尿病治療薬「マンジャロ」不適正な医療機関への供給制限を開始 田辺ファーマ",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE00T0tkeDJjN2lnYVZCcU40aS1EMHdFVGZIM2xUcXM5dUJyRVZFWUVQU1pSajFjZ1JfaXNRRHVuUkV0NldPN0UwNWdoV0I0b21ySVNwTnp0QWZNLVg0ZVo4SVZCVnRUQ05UemU5MVZPRUpIUQ?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-01T20:23:09+09:00",
-   "keywords": []
-  },
-  {
-   "id": "07d223731a7c0e7b",
-   "title": "【記録的高温】12月スタートは10月並の暖かさ 12月の観測史上最高も（広島天気）",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBaVTB0T284QnBQaUJ5MGZ0VlBmejZGSWM3SzE4Yl9FYzhlVFBrSGw3Q3FvQTJDRkdfeVJENjdEUUYyQlhsV1M3Z09ZOWhnOWlMSG03SWUzQQ?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-01T20:18:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "7b74d981db34803d",
-   "title": "【りくりゅう・木原龍一さん】幼少期“そっくり璃来”がお気に入り＜芸能動画＞",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmdGsxN3RmVWZHeTh6cFdtZmFQSWJUR3Nvc3FjMU0xNGxLdkFIekNtQkJVTGlpMTdQQjlRcDVlZHNZTXkxdXB4ZkdRdUd4dkhzbHpsS0RNdFRxNmRzaWdGWUhxLXR5ZnNZTDZWSE5RbW4?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-01T20:17:21+09:00",
-   "keywords": []
-  },
-  {
-   "id": "f0ca4fd42658aa44",
-   "title": "容疑者は現役警察官 拳銃窃盗疑いで逮捕「それでも私はやってない」 自宅から拳銃と実弾押収も否認",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nNEROV2NBSm5kaUg0SDhoMWJyX01kSmFMQW84RndDdTg1S1dwSldmbmNYbFhtVURucGh1YjBKT2hDLWZiaTF0LWxKU3BQaFltd3hQY3FacUU5dGU0VUFXcEd0eHlBWlV0cHBrYnhGVmdhNlI0NmdaclZkdTJqUFE?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-12-01T20:17:19+09:00",
-   "keywords": []
-  },
-  {
-   "id": "5d7cd43cc6c02622",
-   "title": "【速報】路線バスと自転車と衝突 負傷者がいる模様＝静岡市",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE83SUFXTjZUYlZaX1c5a3hucEw0eXJqR09sd2lZdTNzaEh1SUJkM1B5aHZsU0x3amNDbHp0Rk9wa2hwdFNwUDB2eURPbG9pZ3hNSDBNMEc0UQ?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-01T20:15:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "6dd7c91ec7ff8db1",
-   "title": "被害に遭わないためには？ 他人のクレカや電子決済サービスを乗っ取り使用 中国籍の男3人逮捕",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1iZzdCNFhCQWd2el9Sc083NkZyMzVKdElwZ2NXbDdVZl9wYmpKbmUwTW5wenQtcVg1MW9zQ29SNk81V3JScm1Dc2ZfODZPdFMwX0RpVTF5SQ?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-01T20:15:00+09:00",
-   "keywords": [
-    "中国籍"
-   ]
-  },
-  {
-   "id": "e6a8f218520f4c22",
-   "title": "“10年に1度”の暖かい12月…東京20℃超に28年ぶり長雨も 原因は規格外「ゴジラエルニーニョ」か 気象予報士が解説【Nスタ解説】",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE01SDBiTklzb0xrb3puT3dIRV9STDd1endOQkFYRGYxUmdrWTZRTnpacVhaNEpQX3dhdFVfSUlHV1JvMUh1UG1sNXkxd0dzYm1RSGVJbzF3VQ?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-01T20:12:00+09:00",
-   "keywords": [
-    "予報"
-   ]
-  },
-  {
-   "id": "afc0aed8aba7b5dc",
-   "title": "みなと大通り公園 LED10万個で彩る 点灯式も【イルミネーション中継(2)】",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5kMWpkT1l2YTg1N0tjREJpWW4zbDJia0RwYjQ5cHVJMGd0TzVBM1ZvaGJyY2dsZl9LRV94OWoxNjZxWlFzTkxwUXZZZ0pCUXFfUllrQjYyTQ?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-01T20:09:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "11baddd959ca1a00",
-   "title": "京都市、東京で企業誘致セミナー 市長「ビジネス都市として発展」",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFByVmZPTWNPaUl3clpwd3RSNEtpaUNremhObDhWMnJwMHNIeWd5QjNrYUJ4Q3FCT1JWQjlwVVc4UkRXenFoWTYwSU9GV0ZzY0Q4cHhVNEdtNExBejFIcksybjUxYjdtM2hRM3AxVA?oc=5",
-   "source": "日本経済新聞",
-   "published": "2026-12-01T20:07:33+09:00",
-   "keywords": []
-  },
-  {
-   "id": "7bafcf903eb7a08b",
-   "title": "海外企業の上場誘致、東証の枠組みに外務省が参画",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kdnJtS0xhTTlIM3pSZjVfNXVqay1idlI4WmR2dWRrSmZiTG4xS0JRVEJOeDZlQmxJWGZVQW03NGg3M0VaUi1zU25VT1RUU1RKdExCa3BWVDExdHdPZ0hxd0NnT1NpVVoweWMySw?oc=5",
-   "source": "日本経済新聞",
-   "published": "2026-12-01T20:06:29+09:00",
-   "keywords": [
-    "海外"
-   ]
-  },
-  {
-   "id": "b804133c153fcec0",
-   "title": "年末年始の高速道路の渋滞、下りは12月30日、上りは来年1月2日と3日がピーク",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ldWV5N2xMR01vNmlNMWk3enpjb2dwN0hXanlBc2ZMV3h1ak9qbGpyU3hPVWlzcVIycUtqSERGRm1MOVN1SE84UmVtMVotRWI5RGl5Y0d1bS1OTFVMZ2EtV0lOMUdObnRrVnVXcEQ2UGdKZw?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-01T20:03:10+09:00",
-   "keywords": []
-  },
-  {
-   "id": "2cca1737730f2a70",
-   "title": "米国株“23時間取引”に拡大へ 何が起きる？ 日本への影響は",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sX1lFWmYwaVoxWlhCN0hNQU85TFdSa3ZIbU1MQl9oQ3JlVGZLLV9SX2ljSUtzcktVRnBrOXJYMi0taDRaSkpJWEd0N2ZzeFVRUktuSlZDbGJPblpabmdKTk9PQVRydlFsaHBnQ1NlaDhrUQ?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-01T20:02:19+09:00",
-   "keywords": [
-    "拡大"
-   ]
-  },
-  {
-   "id": "8f5099b709707ed9",
-   "title": "マンジャロ不適切使用「重く受け止め」 木原官房長官",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1sY001UVVndUV0OUh2NVNWakJlUGk4NjVNSWhvcGV4QTdVM0VqTlI5MlRVSmlaQUJ5UE5OaE9XSlNUa2U3QTk3ZGhxTFNtNnBiaGwxV3c0OVNCS090VTNFWFRVeHhyZkZXVncxZGJVYnozOWM?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-01T20:02:11+09:00",
-   "keywords": []
-  },
-  {
-   "id": "17ee6d22941c1bff",
-   "title": "12月なのに、半袖の外国人も…国宝・松本城では恒例「冬囲い」19度まで気温上がり、長野県内の広い範囲で10月並みの陽気に",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE96N0tuVm5DbG9mclJURmlud1IxR3FKamtxYWNybEVnM0FqM18xRUtwbWdzY0VjbjQteUcyY21VRHROaEoxWml5Mk9WTF90LWtiR2E4bTF6VQ?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-01T20:00:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "04d6c45a08f422ad",
-   "title": "富山市長が語った人口水増しの背景に「これでいいんだろう」の空気 法令を守らなくてもいいという「市役所文化」が存在",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZdGJkUmlRUUh5cENZeGw3dWtrclhpamtPaTBTWmpmalZUX1JvYklJSkdjMkJzcnREdFB5MmRmcHduZGtnWXAxeDhfS29XLWxOZEZIT2w3djBlU2VNVXBwQWN2SGQ1QW95SEstdThMZWpsRlBvMy1MazU2R2U3LVE?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-12-01T19:58:20+09:00",
-   "keywords": []
-  },
-  {
-   "id": "f7365e613a788820",
-   "title": "【近畿の天気】2日（水）は晴れてあちこちで20℃予想 全域で小春日和 傘の出番はなさそう",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4yQXRfb2FMbTNsMzljNXlNaGZfaXR5OVRXdDRKNHdGWU1pQlhta0JtZG5DSDJaVnVoYUNFUGdTQjlTak5VYzFZN2hPVlAycXppb09SM25jS1BKSEJYY1loVDlkcDU?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-01T19:56:03+09:00",
-   "keywords": []
-  },
-  {
-   "id": "4d4cb720ef16bab7",
-   "title": "1億個超えの大ヒット！「目印チャーム」に、バッグを埋める「ぬいぐるみ」… 広がる若者の自己表現",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vNk9sOWxQLWRpRWpBQ3FYMTQ3dXQyakwwVWc0THJmYlRBQkNsRVA2WDlhMll4RDdpaG50b2RSUDdjX0JOanRYT3R1dlpnY2ZRcDdPbC1nNHA5MGM5M3h0NUpHbHo?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-01T19:55:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "c5de5ea1935f61b9",
-   "title": "関原翔さん死去 戦い抜いたと父",
-   "url": "https://news.yahoo.co.jp/pickup/6604711?source=rss",
-   "source": "Yahoo 主要",
-   "published": "2026-12-01T19:54:26+09:00",
-   "keywords": []
-  },
-  {
-   "id": "211bfcf911617b30",
-   "title": "徳島 阿波市の前市長を再逮捕 1800万円余詐取か",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84645",
-   "source": "NHK 社会",
-   "published": "2026-12-01T19:52:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "26bac64f0c61b323",
-   "title": "女性突き落としの中国籍の男 犯行直前のホームでも母親に電話 夕方 “日本に行けない”と言われ「事件考えた」 電車に乗りながら下見か（FNNプライムオンライン（フジテレビ系））",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKcGduZEwwR2xPaWc5WEVrTWNwN0Z3b0hUWXJUaGZZczBRRUU3eVVpSUdEeC1WOEtPR3l6cVNTTnJRRmZPU3BwV3lWSW1lVTVaNkRvNU1NS0FGTWVHS3hmcnFIU0lMakpOS1FuTWtEQXk1b255akNMeEJldERwOTQ?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-12-01T19:48:22+09:00",
-   "keywords": [
-    "ホーム",
-    "中国籍"
-   ]
-  },
-  {
-   "id": "edb8ca36979aecc5",
-   "title": "ハウステンボス 16年ぶり刷新のイルミネーション「ザ・スターライト・ミリオン」開催中 点灯の瞬間を現地から中継",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aako3TVBWaG1aOHd1UXNzSzNHRWtGd1dpM2JJaGpKV2pxOEg3TGJETDJVaC0tUUlJcl9aNXE2OTNBN2F3MmE3OEtsOEJLTTI1ZWNOWTRhRmFSQ04ySHpNUm85UHQ?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-01T19:45:00+09:00",
-   "keywords": [
-    "開催"
-   ]
-  },
-  {
-   "id": "8caafb8376da8f4c",
-   "title": "世界四大珍獣のコビトカバに「ゾウの親戚」も！動物園の赤ちゃん続々誕生 千葉ではカピバラと触れ合いも【Nスタ】",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBrNkMtTG1RUnZpemk1MTdvQnhHTmRoSklyTWU3dmNOeE45WU5vTkU1LW9tTzdhbjcybHZqMWJHd2FIN2cwZW5PMVB0bHphT2Z0MFhRV0FBYw?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-01T19:43:21+09:00",
-   "keywords": [
-    "千葉"
-   ]
-  },
-  {
-   "id": "93487dbb860500da",
-   "title": "イランの脅威 トランプ氏と電話会談 イスラエル新政権樹立目指すアイゼンコット氏",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5NU2htd01lckJ1QXpZOVo0ZUpUYTBkRzRjcHdsTlF0bDNMLS01Wll0aGxHQkNvSENnRmdRSlR5V25XRG83TWJjbUJzd3E3VTVSbFdJOUhBZ00za1lRUU55eW5EeWtORFp4MzdEWF9QQUJ2YjBMY25ZNXJ3?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-01T19:43:12+09:00",
-   "keywords": [
-    "イラン"
-   ]
-  },
-  {
-   "id": "1bd702b144ea49d3",
-   "title": "「ダウン脱いでセーター1枚でも暑い」12月1日の富山県内は5地点で20℃超え 秋ヶ島20.8℃、富山20.3℃、来週も20℃超えの可能性",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGZG5WQlhMWlFHUUs4cHRmVHg0RVNpMGo1c3JId2xlS3U3WGxBWTJod3M4RG95NkJoTjd6b3I4czRCWHQ1MF9FN19Fd0NudEdXRHAteGlndTBTVmVWYUVBQ2JoWEQ?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-01T19:43:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "db8466a8304ec02d",
-   "title": "20代女性殺害疑いで男を逮捕 千葉",
-   "url": "https://news.yahoo.co.jp/pickup/6604710?source=rss",
-   "source": "Yahoo 主要",
-   "published": "2026-12-01T19:42:08+09:00",
-   "keywords": [
-    "千葉"
-   ]
-  },
-  {
-   "id": "499d1066a74bb62f",
-   "title": "特殊詐欺「だまされないで」被害後を絶たず 県警本部長注意呼びかけ 鹿児島県議会",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1qd2xtWjNjbzFGTk1pd051d2ZpcUs1TVRvRERTd3VfblhaR0wtQVEwXzJTRGwxMHU5bEhNY2VpN1RCMm1rZHF4UG53T09DTmg3SVZMX0hSWQ?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-01T19:42:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "76568707da030db7",
-   "title": "福島から埼玉の中学校へ片道約3時間…週末ごとに通う65歳・剣道七段の地域指導員 部活動改革で初心者ばかりの剣道部が急成長（FNNプライムオンライン）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IeGt5Vkx6WVkwQUMyazVRbXlrZ0U3eUNGVUtqSF85M1YxcW96dUNidlRCbFNnZktNeThiMVFfSTNhdk1EcE9kQ01ZQ2FTeUJrdjVjRjBfeHk3RkNGRDdpTnlZYS1Eend4S1pBekI0a2xCMzk0WFBWMEV1eGduTlE?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-12-01T19:41:23+09:00",
-   "keywords": [
-    "埼玉",
-    "活動"
-   ]
-  },
-  {
-   "id": "a48cfce24ebacdfd",
-   "title": "「隣の建物に延焼しそう」空港そばの自動車整備会社で火事 車7〜8台と隣接する会社に延焼するもけが人なし 福岡市",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ybVNXUDB5cGNHLW5qcFZDRTFXRmVISnREcUg4SThUd3VnaVpFVGtyNFJJOTVpVkFuV09uaE9iRU9tR2l6YlhmeVBlSHNhNUN3QTI1TkZwUG5iT21pMWZPMmhmVnVxNmFlUEwyc3hWSGJpTmlkT1VMTWZMdmZQQjQ?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-12-01T19:40:34+09:00",
-   "keywords": []
-  },
-  {
-   "id": "10701c67bfac347c",
-   "title": "あすも晴れてポカポカ陽気 厚手の上着は邪魔に？大阪20℃予想 季節外れの暖かさは1週間程度続く見込み しばらく冬コートの出番なし【12月2日の天気】",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE80SnNaZGh3UmltX1YzQlViemxReTBXX1hwQzBJWGV2RmZSVmdrZFRiUHFhcUFsQkVkYUt0eDgtdFUwMDBnUzlyOFoxLXlTMDlqV1d2eS13aw?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-01T19:40:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "6fcaddb1d75f82b3",
-   "title": "北朝鮮キム総書記 国賓として中国を訪問 習主席と首脳会談",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84303",
-   "source": "NHK 主要",
-   "published": "2026-12-01T19:38:00+09:00",
-   "keywords": [
-    "北朝鮮",
-    "国賓",
-    "書記"
-   ]
-  },
-  {
-   "id": "b6c5f0ca1cb77547",
-   "title": "“マンジャロ郵送”対馬市での引き受け停止 韓国人の殺到が背景か",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9KTlY1WUNvY2lib3BPcWFnNWNIbnIzdFIyQUVEZEkwNkdTTHVWNVZjTWg1TjdqQWhMS25zTmItOFBwVW9CdEJxc2JpQVdHSVlPTmxLMHUySnNRbERYM25Sci1mOFhzNEhOQWRUSzVpbnNMam5nTkxIck9n?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-01T19:35:24+09:00",
-   "keywords": []
-  },
-  {
-   "id": "66463b04f99d2467",
-   "title": "車が対向車線はみ出しトラックに正面衝突か 国道で4台絡む事故 3人けが 静岡（FNNプライムオンライン（フジテレビ系））",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyZ1ZlMHphRGphVWZVZ1EwOEI4M3oza041LUN0VkFnUm5wZ3U1VUlQa1pDSDZpSjkwNUU4TlF1MjNwRkxBUnp0aGFCRkMtRjJqNi1Jc1Y1Y3dMVUFRRTkwdzREWklnc3Axdm9jRjdlZ0pEZE5nUjV0cm0xcWpDaGM?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-12-01T19:34:19+09:00",
-   "keywords": []
-  },
-  {
-   "id": "fc0b50e235fc7040",
-   "title": "馬喰町駅 突き落とし殺人事件 15分ホームうろつき相手探したか",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84633",
-   "source": "NHK 主要",
-   "published": "2026-12-01T19:33:31+09:00",
-   "keywords": [
-    "ホーム",
-    "馬喰町"
-   ]
-  },
-  {
-   "id": "86f3219ee24eb802",
-   "title": "青森 今別町 高野崎沖で「2人流された」通報 海保が捜索",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84175",
-   "source": "NHK 社会",
-   "published": "2026-12-01T19:31:03+09:00",
-   "keywords": []
-  },
-  {
-   "id": "14eca1ed64b5cfe0",
-   "title": "【東京都】12/2の天気予報（FNNプライムオンライン（フジテレビ系））",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5d0QyN1FLVUJUcks2b01lNGJoMTNVbEVZX0ZwcWxBRF9PR2Z4TG5ocXh2TVRhUnNuMFgzNXU2RElCcVdTa09LNGtQWTB6VUZqTm1wblVmOG1QNHZyaG1MVUlIY3pyX2xPX2xsb1ZST0t2MGNqU1g0X1VGR2lOVU0?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-12-01T19:30:51+09:00",
-   "keywords": [
-    "予報"
-   ]
-  },
-  {
-   "id": "fa41dcdd188e0832",
-   "title": "【千葉県】12/2の天気予報（FNNプライムオンライン（フジテレビ系））",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXTjZpbjZoMjQ1UDhEeHhGdmxLYnZVXzR0ejJYT3lZSGVoVXhWVWxJUXUxUDc0eHdqRkFPampwNGh0Vk91eEp0d0YwQ3hHOHVTemcwdWZvSjlkdjM0Z2M5SXM2REo3ZEU0R3hFNDd2WXZPT042R2NvX1dldDk5Tk0?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-12-01T19:30:49+09:00",
-   "keywords": [
-    "予報",
-    "千葉"
-   ]
-  },
-  {
-   "id": "9deceb0ed29ea316",
-   "title": "【愛知県】12/2の天気予報（FNNプライムオンライン（フジテレビ系））",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1sb3NoOEYyUllaOFVkSVUybzlrV0R1eXdyaDFyQzg4VHc3eS1QZ2pZM2VhaDFWOUtDdEVfX1FXMl9aX0x5UFhqYnk4UmRiS0ZUQ3BXakk3STN1RXNwSGJpcXp2XzZqV0R5OHp6YmR0OHhJcWNKSy1DQktXdHI5dk0?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-12-01T19:30:48+09:00",
-   "keywords": [
-    "予報"
-   ]
-  },
-  {
-   "id": "254c84163004ccd6",
-   "title": "【福岡県】12/2の天気予報（FNNプライムオンライン（フジテレビ系））",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8zQVJZRFFfOEVWQmk5UWc3Zm5feXdpNnNMWXNnRVFaTUd1NU1VdUN3U0ZfTnlPTi1LVGg1QTg1VVJvSW9kNlNVVHF6VHZHdGpTdVlsNjZ4WmloUjRpZlRqNUZ0d0VkVWZIdGVkV3BQN0VpZGpMUjBtaUdmeHJXZUk?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-12-01T19:30:46+09:00",
-   "keywords": [
-    "予報"
-   ]
-  },
-  {
-   "id": "4d944920b1771183",
-   "title": "【埼玉県】12/2の天気予報（FNNプライムオンライン（フジテレビ系））",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwSkJXYTlONHNsOHduWS0zLVFLT0lHUHRjWDc1OUthV1cwVW1fWTc5Tk1RMS03aXFlYTJNNlVfYXhJbTNTTXFvU0J1bTdEcm5fcVR6cU1BcFJIclN6WHptN19lVHg5dUJUMy1LdTNlSlcyaXhIbFpCTzZHcGtfS2M?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-12-01T19:30:44+09:00",
-   "keywords": [
-    "予報",
-    "埼玉"
-   ]
-  },
-  {
-   "id": "2215c6be5be63297",
-   "title": "【大阪府】12/2の天気予報（FNNプライムオンライン（フジテレビ系））",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hSVB1ajJEMDNkSkFCaDg2YmZGZFZYR2QySFhNQmlkcHFXdy1TR1g1NFRoWDBCRzZNQXROaTNoWktpV3BFeE5DdWJQaVNueTZHbDV0OVZVMXdDZzlOQ19XSDcyVVVhZ0o0clkzbFQxblpBMjl5NmEyUlVPNWlDekk?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-12-01T19:30:43+09:00",
-   "keywords": [
-    "予報"
-   ]
-  },
-  {
-   "id": "bd8c492d21f31805",
-   "title": "【宮城県】12/2の天気予報（FNNプライムオンライン（フジテレビ系））",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8ySmNsVGhzblpVcXUxaGZ0dGFpWkJjYmNGQmc5dzVTdUMweXJQblU0bEF5d053OUhFSV9KS3FWd1M0SFZWV2tfNkJuYnVPM2l0am41czZKSlIyYXFKMGFmWlJnZ1NQYzRYVTR2amtiX0hUS1dNZUxFYlZhTEtmXzQ?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-12-01T19:30:40+09:00",
-   "keywords": [
-    "予報",
-    "宮城"
-   ]
-  },
-  {
-   "id": "34c04af697b5d50c",
-   "title": "渓谷を彩る長瀞の紅葉【JNN 紅葉ドローンDIG 2026】",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE15VG5mNHdyeHhSWXc2dlMxbEgyVG9SVzRTVDV1LURXcTZMSkxUVGlIOTBGclhqNnBvbGpwXzN6U3hTeGlLTy1HMU8zeWdfSGh6TjY3d0hiSQ?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-01T19:30:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "39b218aa5b14dbd5",
-   "title": "【情報まとめ】JR馬喰町駅のホームで女子大学生が突き落とされ死亡 殺人未遂の疑いで中国籍の男逮捕「ホームドアのない駅を狙った」",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4MzdCdEZYRzJqYXZYZmRHOVhNVnk2UjRWUHlGczNFYXZTZUFGM0k4NjJESUlLQm10Yk96UHlsTy1lYXFGVHBUVzZMNURYWkRnMEZLSG10WWtsT3R6TENwOEo2UUFuQnZiSGgtTWRaaWQtQQ?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-01T19:30:00+09:00",
-   "keywords": [
-    "JR馬喰町",
-    "ホーム",
-    "中国籍",
-    "馬喰町"
-   ]
-  },
-  {
-   "id": "f7900418f3dc740b",
-   "title": "【長野県】12/2の天気予報",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBIaW1NRzVjRzgtbHFqTGFFbHdjcGVudWEtLXJJUmpnRTFOOWRyTXJCdFp1cy1peDh6SmN6dmxOTHh1N0ZWMFJsUFdZa0lBQQ?oc=5",
-   "source": "FNNプライムオンライン",
-   "published": "2026-12-01T19:30:00+09:00",
-   "keywords": [
-    "予報"
-   ]
-  },
-  {
-   "id": "7ab4e8fbc957f072",
-   "title": "【愛媛県】12/2の天気予報",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5wZlhTU21fdUdoeXFhOUFPX2RBcHhzaFR2RjAtN1ZoNGtfejJGZ0w5bGZKZWtSc3BvRTEzdHJXajl5VzdYN09OOEV2NmpCUQ?oc=5",
-   "source": "FNNプライムオンライン",
-   "published": "2026-12-01T19:30:00+09:00",
-   "keywords": [
-    "予報"
-   ]
-  },
-  {
-   "id": "b9b3fdf5ba20543f",
-   "title": "【静岡県】12/2の天気予報",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5JcUNyajhWNmkxVm9CalMyc3NuQk0wTkMwUGVTbElJQjlleVpyMFhSaUgzSmZ0S29FRHNsUk1ISXJGTHYxQzhndk1DSUQ2QQ?oc=5",
-   "source": "FNNプライムオンライン",
-   "published": "2026-12-01T19:30:00+09:00",
-   "keywords": [
-    "予報"
-   ]
-  },
-  {
-   "id": "4017cdd38b9e5e2c",
-   "title": "【富山県】12/2の天気予報",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9OMHRJTEczeUZ2R1AtbDJjbDVneGJJRjQtMWJDRmM2b0VuVjQzVWw5amFkV2NrNWNkeFhTdHVxaU5mRnZOY2FsU2U3RTBqdw?oc=5",
-   "source": "FNNプライムオンライン",
-   "published": "2026-12-01T19:30:00+09:00",
-   "keywords": [
-    "予報"
-   ]
-  },
-  {
-   "id": "bbd0473e2467956b",
-   "title": "【新潟県】12/2の天気予報",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA2OGVTZjdILTMxY1V2Y2loMGFRam1tLXZwbTEyZndVaVpGRzNXNG1ER0MyenU1U0tqUlZRVTRyQmFRV0R4Um5BREd5cTgtUQ?oc=5",
-   "source": "FNNプライムオンライン",
-   "published": "2026-12-01T19:30:00+09:00",
-   "keywords": [
-    "予報"
-   ]
-  },
-  {
-   "id": "f5e47b2cc119c6a4",
-   "title": "【高知県】12/2の天気予報",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBtS1lCWkNrTnFoNnFFWm0xSTRpUlcyV1ZBTmRfUHY4NUx6Tkk1bzdVY2Z0SWRUVWZtSEYzaXpZUjNhbkJIWEZxQlVvaGRmZw?oc=5",
-   "source": "FNNプライムオンライン",
-   "published": "2026-12-01T19:30:00+09:00",
-   "keywords": [
-    "予報"
-   ]
-  },
-  {
-   "id": "5da4a4eda2c766b1",
-   "title": "福井銀行とステイウェイが業務提携 企業の成長投資に補助金活用促す",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LcG1FeS02NVRlT29EUUVacm1aMmx5QnpFRXlKVnRTcmpsdzdSZ1NnM1B6NHRzWXU3NDYyTmRSVVFWSDM4SHRiSnVGSnBYMjh3ZGhpeWthOFc2VkpEeDN0c2J0SHNKU2NUSnhvLQ?oc=5",
-   "source": "日本経済新聞",
-   "published": "2026-12-01T19:30:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "61bc1bcf848eb445",
-   "title": "大手百貨店、１１月の訪日客向け販売が大幅減 免税方式変更が影響か",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBTSm5BWXpRTC1TdDcyTVc4b0Jtak1sb0xCVnBjSEJyNzZMcWtTSVlvbmFraERtVVBFbk5UcGxvclAzRlhibHp0NzNkQlhpQmVGSjB2LVEtbXdhRmc0MDVQQldUaw?oc=5",
-   "source": "時事ドットコム",
-   "published": "2026-12-01T19:29:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "fda91fa14403b46d",
-   "title": "【速報】ユーロ圏11月物価3.7％上昇",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Wc0FhakJEMlRqUnVKVl9SUEF0SmV6MVVkYWpZUklfNWotOWs0ZEdXWENBTVVOTkFnLTIxOGNvRnMwMklaeVd0N1JqMA?oc=5",
-   "source": "47NEWS",
-   "published": "2026-12-01T19:27:27+09:00",
-   "keywords": []
-  },
-  {
-   "id": "b1db8042faed408a",
-   "title": "【詳しく】日本の「書道」 無形文化遺産に登録決定 ユネスコ",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84167",
-   "source": "NHK 主要",
-   "published": "2026-12-01T19:27:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "16192a28eaf7fe0c",
-   "title": "三軒茶屋で暴行死「倒れていたのは分かっていた」 32歳の男は「因縁を付けられ怖くなって殴った」事件後“1分で逃走”",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE51bVdKZ3RDdzlfeEI0SFp1czNYNzY3ZlZiRm9Bb3NtaXdQbDNOd3BjR2l3ZVowenRQV3BkNHJRQW9nRW94NlZVUlpDWTd1cHJoTHE0c0NaUXlrQXJqOXdSVlZtWjFLX0FWRzlCaC1jb255ZUlfVzkxOVNObFRSaUk?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-12-01T19:26:20+09:00",
-   "keywords": []
-  },
-  {
-   "id": "8425f89fd625ccf0",
-   "title": "住宅の駐車場からタイヤ4本・時価20万円相当を盗んだ疑いで逮捕 ブラジル国籍で無職の43歳男性を不起訴処分",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4zX0dJaVU2ZWUwODFhb0p0Vmk1YmN6VS1DWG1McHBRUEJmZElXM2RLYUFiNnRSLUEtYjRsRmlqc1hqaUE4MnZUMnBGWE1IQQ?oc=5",
-   "source": "FNNプライムオンライン",
-   "published": "2026-12-01T19:26:05+09:00",
-   "keywords": []
-  },
-  {
-   "id": "b3720bccd6fcd659",
-   "title": "ICC赤根所長“最後の演説” 米制裁に「法の支配への挑戦」",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1FTFlpbDJDNHExME9ZcHFmR05JVXVtQ2IxNWs1b0NJUnZIckZ6NTVYMlZNeVVYWWtPekVGUXVBSW55cFpPNFROOUZ1Q1dsaGtVbUVtSXNEMUNuSEV3Z25TbHY0TEFZcEQ5UFA3aFZHWElBTnRyRVE4dUd3?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-01T19:25:07+09:00",
-   "keywords": []
-  },
-  {
-   "id": "7480cfa9a71460ae",
-   "title": "K-POP界に激震 AI歌手の曲が1位",
-   "url": "https://news.yahoo.co.jp/pickup/6604709?source=rss",
-   "source": "Yahoo IT",
-   "published": "2026-12-01T19:24:38+09:00",
-   "keywords": []
-  },
-  {
-   "id": "fbed66f3f2d5b592",
-   "title": "竜巻発生か 電柱が根元から“真っ二つ” 屋根は飛ばされ室内から空が 最大瞬間風速29.9m/秒 青森",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1fV0s4aVdGaHczUDBrSVN0WWJtaFYyN0F6eFNoZmcxSnBmenktcnVGSEVRc2ZDVDQ5b0hHeFlvVmVTWGVnMEszQk96cFdRWjE2NThzZDczSVAxY2VMZmlJZzd1dWJuTHlINlFWTEtfalpVajVSQXBuQlRMR0xWeDA?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-12-01T19:24:26+09:00",
-   "keywords": []
-  },
-  {
-   "id": "20a0736e3f5f5566",
-   "title": "自民 東京23区の大学定員規制の延長求める提言案",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84630",
-   "source": "NHK 社会",
-   "published": "2026-12-01T19:22:00+09:00",
-   "keywords": [
-    "延長"
-   ]
-  },
-  {
-   "id": "d4f2964bba880afb",
-   "title": "「黒字だけど…」ガソリンスタンドの過疎化で名産の「下仁田ネギ」の生産に影響",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0bnhUV2Yta0l2aUF3UHN5cFczUjFnb3ZtU2ZIVTFhcEVLNzE3T3Q5a2xKUDFrbDF5akdPVmRPZDVobEFSdnVTNVBXbVY5cDdCM2xCUnV3NzZvYXNFbmRVYTY5ZXZ5TnNZdExBM2ZkbGE3UQ?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-01T19:21:16+09:00",
-   "keywords": []
-  },
-  {
-   "id": "de8fce315806623d",
-   "title": "「トクリュウ」対策法案 参院内閣委で可決",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84625",
-   "source": "NHK 社会",
-   "published": "2026-12-01T19:19:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "942d7c4e81a36745",
-   "title": "日本とモナコの外相が初会談 2国間協力の強化で一致",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84636",
-   "source": "NHK 政治",
-   "published": "2026-12-01T19:18:55+09:00",
-   "keywords": []
-  },
-  {
-   "id": "fc489f480f7bd8f6",
-   "title": "白い恋人 発売50年でデザイン一新",
-   "url": "https://news.yahoo.co.jp/pickup/6604707?source=rss",
-   "source": "Yahoo 経済",
-   "published": "2026-12-01T19:18:38+09:00",
-   "keywords": []
-  },
-  {
-   "id": "ec18ec4ccb1dc5eb",
-   "title": "関文科相“2025年のパーティー3回に国の職員ら 法令従い開催”",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84251",
-   "source": "NHK 社会",
-   "published": "2026-12-01T19:18:35+09:00",
-   "keywords": [
-    "開催"
-   ]
-  },
-  {
-   "id": "86238bc351b2af0e",
-   "title": "アメリカ国籍の女性を不起訴処分 末端価格1億5000万円「乾燥大麻」約30キロを営利目的で密輸した疑い",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ISkhSREM5ME9aNTRLTlF1WDVBSVpMalpfZVBzNTlXUkhBMTNFY28tTjYwNW52TkdTeHp3c1lITXZuUXJ4SEhMV012NHFYNVFoQ0VkVGxFZmxGcVRtOVRTOElIb1huVlprNEgyQ19NaGsyYzk2QTlkbjFSMUdPZ00?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-12-01T19:18:23+09:00",
-   "keywords": []
-  },
-  {
-   "id": "a9a26780032f27f8",
-   "title": "関東から西で20℃超え続出 12月としては記録的な暖かさ 秋田、山形は最高気温を更新",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9MbkpnM3g5ZlN0a2tBempWZ2JkZ1FpeG1ZTzFuazhjZDh4N2hGcDB5THI3ME94OVBXZ1lXT2xpRXlhcWRGWFJXX05VdVhrcDMtTDdzMGZ1T2l3ZkVuNTlBYi1oRzhpdW1VNmNOMUFzV1NiUQ?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-01T19:18:16+09:00",
-   "keywords": [
-    "山形",
-    "秋田"
-   ]
-  },
-  {
-   "id": "f49a1be2cbfb817f",
-   "title": "【関東の天気】あす午前は晴天も午後は雲増加 気温は平年より高め",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1EaW1RWVhrTVAxb0o3OWNZdFN6cGtBRHVMdVVMUGFMUmphcjJuYURueHFucTNSb2NqazFoMnNIdmJJOHhFZlNqNWtXTzZGZ2pGZ3djanBMUGprOWhUNk1mM0pydEhUMDN1SHRISEwwNGRQQQ?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-01T19:17:18+09:00",
-   "keywords": []
-  },
-  {
-   "id": "2e8f3880d9458ab9",
-   "title": "ノジマ、日立家電事業の買収完了＝「カデノヴァ」子会社化",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXbzVSekgzZTQzejBvX0ZyaFBuQlc2WmxUS3lDTVp2QlZaWEVOWkJDekZUemFvSURtNnIwVUJIYkhQbXFyV3dPZVJCMnJ5M0VDNW1KZA?oc=5",
-   "source": "時事通信ニュース",
-   "published": "2026-12-01T19:17:00+09:00",
-   "keywords": [
-    "事業"
-   ]
-  },
-  {
-   "id": "b3a8b4b00a257979",
-   "title": "“無償化”“減税” 人口減少の歯止めなるか？【Nスタ】",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9GcHpvMFViblVVUzBPYWtyNFlHdFZRMjZrVHpEZ0ZBLVhJRHUtVXlDSjR1VERRYzFzZlMyMkdrVGg4RGRpWkxsYmlFOA?oc=5",
-   "source": "TVer",
-   "published": "2026-12-01T19:16:44+09:00",
-   "keywords": []
-  },
-  {
-   "id": "9752948c0579f13e",
-   "title": "乗客「遅れて金とるのか！」 “カスハラ”対策に新ルールで途中下車の要求も",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DNW82OF80RVZWZWRQZFhoa3k3elVQci0xcGV3dzZYNkg0d3J4c1huanpSVVUwS0pWcUpiM2lrZF9PajNrZWRsTG5xWF9uemlYME5TOVZKTGdhOEwwV2dFRUVhajdwOEJxb0Z2U2ZHT0M1dw?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-01T19:16:06+09:00",
-   "keywords": []
-  },
-  {
-   "id": "5bc6793ee3cb3d20",
-   "title": "熊本銀行が市中心部に新本部ビル建設へ 2029年11月完成予定、現本店も存続",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5XZkR5TG42bEx3YzZjMEttRnZKZkt3c1JEQmF5SFJKbG5SN3JKbnJDcjVNVlJPZ1g0Rk4xaTAwdnBxWDhNUUdISnVqQ2J3RDdNREdQRTI5SQ?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-01T19:16:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "6e587b3033b83e55",
-   "title": "パナソニック、「日経健康経営・ロンジェビティEXPO 2026」に出展 ～体調ナビゲーションサービス「RizMo（リズモ）」で、働く女性の健康支援と企業の健康経営を提案～ | 展示会・ショウルーム | イベント・スポンサー活動 | トピックス",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44c0hsbjVqd2lBZnp1WkRyVXVtdFkwOVpRZVZZUDRZX1lydFFmSVhaMFB6WmY4ckFaWERpWkhRVzg4SDJjM2VnY2lFV3Bsb29CQmgxOUhB?oc=5",
-   "source": "Panasonic Newsroom Global",
-   "published": "2026-12-01T19:15:41+09:00",
-   "keywords": [
-    "活動"
-   ]
-  },
-  {
-   "id": "2d97cf62906257d0",
-   "title": "高市首相 プーチン氏との意見交換踏まえ\"北方墓参再開で努力\"",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84629",
-   "source": "NHK 政治",
-   "published": "2026-12-01T19:15:31+09:00",
-   "keywords": []
-  },
-  {
-   "id": "e8383446c75d0317",
-   "title": "今田美桜、元女優・堀北真希さんからゲーム声優を引き継ぎ「とても責任感を感じた」",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03ZTdvQ2VHQmE0NExZTHcxTjBWVzZPUDJmcEI1UDh2U0dRdi0yM3ZFeDdnVU16Z1hRYTRmckZiR2ptZ1NHZDZUdmZkYk9tdDB2anFWWWJSM0M1aFlpTUlzbVIwa1lmcEtCNEpZWGRsbUo?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-01T19:15:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "fc41503685dc89c4",
-   "title": "【速報】千葉市緑区の住宅で20代女性死亡 殺害容疑で36歳の男を逮捕 千葉県警",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KajZuSW92Y0lkUmZkQU9XT3M5dWREM0VwVE9aazk0QTZERkZTcTVQLVJubWMtMVZIeWFia3pqRTNlSjdRNmk1bmdWcEM2WDZ5eUpPbzMyMmtGQkJJZmdhRERUTnNmMTJERENvbGs1QjdxUQ?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-01T19:13:47+09:00",
-   "keywords": [
-    "千葉",
-    "女性死亡"
-   ]
-  },
-  {
-   "id": "cddc1efa3d2d116f",
-   "title": "全国大会出場者は一次面接免除 ノジマが体育会系学生優遇の新制度 2028年卒採用で導入",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05LUJKUzF3eU9pRzViT3pZLU1XV2VMUU9qTE9tRWVvTnJXdGRFQXU2eUUwc0l5MjBnM2FQOFZJWVlCQkYycWhFdExfUFhWWElyQ0VDNnZYTjNZeHdlNjlzOEowYzhtYUt6a2pXY1NGSTFOOGFFWXkzbVUyWTFVUFU?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-12-01T19:13:20+09:00",
-   "keywords": []
-  },
-  {
-   "id": "45a5920ec258f16f",
-   "title": "味の素、冷凍食品を値上げへ 来年2月から「から揚げ」「ミックスベジタブル」など10商品6〜15％",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxazNDSGNEaFhMSEpZV2YwcDlZekxHcVVCM0xxc0daWVEtS3hUQWxnVGNlUi13eGxIMnBtSVQ2Z3JfOGlIVnZIV0phNDNlU0J0YXptUnE2T05CbmxadmZ1cmp1NTU3SzlWdzlka01zOHdya0Q1ZUZ3MmVhSi1tMFk?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-12-01T19:13:19+09:00",
-   "keywords": [
-    "食品"
-   ]
-  },
-  {
-   "id": "55ea825662ebc44c",
-   "title": "【一覧】2026年「新語・流行語大賞」年間大賞とトップテンは",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84148",
-   "source": "NHK 主要",
-   "published": "2026-12-01T19:13:16+09:00",
-   "keywords": [
-    "大賞",
-    "流行"
-   ]
-  },
-  {
-   "id": "0cd0b7c9e14c50c0",
-   "title": "「性的欲求が抑えられなくなった」酒気帯び運転や不同意わいせつ…陸自隊員2人を懲戒処分 山口",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BRG9zRmJuSzdycFpKeEw3dHhCeld1Yl9ka3JaaGtsSk5FaFFwTWJPN0loXzUtenVzSGw5aWpCeUcxSEZmT1ViaWhZNHJDMDRMTkZjX2FNZENnQ1NDWHpMVg?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-01T19:12:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "d2ad1bbd7cf00df8",
-   "title": "派遣型風俗店の事務所で4月に発生した強盗事件 “トクリュウ”とみられる男3人を逮捕 実行役と運転役に分かれ犯行か",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9nV3dFZ1NuQW9qcjA1YWtueVF6UkVFN1VGbDEwNmpVQU9TZVNzWWUwRWNacjNYemRBc2d6eTRoRlZhWUExamRJdDdNZ21kdw?oc=5",
-   "source": "FNNプライムオンライン",
-   "published": "2026-12-01T19:11:22+09:00",
-   "keywords": []
-  },
-  {
-   "id": "3e7af5b165202e15",
-   "title": "今年は暖冬？それによるリスクは？毎年相次ぐ雪害事故…命を守るために何ができるのか 今シーズンの傾向や起こり得る危険を専門家に聞く（山形）",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5WSkxrT3dkTklWZ0FCdkFZanoweU01ei1rV3lWYTBfOWhMWWRIZ1BnMnhobjIyOFJveTRBRExrdlJQMVFYNXBfcDRHTko0dVFZdXl0d0tSSQ?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-01T19:11:00+09:00",
-   "keywords": [
-    "山形"
-   ]
-  },
-  {
-   "id": "9374114187eb8a39",
-   "title": "自民作業チーム 消費税減税の財源“基金残高は原則国庫返納”",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84622",
-   "source": "NHK 経済",
-   "published": "2026-12-01T19:09:54+09:00",
-   "keywords": []
-  },
-  {
-   "id": "512e5f59b3c0e872",
-   "title": "重体の母 ベビーカーの子守ったか",
-   "url": "https://news.yahoo.co.jp/pickup/6604708?source=rss",
-   "source": "Yahoo 主要",
-   "published": "2026-12-01T19:09:26+09:00",
-   "keywords": []
-  },
-  {
-   "id": "f2bc2b0f1ef9abab",
-   "title": "ホワイトハウスで恒例のクリスマス装飾 宙に浮かぶツリーの演出も",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE90amdib0w2R0ttOUVKWVhjZFZHcFA4ZVVkanFCS1pTaUVKT29NZ3ROWkVKOHl5cVRNZ3BSQ0E1ZnZqbTBJdzYtN1NIWFpkX0txN1hkeXdPMktoV04zOGxEbEY4ZENieDdFUUtnT0ZuSGJpOTJDb2lLdldn?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-01T19:09:19+09:00",
-   "keywords": []
-  },
-  {
-   "id": "b0ded4a646e6052b",
-   "title": "金正恩氏が北京到着 初の国賓訪問 中国の狙いは？",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBmX0taU083QmZOTHUwcUhua2lYeldhTEpxMFNKRUJCNlV4YnNOUUpIa2o3NnhGVWR3MEhWekx1eUE3SHY3aFY3UG1EMlNzUEtyQ2kxako3UXVLVTJKdUVYS2UtS2xrMWxNQWxTUTFveEFYODFUSHo2S0Z3?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-01T19:09:09+09:00",
-   "keywords": [
-    "国賓",
-    "金正恩"
-   ]
-  },
-  {
-   "id": "3e012f9c79a8f4d0",
-   "title": "さよなら「Cursor」 SpaceXがAIコードエディタ「Grok Build」とブランド統合",
-   "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003606/",
-   "source": "ITmedia",
-   "published": "2026-12-01T19:07:15+09:00",
-   "keywords": []
-  },
-  {
-   "id": "3068d4151cc420cf",
-   "title": "茂木外相 2日からフィジー訪問 島サミット準備会合出席",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84619",
-   "source": "NHK 政治",
-   "published": "2026-12-01T19:07:10+09:00",
-   "keywords": []
-  },
-  {
-   "id": "80f0c8e6dc677844",
-   "title": "「完全に詐欺と思ったんで」 疑うと…ニセ警察“態度一変”",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9tUzUxVnZpVGNVWDUwVnZfRHBOc3Btbm5aWFFpN0FJUkYxV0NRc2FFQ3RCby1JUERsWmd3cmxxdkVzTjFkZmdtZnRjLWhGZXoxOHBkOTE0amVDV2UyMERfWDVFYTc2bUpOMHRyMlhJdHBQdw?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-01T19:07:02+09:00",
-   "keywords": []
-  },
-  {
-   "id": "a5280cdf420b36b7",
-   "title": "中国、ビザ免除2年延長 関係冷え込みも経済優先か",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE90WjF2OVBUZ1ZsY01pcU5HTDhybUhuaFRLRHBORlQ2RFdjRENFTnV6T29iZjlhcWdsZmpiampDQXNwc3NlOFg4MVk2WQ?oc=5",
-   "source": "47NEWS",
-   "published": "2026-12-01T19:01:00+09:00",
-   "keywords": [
-    "延長"
-   ]
-  },
-  {
-   "id": "451ed8c64cca06c1",
-   "title": "肥満で心不全が増える理由 心臓周囲の脂肪が関与 国際医療福祉大など研究グループ",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBvWUR4Nkd5THhfY3J5RWgtbzhHcUttZ1J0V3g4QWpBV01YTURaWGtTOXJfVFNuREF3ZmRlM002Qm5kMVRWMFRfR2lXd1hBM0h6YXowbTRGOWgzYlNwSW9Ncnc5LTV1TnVfald5VE1Rcnk5QQ?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-01T19:00:53+09:00",
-   "keywords": []
-  },
-  {
-   "id": "cfc1799c965d937a",
-   "title": "ジャパネット製造会社設立 製販一体化、TOB断念で",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE04VGszNEliZVJlcUlCSDRFNVhlTTdlbXBkOGV1ZXU1S0ZTdUpaRUhRTjlxNmk2YjY3Ny10VjBnR0p0cGNyR2ZGcC03NA?oc=5",
-   "source": "47NEWS",
-   "published": "2026-12-01T19:00:33+09:00",
-   "keywords": []
-  },
-  {
-   "id": "6d9145d964daa939",
-   "title": "三股町長「町の方針と深刻な矛盾」 交流拠点施設 整備計画の白紙方針を説明",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1MllyOTZSOGU4R3E2Yjl5bGRiTG1uNzU5a09EUHVJdlpaOXM1YWVWd2F2R0xsTS16c2hhaEV2S2FjTm5PWDFkdmV0dnhLX0xlUkRRb0taWmJ0MUJVQjdPQ3hwRlY?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-01T19:00:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "1ddfc18e11bb3b5e",
-   "title": "【かなりレア】夜空に一瞬の発光「レッドスプライト」を岡山で観測「高価な機材でなくても鮮明に捉えることができる」",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5EZUJKdC1mb1VLYy1zVWl5QzlVOW00YTZxN1liYzhRUXVfRHdMOHkyWERKNnZJTE5aOWhxS3pydlNaSmlLZkpkbzExLUpjdmRhQlAyQ1J4MA?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-01T19:00:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "ee000a110397a6a4",
-   "title": "【速報】千葉・緑区で20代の女性を殺害したとして30代の男を逮捕 千葉県警（TBS NEWS DIG Powered by JNN）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Ra2lOdWQ5My1MVmxXU0I5dWp5VUMwemt6UXN6c2tydkpiblc0ZDlpUHlrR3FfTDc3TG9JN1I0U2I3RnJxT0Y3Mlp1ekFkYkxsbjRHNUEtZ3BzWTNqenhScE9FUFBmYTI3TFRLMS12LXl1ZU0ybTBSTWdLNzRDUFk?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-12-01T18:56:42+09:00",
-   "keywords": [
-    "千葉"
-   ]
-  },
-  {
-   "id": "f9ab8499398b34c4",
-   "title": "【通行止め解除】しまなみ海道 因島北IC～因島南IC（上下線） トラックの追突事故 運転の男性(20代)が重傷見込み 広島県尾道市",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE02LUwycmFEQjd3Vk16SkR5T0VIUXAzTFY5emdabW5wbkpTeTREdkUycHJaV3U5dnR3c1pTdVJTaFRaaW42dFlaUjRpOFlOb0lYZE1yUXpXbw?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-01T18:55:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "6b566affc2025a43",
-   "title": "埼玉・杉戸町の養鶏場で鳥インフル感染 約1万7500羽を殺処分へ",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE16YVVpZmNiZkdHNXVZU1lad1NlY1IwTFFVaHJwNVFxYXNRUWl5R3UtZVpCM3R4ZmJiektSNEhJMkZIQ1hQSnMwZ1ZaX202eFI5ZkhEVmZwLWQ2emVZMHdoVERyQVRyQ0NnVDdqQ3A2a0ZPZw?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-01T18:54:30+09:00",
-   "keywords": [
-    "埼玉"
-   ]
-  },
-  {
-   "id": "2260b39edaf54e94",
-   "title": "中国 日本人のビザ免除を2年延長",
-   "url": "https://news.yahoo.co.jp/pickup/6604706?source=rss",
-   "source": "Yahoo 主要",
-   "published": "2026-12-01T18:54:12+09:00",
-   "keywords": [
-    "延長",
-    "日本人"
-   ]
-  },
-  {
-   "id": "3c09e191fbaeee47",
-   "title": "クリスマスツリー40本を次々に運び盗む男 閉店後のホットドッグ店に車で突っ込みATM盗み出す一部始終 アメリカ",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BOFJObkNBdEpqZWxNZTZnbWgyWkhKcV9fNDVhaWoyRGYtNEtqeUM5aEVYSGU4WUpuaktkV01MMmtHVmhHYnp3TXZucmtQTmRoNUhHaUhNMVpuVlJ2UDZjM21rZ083bmxDY1FIRmxxRURDWjFTWE5MRmhPc3dtVzQ?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-12-01T18:50:30+09:00",
-   "keywords": []
-  },
-  {
-   "id": "95f0121e265af38c",
-   "title": "「えー！何で？」 Xmasツリーの飾りに通行人“驚き”",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ULUtjR1VqeEJScU9MUGoyZ0tZcVhUYXVhSnRaLXh5ZS1iWkxxeGs4dHZZamlUcDdmaV94T21YV0kza0llMnhXTUFxWVdpYTVOVDZKSWtiVjU3LTdrX0wyR3RuNHdMcDdyU0U4OWx4WnFHUQ?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-01T18:50:11+09:00",
-   "keywords": []
-  },
-  {
-   "id": "ae6777aa7f262fcc",
-   "title": "乾燥大麻密輸の疑いで逮捕の米国籍女性を不起訴処分 東京地検",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hM2VuYVFEaVFaREdVRmRPTmtzVFBYdjZqODRLLWhBejlEakhZVEhMRkJXZmI5bHo1TldNWGdOOEx2ZEFNSDhkRWZkWU9QNFRhaWgxQXRqUXlpOW1yc29NWE8tZllyODFYMzhLRmRpTE1KZw?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-01T18:49:49+09:00",
-   "keywords": []
-  },
-  {
-   "id": "f91882cd319c5c23",
-   "title": "日産 ケリー元代表取締役 大半無罪 一部有罪の判決 確定へ",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84515",
-   "source": "NHK 社会",
-   "published": "2026-12-01T18:49:00+09:00",
-   "keywords": [
-    "日産"
-   ]
-  },
-  {
-   "id": "f906e590ae05aa4e",
-   "title": "自動列車停止装置の一部に未設置が判明 本来は2020年の車両変更で設置予定 小田急電鉄",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoZjV4MXJGcENVa2hVeWY3dTZ4WWRiWjJEZjJQUWlidGxkek81YkFXWGtXSTNIdXpQaEU0M2QwZ1pPTzQ5Z2EycEZRSU5pT0dRU3Fyd3JhejV2Q29od2F2TzVhVkhoUHh0VGtRWHdreE9QQQ?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-01T18:48:50+09:00",
-   "keywords": [
-    "列車"
-   ]
-  },
-  {
-   "id": "7d929e3eb4d01396",
-   "title": "◎宇宙ビジネスのイベント開幕",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90b0JUeVZKTUJiWnFKX1JGSVN5YjFEQnpUVDgzalBTelZ5S3hBM1NYc1FNTjZUMC1KMVNCaGdyUE1oMGxvV1VGY0lDcGxsbWMzVnlmNw?oc=5",
-   "source": "時事通信ニュース",
-   "published": "2026-12-01T18:48:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "4b8a84715e657e54",
-   "title": "木原官房長官 議員会館での勉強会“収支報告書に不正確な記載\"",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84348",
-   "source": "NHK 社会",
-   "published": "2026-12-01T18:47:16+09:00",
-   "keywords": [
-    "報告"
-   ]
-  },
-  {
-   "id": "3ef50aa8d5caab26",
-   "title": "金総書記 初の“国賓”訪中 厳戒態勢の北京…最新動向は",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE81eEZReUdDeU5jM3ZlYzMtdm5mbnZnQUk2a3dYdGxKZEdrbXRSWU5uM1IwbXRZQU9EUXJ3M1FGRzFKTHNHMjA2Sk5PeGlvenRoRkhzSk0wUERTOUE3VnlWdU5LYW5xOFJmTUMtcTZyM2E1NFd0SlhBXzN3?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-01T18:46:08+09:00",
-   "keywords": [
-    "国賓",
-    "書記"
-   ]
-  },
-  {
-   "id": "d0c041e5088dd4ef",
-   "title": "“幻の天保そば”がつなぐ山形県と福島県大熊町の絆 打ち立てのそばを味わう交流会「今年は特におかわりが多かった」（山形）",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9pSHBwSlBBc3BxYmppQUl4OW5mdXp4OGI1YWpDR25mNjhWeTZERUdnVjRvTjRwTU9nTVJQdFNwMXRaMGpWbjRQdU92V0YzcnFmNnpqQ0dNQmxWS21IcWk5dUFmSzk?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-01T18:46:00+09:00",
-   "keywords": [
-    "山形"
-   ]
-  },
-  {
-   "id": "32eec8c98ee398f8",
-   "title": "【更新中】北朝鮮・金正恩総書記が訪中 国賓としては初 「中朝の結束アピール」習主席と対米戦略協議か",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBYOUFOaTVicWtrOU1maFN6ZnpKQ25uamo2TWNIaExOSnpGWmoySFdGVnRCZTBDYVJOdVdHcDEwaENldlczSVp3TlFUdFphSVp5X0R3YU0zYkhQWlpxMl8xY0E1cVJHYUo2bGszcXBJMVJ1bDAwdjRWRU1n?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-01T18:46:00+09:00",
-   "keywords": [
-    "北朝鮮",
-    "国賓",
-    "書記",
-    "金正恩"
-   ]
-  },
-  {
-   "id": "c068f3987022b5eb",
-   "title": "株式会社find、一般社団法人 日本経済団体連合会（経団連）に入会",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5X0F0WHdiOXpxSlBKbWE4cUdqMUp6U2pzajR2T25Gd0IwdlMyTHppemVRRVQwYWJCcWJfNF9hZ3dMNmFfS0hobWR4cF84VzktaTBhY0V2SnFBc3ZaLTNfU3g3SmxtVlBrQTRB?oc=5",
-   "source": "時事ドットコム",
-   "published": "2026-12-01T18:46:00+09:00",
-   "keywords": [
-    "法人"
-   ]
-  },
-  {
-   "id": "a1695925281c587c",
-   "title": "高速道路のゴミ箱 撤去進む 一部のパーキングエリアなど",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84321",
-   "source": "NHK 社会",
-   "published": "2026-12-01T18:44:55+09:00",
-   "keywords": []
-  },
-  {
-   "id": "9dfaa99d496d657e",
-   "title": "【全国の天気】あす北日本は回復 各地で季節外れ“10月並み”暖かさ",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1yNkNCME03RjA5VGp1T25LTWJldVhBRjdJV2txcTVGS3ZpZ0hVMjdkSUFJNHl0TTNHZ08tbUlhd1VCRkEtR0ZGd2ZIWlhEcUdpNm1iallqd1BBcXdpXzVYaWFIdWdjVTRDdnBkUmU4endEUQ?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-01T18:44:17+09:00",
-   "keywords": []
-  },
-  {
-   "id": "3f398d5c2fa1f2b3",
-   "title": "小沢一郎氏 新党結成に言及「年内に結論出したい」",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1vcWsxeU1iY0hzM3hJMDhYdTg4M0hFY19NMnZ1NUFhZ2lxelM2S1hCZnZrZy1aWDcySm9mb1FxWmdQWDFiczJ3bWpGSDZPMHd1X01OaGpTUnNxdlJLUFJKYlhmYTlsTTJtNFdHV0I5bnlTVms?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-01T18:43:20+09:00",
-   "keywords": []
-  },
-  {
-   "id": "c6a7eab94f92d5eb",
-   "title": "第3子以降に1千万円案 首相は難色",
-   "url": "https://news.yahoo.co.jp/pickup/6604704?source=rss",
-   "source": "Yahoo 国内",
-   "published": "2026-12-01T18:42:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "3ba9803e9bc2f8c0",
-   "title": "警察が遊具“撤去”そこには…こども広場の地下に“秘密施設”",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9DSGhTeHBPbGcxQzdQTnJYQnZvLWJOVU1SMGEzUUlHRzIwbTE1UFM1T2NiOFBMcVE4T1lqcFRuRUJEZEZuOTgyZUxkUktJanRwQUYzRHpUVGhJT0pDam15QWM1T2tnSkZBQjdmU2M3MzZDZVUxeWZpZ0p3?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-01T18:41:15+09:00",
-   "keywords": []
-  },
-  {
-   "id": "d65cda7e2398f85c",
-   "title": "木原官房長官「正確な記載をするよう今後は注意」「東京のパーティーは1人2万円が通例」 会費なしの勉強会の日の収支報告書に26万円の収入",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKNDNza3BvcW9EY3daOGJCY25TQjZvUkZPVTdsNUpsbnZOY0JVal9VT3oyNkNtb3hRcnlUTWI3QzhYb3BGeEhKZm92MVlwSmFwemZSdG1GUnRXOGlpclRUR1V2Tmo?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-01T18:40:33+09:00",
-   "keywords": [
-    "報告"
-   ]
-  },
-  {
-   "id": "ac64d8acb1658c40",
-   "title": "宮城 山中に2人の遺体 身元不明の女性 所持品見つからず",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84545",
-   "source": "NHK 社会",
-   "published": "2026-12-01T18:40:17+09:00",
-   "keywords": [
-    "宮城",
-    "山中"
-   ]
-  },
-  {
-   "id": "85de6877ef89d2cc",
-   "title": "12月2日（水）宮崎の天気",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9DSDRxczV1WEsyeElYU1FRNC10WFVSeF83d05LWUg5ZVJabzB4dmNzT0lSdFdJUDlzWlNIeG9EYkZjRDR5SUEtbnlQWk80UQ?oc=5",
-   "source": "FNNプライムオンライン",
-   "published": "2026-12-01T18:40:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "3cfa0f4726624ce3",
-   "title": "ひつじ年に「ひつじ見られない」 観光名所“羊ケ丘”で…何が？",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ET09MTTVkZE11UEJjdWlKWkVKWTg1ekM0bDJuNzhfdWpCTFlKWUo2Y1l6TnRzNGNXTlMyVnFXRndSN0RZazBVajRDTmtRWElxckVXby1JZ2JIUEpoMk5OeThqbmR6aXA5elF0bk9BMXVjQQ?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-01T18:39:12+09:00",
-   "keywords": []
-  },
-  {
-   "id": "c5757f4ed70be1e2",
-   "title": "海でとれた“変な生き物”正体は？ 水族館が引き取りにきた",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9jSUJMVXdOcXh3LVBNMVJiU3ROVEhlUDR0X29LZTdqQUozMEJnVmtyeVVMc1dvOW1zY0ZjM0t1Vk5Ic0s5RG13bmJhcTNWZEdmLXRRdHRZQXJwNkhmTFl6RU9kTDF2WF9ab1FXM29UREZqZw?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-01T18:38:14+09:00",
-   "keywords": []
-  },
-  {
-   "id": "9fd7f9997c9a7439",
-   "title": "「使い方誤ると爆弾に」 圧力鍋“爆発”勝手に動き出す",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1sc05jcnV0LXNxei1PSF8xdmMwYjJ2R3dlSFdDX3FuV3doRDJHQnp4QzAxNlgzVlh4RUNka1FwRksxUHV3eDdYZjNmOEtvd1pXNnZReHN3NkhZN3dITW5JanJ0NXBMb29iS0VVRUJNb3N2YVVSOTJHdEh3?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-01T18:38:13+09:00",
-   "keywords": []
-  },
-  {
-   "id": "62905f7126c0c3e5",
-   "title": "贈答用に人気 愛南で“カラフル”ヒオウギ貝を出荷 宇和海で育まれた美味が年末年始の食卓へ【愛媛】",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBEUVdXSm5taGRRbVpkLVd5WWpKZmEwTWRKUDN5dm5vRnQzUkxKcVg4RlJJdFh6UEFobjVQWlBjSUpZUW5LWGNZUnA2elRhZw?oc=5",
-   "source": "FNNプライムオンライン",
-   "published": "2026-12-01T18:38:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "e12727fed88f8f3d",
-   "title": "“帽子の男”高齢者が近づくと後を追い…防カメに姿が",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5dnVtWnRlY2l2a2NNN2xxS0JnVDFsWXU3VGFQWWdNT0tIaXFWTG5iMFJ1Y0d2V2tidXVlc1RlNngybW9TalpBWXFGbnRGQTF4ZU5KRUJhT0ZmQmExWmNPQUZMNk9LLWdjam5UR1N1YTl5QQ?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-01T18:37:17+09:00",
-   "keywords": []
-  },
-  {
-   "id": "14f2fe5d7284e443",
-   "title": "「今日が最後と聞いて」夜中に“人だかり” 目線の先には… 大阪・戎橋",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9PbnVXOXpYdnhxTmtieHRCajAtcW9GRkhWaW84d0NxME1hYzNDWVpaLXlxQ1ZhQ1BuZ2xObHc0YWEyN3NudC11cHROUEJkVnJiUnhoSlpWNVJtdXdadTFiM1FKMUtfRGEzc3gtRFNaZm1tQQ?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-01T18:37:16+09:00",
-   "keywords": []
-  },
-  {
-   "id": "0b824e0fbc196b80",
-   "title": "自民 第3子以降に1千万円規模の給付検討を提言 人口減少対策で",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84607",
-   "source": "NHK 政治",
-   "published": "2026-12-01T18:37:03+09:00",
-   "keywords": []
-  },
-  {
-   "id": "72c6349044f559d3",
-   "title": "“第3子以降に1000万”給付案 自民党が高市総理に提言",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBaS0FDT2ZFR2pzYzV6Wm1QQVh1dlZQaUx1bHZBS2ktakllV0p5dVA2MnpsRElhQVM2Ykw0OTdTeTRObDFBN2JyVjZFRXJsZw?oc=5",
-   "source": "FNNプライムオンライン",
-   "published": "2026-12-01T18:37:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "c07b0f13471c72f4",
-   "title": "宿泊最大6割引「熊本ふっこう応援割」第2弾が販売開始！予約電話が殺到、わずか10分で完売も",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnUUlFd0NNNkdjX2RrWGc2bGp3VW1HWVZLVG5YWG1Zei1GR3ZFdEN2QTNsOVFPdGZfR0xsOTV0d2tZTkMwZmVsLVlvN3RLa1dtU1ZuZVpSd3dhSl9Eb3hSTV9taVk?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-01T18:34:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "a45d81dc9346a221",
-   "title": "比例定数31削減法案 衆議院を通過 自民 維新 国民など賛成",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261201de84311",
-   "source": "NHK 政治",
-   "published": "2026-12-01T18:31:56+09:00",
-   "keywords": []
-  },
-  {
-   "id": "906ba598427cf6c4",
-   "title": "福島県の140の企業･銀行･大学 航空宇宙産業の活性化へ連絡団体",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SYi1Kd1BFUlFtYTBmSHRDQjV3N3J0RFhObWYwV2pzNjQ4TExZSmVkNGJQdXBmaHlBMkR4OWxtWlBkZ0Nwak5HNGlrOUY0aEtfTUEzRmJ3RTdIaEhELXVKYVljbGRoeW1QVnV2OQ?oc=5",
-   "source": "日本経済新聞",
-   "published": "2026-12-01T18:30:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "8f6b7027e73d2688",
-   "title": "【更新中】日本の「書道」がユネスコ無形文化遺産に登録 申請→審査見送り→改めて申請の経緯も",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1lT1ZhNEVDaW40SkpmUWlQLWNsX2M2UWY5V0lTeS0zOG9YTjZGNzBsdkdFdWpyYTYzWE9jcWVyekhESm5WWVR6c21PYjRCQ21wWnJZeTkwRmpHZ0x4MmNIWXNaWDdCazNnRmNfNjk1bW9nUQ?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-01T18:28:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "c2af73dda2990cbe",
-   "title": "【 速報 】千葉企画理事 15件がパワハラ認定 岩手",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9LTTJ4R2EwM2J0X3hheUEzRmpKNVhTczQ0Q3daeTZtcUZOZDZtaWQwc2RzOHlwSDNYMGhLNWxERWd6ZWNGU3puUnJjTWl0M2V4TzZrOHR3UVVwSFRSSmRPelpaZHU?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-01T18:27:00+09:00",
-   "keywords": [
-    "千葉"
-   ]
   }
  ]
 }
