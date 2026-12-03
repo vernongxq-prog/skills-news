@@ -1,44 +1,44 @@
-# Risk Radar JP — 热词 2026-12-02 19:57 JST
+# Risk Radar JP — 热词 2026-12-03 22:12 JST
 
 | 级别 | 关键词 | 24h | 日均 | 倍率 | 连续轮 | 近7天 | 最新 |
 |---|---|---|---|---|---|---|---|
-| high ⭐ | 漏えい | 12 | 11.3 | ×1.1 | 6 | `██▃▁▇▂▅` | [京都銀行 1万人超個人情報漏えい](https://news.yahoo.co.jp/pickup/6604828?source=rss) |
-| high | サービス | 4 | 4.5 | ×0.9 | 6 | `▆▄▁▃█▃▄` | [ラクスルで情報漏えいの可能性 外部サービスに不正アクセス](https://news.web.nhk/newsweb/na/nd-20261202de85168) |
-| high ⭐ | 不正アクセス | 9 | 11.5 | ×0.8 | 7 | `█▇▃▁▇▃▄` | [ラクスルで情報漏えいの可能性 外部サービスに不正アクセス](https://news.web.nhk/newsweb/na/nd-20261202de85168) |
-| high | ネット | 2 | 2.7 | ×0.8 | 9 | `▁▃▄█▃▃▃` | [日本通信の格安SIM/eSIMの申込パックが2100円に！　Amazon](https://internet.watch.impress.co.jp/docs/shopping/2161062.html) |
-| high | 可能 | 6 | 9.3 | ×0.6 | 8 | `██▄▂▆▄▃` | [ラクスルで情報漏えいの可能性 外部サービスに不正アクセス](https://news.web.nhk/newsweb/na/nd-20261202de85168) |
-| high | 容疑 | 5 | 9.0 | ×0.6 | 12 | `█▂▆▅▇▆▃` | [部屋に遺体 殺人容疑で26歳女逮捕](https://news.yahoo.co.jp/pickup/6604802?source=rss) |
-| high | 支援 | 5 | 9.2 | ×0.5 | 7 | `█▇▆▂▁▂▂` | [支援金は年27万円超も 財務相示唆](https://news.yahoo.co.jp/pickup/6604831?source=rss) |
-| high | 被害 | 4 | 8.2 | ×0.5 | 11 | `▄█▆▂▅▄▂` | [広島のかき味わう催し4つ中止へ 養殖かきの大量死の被害で](https://news.web.nhk/newsweb/na/nd-20261202de85274) |
-| high | 防衛 | 3 | 5.8 | ×0.5 | 8 | `▄▆▂▂█▁▂` | [維新 藤田共同代表“防衛費財源 増税頼らず行財政改革で捻出”](https://news.web.nhk/newsweb/na/nd-20261202de85149) |
-| high | 利用 | 3 | 6.7 | ×0.4 | 10 | `▆█▅▂▇▅▂` | [Amazon、1.1兆パラメータのオープンウェイトモデル「Ergo」公開](https://www.itmedia.co.jp/news/article/2612/02/2000003627/) |
-| high | 投資 | 2 | 5.3 | ×0.4 | 9 | `█▅▁▂▄▄▁` | [“投資の神様”バフェット氏 死去 96歳 国内外から追悼](https://news.web.nhk/newsweb/na/nd-20261202de84773) |
-| high | AI | 8 | 25.0 | ×0.3 | 49 | `▆█▇▂█▆▂` | [AWSからAIネイティブなオフィススイート　「Quick Docs」「Q](https://www.itmedia.co.jp/news/article/2612/02/2000003640/) |
-| high | 遺体 | 3 | 11.8 | ×0.3 | 13 | `▄▁█▇▆▆▁` | [部屋に遺体 殺人容疑で26歳女逮捕](https://news.yahoo.co.jp/pickup/6604802?source=rss) |
-| high | 動画 | 2 | 5.8 | ×0.3 | 8 | `█▄█▅▄▂▂` | [【動画】Pickup NEWS（12月2日）](https://news.web.nhk/newsweb/na/nd-20261201de84650) |
-| high | 公開 | 3 | 13.5 | ×0.2 | 7 | `▄█▅▂▅▃▁` | [通信アプリで他人のクレカ情報提供か　容疑で男子高校生逮捕　約475万件無](https://www.itmedia.co.jp/news/article/2612/02/2000003646/) |
-| high | 千葉 | 2 | 8.2 | ×0.2 | 14 | `▃▄▇█▅█▁` | [千葉 女性殺害 元交際相手に警察が女性に連絡しないよう指導](https://news.web.nhk/newsweb/na/nd-20261202de84908) |
-| high | 疑い | 2 | 9.5 | ×0.2 | 17 | `█▇▅▄▅▅▁` | [作業員2人はねた疑い 運転手逮捕](https://news.yahoo.co.jp/pickup/6604810?source=rss) |
-| high | オンライン | 4 | 41.8 | ×0.1 | 45 | `██▆▅▄▄▁` | [109シネマズ オンラインでのチケット販売停止 不正アクセスか](https://news.web.nhk/newsweb/na/nd-20261202de84952) |
-| high | 最大 | 3 | 22.2 | ×0.1 | 49 | `█▄▅▆▄▂▁` | [富国生命 契約者の情報漏えい 最大52万人分の可能性](https://news.web.nhk/newsweb/na/nd-20261202de85174) |
-| rising | セミナー | 3 | 0.5 | ×6.0 | 2 | ` ▅   ▃█` | [制御システムのリスク分析を学べる無料オンラインセミナー](https://www.security-next.com/193650) |
-| rising | 求刑 | 3 | 0.2 | ×6.0 | 1 | ` ▃    █` | [【詳しく】ルフィ強盗事件 死刑求刑 詐欺グループトップに](https://news.web.nhk/newsweb/na/nd-20261202de84812) |
-| rising | グルメ | 3 | 0.5 | ×6.0 | 1 | `▃  ▃▃ █` | [今年の一皿は「背徳グルメ」　物価高・節約志向の反動が背景か](https://news.web.nhk/newsweb/na/nd-20261202de84813) |
-| rising | バフェット | 3 | 0.0 | ×6.0 | 1 | `      █` | [“投資の神様”バフェット氏 死去 96歳 国内外から追悼](https://news.web.nhk/newsweb/na/nd-20261202de84773) |
-| rising | 他人 | 3 | 0.5 | ×6.0 | 2 | ` ▅▃   █` | [通信アプリで他人のクレカ情報提供か　容疑で男子高校生逮捕　約475万件無](https://www.itmedia.co.jp/news/article/2612/02/2000003646/) |
-| rising | バス | 3 | 0.7 | ×4.5 | 1 | ` ▃  ▅▃█` | [半導体量産へ膨らむ通勤需要に連節バス 通常の1.7倍で130人乗車 朝8](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9memZEUUdkWk5ESTIzdUZOWGRZS3FJVkY4eHYwc0EtWW1PWUFXTEJBVUZLRnhPM2U2SS1UVmwzZG1reVdFNEMwemJHYWhjNXhiNlRfckVZSVo1WkdldktkLXA0WWQ?oc=5) |
-| rising | クレカ | 3 | 0.7 | ×4.5 | 2 | `█▃    █` | [通信アプリで他人のクレカ情報提供か　容疑で男子高校生逮捕　約475万件無](https://www.itmedia.co.jp/news/article/2612/02/2000003646/) |
-| rising | 予約 | 4 | 1.0 | ×4.0 | 2 | `   ▂▆▄█` | [医療機関予約のメディカルノート 予約者などの情報漏えい](https://news.web.nhk/newsweb/na/nd-20261202de85164) |
-| rising | 無料 | 4 | 1.0 | ×4.0 | 2 | `▂  ▂▄▄█` | [全世帯にホタテとバター無料配付 北海道 標津町](https://news.web.nhk/newsweb/na/nd-20261202de85271) |
-| rising | 陽気 | 2 | 0.5 | ×4.0 | 1 | ` ▄ ▄ ▄█` | [富士山とイチョウ ぽかぽか陽気の12月のはじまり 1日午後0時半・静岡県](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zN2VnUVdjM0ZaaWpabXc2bllsLU9NMjVvck1VMk9LZEtHcTdOX3BibVBkcjRibWNuSkF0WnYzOHg5SGVOS05kb1lrNXJpZw?oc=5) |
-| rising | 原則 | 2 | 0.5 | ×4.0 | 1 | `▄  ▄ ▄█` | [自民安保調査会 幹部会合 原子力潜水艦や非核三原則めぐり議論](https://news.web.nhk/newsweb/na/nd-20261201de84562) |
-| rising | 医療 | 3 | 0.8 | ×3.6 | 2 | `▃ ▅▃ ▃█` | [医療機関予約のメディカルノート 予約者などの情報漏えい](https://news.web.nhk/newsweb/na/nd-20261202de85164) |
-| rising | スマホ | 3 | 1.0 | ×3.0 | 2 | `▅▃▅  ▃█` | [スマホのロック解除だけ求めデータ抽出は「違法」　電磁的記録提供命令巡り最](https://www.itmedia.co.jp/news/article/2612/02/2000003647/) |
-| rising | 実証 | 3 | 1.0 | ×3.0 | 2 | `▅▃ ▃▃▃█` | [ローソンで出来たてラーメン 実証](https://news.yahoo.co.jp/pickup/6604804?source=rss) |
-| rising | Amazonブラックフライデー | 5 | 1.8 | ×2.7 | 2 | ` ▅  ▆▆█` | [SanDisk製microSD/SDカードがセール中！　Amazonブラ](https://internet.watch.impress.co.jp/docs/shopping/2161065.html) |
-| rising | 山梨 | 5 | 1.8 | ×2.7 | 2 | `▄▁█ ▁ ▇` | [山梨 笹子トンネル天井板崩落事故から14年 遺族らが追悼](https://news.web.nhk/newsweb/na/nd-20261202de85127) |
-| rising | 違法 | 3 | 1.3 | ×2.2 | 1 | `▄█▂  ▂▆` | [電磁的記録提供命令めぐる令状請求で違法の初判断](https://news.web.nhk/newsweb/na/nd-20261202de84810) |
-| rising | 修正 | 3 | 1.5 | ×2.0 | 4 | `█▃▃ ▃██` | [「Exim」に脆弱性 - 修正不十分で再アップデート](https://www.security-next.com/193658) |
-| rising | 記録 | 4 | 2.2 | ×1.8 | 3 | `▅ █▅ ▃▆` | [電磁的記録提供命令めぐる令状請求で違法の初判断](https://news.web.nhk/newsweb/na/nd-20261202de84810) |
-| rising | 脆弱 | 8 | 5.0 | ×1.6 | 5 | `▄█▁ ▆▆▆` | [「Exim」に脆弱性 - 修正不十分で再アップデート](https://www.security-next.com/193658) |
-| rising | 調整 | 4 | 2.5 | ×1.6 | 3 | `▄▆█▂▄▆█` | [SNS年齢制限 導入見送りで調整](https://news.yahoo.co.jp/pickup/6604829?source=rss) |
+| high | エルグランド | 6 | 0.0 | ×12.0 | 1 | `      █` | [今年の車「エルグランド」に決定](https://news.yahoo.co.jp/pickup/6604953?source=rss) |
+| high | クール | 6 | 0.2 | ×12.0 | 2 | `     ▁█` | [クールジャパン機構廃止へ 検証会議が最終報告](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBZak5XZGFEQllOWGo3U2E3c3JmQ3ZqWmlTZDNQOHZEazFCR1lwb0hKMFhnMjY2ODJLc2l5dlhhVXIzelhQYUtmeWItMA?oc=5) |
+| high | 廃止 | 8 | 0.8 | ×9.6 | 2 | `▃  ▁ ▁█` | [クールジャパン機構廃止へ 検証会議が最終報告](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBZak5XZGFEQllOWGo3U2E3c3JmQ3ZqWmlTZDNQOHZEazFCR1lwb0hKMFhnMjY2ODJLc2l5dlhhVXIzelhQYUtmeWItMA?oc=5) |
+| high | 縮小 | 6 | 0.7 | ×9.0 | 1 | `▃ ▁ ▁ █` | [ガソリン補助金“縮小”暮らしに影響 どこまで上がる？](https://news.google.com/rss/articles/CBMickFVX3lxTFBwV0NhdDVMejViT1JYY24ybXEwVS1MUWtrY21xTUs5Wl9mVDJLMkE2MjUzUjFiVWNfWi1vTHV1ZENPOVZOaUdNSWR5MDA5X1RIQmFvN1RHeUwzQ3BYNEwxZlRKRy0xVmJRQmlJeVJ6aGlUUQ?oc=5) |
+| high | 免許 | 6 | 0.7 | ×9.0 | 1 | ` ▁▁▃  █` | [木原官房長官「重く受け止めるべき」 警察の失効免許不適切利用に](https://news.google.com/rss/articles/CBMic0FVX3lxTE9FckRoSUhyM2E0LVltNzlQX2ZPOU9XcHVNRHQtSmVHcXNkYXk3VkxtMFMyOUhjNlg0MEx2c1JLMTEwQnFBemExRGI2anVhWUJiMVBHVklLaG4xQjl6WDUzTGJwcXBNWGxRQ3l1N1phYmNGRkE?oc=5) |
+| high | ジャパン | 6 | 1.5 | ×4.0 | 3 | ` ▃▇ ▁▁█` | [クールジャパン機構廃止へ 検証会議が最終報告](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBZak5XZGFEQllOWGo3U2E3c3JmQ3ZqWmlTZDNQOHZEazFCR1lwb0hKMFhnMjY2ODJLc2l5dlhhVXIzelhQYUtmeWItMA?oc=5) |
+| high | モデル | 4 | 1.7 | ×2.4 | 6 | `▄ ▂▆▆▂█` | [OpenAI、SpaceX傘下の「Grok Build」（旧Cursor](https://www.itmedia.co.jp/news/article/2612/03/2000003683/) |
+| high | 投資 | 7 | 3.8 | ×1.8 | 10 | `█ ▃▅▅▂▇` | [クールジャパン機構は“廃止”へ 有識者会議「投資対象絞り込むべきだった」](https://news.google.com/rss/articles/CBMickFVX3lxTE45LUQ2aFpvVGlKZWU2akxHUTFYNUVxYm1ZVlZaOVZFbkJaaFczYXlUVmF1SXRmRGM3MkpqQUFwZmVPcjNHQVdiX0RuZ1lsREdXTTh2VzJWZ01VRlVQS29tN0xVUUNFSWZwX0psUHBfbl9mdw?oc=5) |
+| high | 可能 | 13 | 7.8 | ×1.7 | 9 | `█▂▂▅▄▃▆` | [「ウーバーイーツジャパン」に公取委が聞き取り 専属契約条件に手数料引き下](https://news.google.com/rss/articles/CBMif0FVX3lxTFA1UXU3U2pZc2NyODhTMVprU19scEFCT054RXZ4UDdjNGJBMElDNm50aUJnRWpVM3JacldqcVNFRmhwSjBhQmNpMG90YmlTMDZobWpmZDU2QU9JSGZzQ2M2UV8yTkNCWjFkRG1Yd1lyalhucGRVMjdYSTRnTlY3a0k?oc=5) |
+| high | サービス | 7 | 4.2 | ×1.7 | 7 | `▄▁▃█▄▄▆` | [あいちFG、経費処理の一貫サービス 顧客説明会で訴求](https://news.google.com/rss/articles/CBMibEFVX3lxTE5yVFVsdTV4VDc1U2M3cGota0N6MU84WUJrNXhod1lDeDRUTlo0bXUwTXNmdVQwdGNkd2lKWXRDVHJ0Uzk4NzduS19JQThzNDZ1d19NUV82dlc2SVVqMXVyUmRodUtnM2hiajNUcA?oc=5) |
+| high | )】 | 4 | 2.5 | ×1.6 | 6 | `▃▃█▃▅▂▆` | [12月なのに暖かい富山、6日からは梅雨のような長雨に【ソラをライブ（気象](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBLQmZ0V3h2Z0prWFE2aGtuY2JhdkdlZnNFQlRxakJHd3hNeE5BSGJUdUt3dHJETlp3U1RRN2Z5Q2NkNDNmZWp1M0FCbFFEQQ?oc=5) |
+| high | 議論 | 4 | 2.5 | ×1.6 | 6 | `█ ▁▅▄▁▅` | [6年連続の赤字・累積赤字16億円の静岡空港 ビジネスジェットの拠点化に向](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5wdnR6R3dpM1lwTVdKaTFhODZYQVBjT3hqck1ySFp2bUFZSHRZcjZubWFxVGRDUHFKNGtYcW1Mc1JSMTNQR1N0cklmUjA5Zw?oc=5) |
+| high | 疑い | 11 | 7.2 | ×1.5 | 18 | `▇▅▅▆▇▁█` | [父親を確保 一部始終を防犯カメラが捉える 生後6か月の娘を床にたたきつけ](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aQzlURmhkTC1tc0JiaFhRZ2haT3JHdDBKM1ZIeVhHTm82RnJGOEFONWpPNU5yVW91MFd0c0M4TkJNX1FiVWwzYURQakVTN1ZNZEJBN3l5Q09BTWJBTExtZ2tLYkE?oc=5) |
+| high | 重体 | 3 | 2.3 | ×1.3 | 9 | `  ▆█▁▁▃` | [ひき逃げか 頭から血を流し、横断歩道から少し離れた場所で倒れる高齢男性…](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBMOVZYYjRnSXh5UElFcUtQQ0x3SWF6UFA1ZFpQTFlQMTJJNzJlTXRZNHJzY1JkM1JQM1VlVkNqYmoydHo5UVUtVU1fU1Iwdw?oc=5) |
+| high | 販売 | 8 | 6.8 | ×1.2 | 6 | `█▄▁▃▂▁▄` | [「109シネマズ」チケット新規販売を中止 不正アクセス影響で4日上映分か](https://news.google.com/rss/articles/CBMickFVX3lxTE1KZ2FMT19hNmpzVVpLVEVlbFo5QUZfU3J2YUI3dGQybGVGNENiWkNYSFAxVTNaVDhTbXdOVzdvLWRSRVRzajJuSXlSTno5cnZJMXpzNDBFUXdwTzNsUUp6enpyb0NZTHlXT3lQdHU1WmlDdw?oc=5) |
+| high | 脆弱 | 6 | 5.2 | ×1.2 | 6 | `█  ▇▅▇▅` | [「TeamCity」に深刻な脆弱性 - ビルド成果物改ざんのおそれ](https://www.security-next.com/193718) |
+| high | 富山 | 6 | 5.0 | ×1.2 | 15 | `█▄▆▃▄▁▅` | [町長「時効まで黙るしかない」 富山県立山町で24年間入湯税の一部を未徴収](https://news.google.com/rss/articles/CBMickFVX3lxTFA2amlKNWZjUW4yM2p1WlJPd0tKeVpnU201MUFJc3BjVklpZzNxYWhrVUpSMGxjR1Z6Q1VEbm05MFRreHVOaUlfeTljb0tkcTlUM1Z5Wi1sNWhTWnJVUGg3ZDBNSDFCM0NhSGp5anRjUXZldw?oc=5) |
+| high | 動画 | 5 | 4.3 | ×1.2 | 9 | `▄█▆▅▂▁▅` | [【今田美桜】堀北真希さんの後任に「どうしましょう…」重圧を告白＜芸能動画](https://news.google.com/rss/articles/CBMicEFVX3lxTE5OME50eXdTTmVfSTR2eFZ4MmVsdnBNbDdWYzRkdTNNalloOVBrTWhoR2VVUkVYNEl5cVZpMmU2SU85SjhXcndnUWh2XzFIMG04OTgzTTBkb1V6d0l0bTU0SkxUajFJSm5qMXF5MDdZRVQ?oc=5) |
+| high ⭐ | 漏えい | 11 | 9.7 | ×1.1 | 7 | `█▁▂▅▂▆▅` | [個人情報が漏えいしたら何に注意？ 情報ごとのリスクと対策](https://news.web.nhk/newsweb/na/nd-20261203de85593) |
+| high | 海外 | 4 | 3.7 | ×1.1 | 8 | `▆ ▁█▆▁▄` | [「年末年始に影響も」“円安”が再び加速 海外旅行や輸入価格に暗雲 今夜の](https://news.google.com/rss/articles/CBMif0FVX3lxTE9pT1ZQYkppRFNGd0JNd3pRdGR6NUxuV1FtRnRncE1CZE9VM1hxSGdXT0IzYUpaZ29xeTlidUtCMDV5LTVXbnloY3R1cDFzQmEwV1NFZ3lEVi1Banh5TURuVlcyUXVmUldWQlQ5b2NmNHlJdWFIbkR3dmx5ci1fVHM?oc=5) |
+| high | AI | 23 | 22.2 | ×1.0 | 50 | `█▆▂▇▅▂▅` | [JR馬喰町駅突き落とし事件 AIで作成された事件直前の画像がSNSで拡散](https://news.google.com/rss/articles/CBMickFVX3lxTE9jcFNkXzlDTEg3ajFFVHlYaHNtemlOblJOOTlsRFByU2JvY29aaVk3SG9sZzV6TmZDM3ZJM0t1Vkh6YVlsTHRBQUNrc1ZGTEEtWXJGeVVYNEtZWkxjWDNxWk1rWkRndTRJWjU4b3g1ZFVsZw?oc=5) |
+| high | 確認 | 5 | 5.0 | ×1.0 | 6 | `█▂▁▃▂▁▃` | [年末の混雑の備え量販店で特別立入検査 避難通路や誘導灯を確認 静岡・熱海](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBQMDdZX3pISVY3RU9MSmRkWWhjajY0a0JGRTBabkpFZ2pLdy13VkNrRmZHejNDV2VpRnhjYlJacVo4VURQZkp5MFEtcWQ4QQ?oc=5) |
+| high | 自民 | 5 | 5.2 | ×1.0 | 6 | `█▂▂▅▆▂▄` | [参院 自民・立民 国対委員長 消費税減税法案 あす質疑で合意](https://news.web.nhk/newsweb/na/nd-20261203de85511) |
+| high | オンライン | 28 | 31.7 | ×0.9 | 46 | `██▆▅▄▁▅` | [「じじいがいたらガムテープで縛り上げろ」空き家に侵入しスプーンなど盗んだ](https://news.google.com/rss/articles/CBMif0FVX3lxTFBkeC1fcHVCaHZBbnBRdXV2WmJxd1dFa0h3VGtReVZyQzZWOVVaR0dFTzRqXzNweEJJc2lxcmUxT1U1SGtPWnh3WnI3c2NkZmJnWlVRTGNhc3hoOVBDYk9yQVpxTFlpMlc0Z2FFYm00UnVuSENjRndoQ3NWVklUU0k?oc=5) |
+| high | 上昇 | 6 | 6.5 | ×0.9 | 6 | `▆  █▂▁▃` | [九州・沖縄企業、純利益トップは九州電力 金利上昇で金融も好調](https://news.google.com/rss/articles/CBMibEFVX3lxTE16Q3VlOFdqZkNJblV0ajFUa0hZTE1TWGFKeUxFYXN6aDNZZ0FoU3h6WGdycDEtcXRsTUFmdUREUm96OWRKWDFYN2FVZ1NQcjdJM2FodjR0ZDYwVGcxUlhVTHdnMlpTUXVyQXVlWQ?oc=5) |
+| high | 支援 | 6 | 7.0 | ×0.9 | 8 | `█▅▁▁▃▂▃` | [消費税減税で影響受ける外食支援「GoToイート」のような一律支援は見送り](https://news.google.com/rss/articles/CBMif0FVX3lxTE1wdnhlUUJEbzg5ZGRVR0p5S0dwNWxqQ3RRNHVwbVpjSDBzLUswYXVVVkt0WFJSMmVrY1lHWk9VNlBKczV3QlpuN0JWNXpxT1FDTk5UbDhUYkR2dU9wSUt6OXh6TmNUaHktWllGaHk2MmtsTFR1N1BFR3pOOGZKM1k?oc=5) |
+| high ⭐ | 不正アクセス | 8 | 9.8 | ×0.8 | 8 | `█▁▂▇▃▄▃` | [【随時更新】不正アクセス 情報漏えい 公表した企業や団体一覧](https://news.web.nhk/newsweb/na/nd-20261203de85590) |
+| high | 強盗 | 2 | 2.5 | ×0.8 | 6 | `█▂▄▆▆▄▄` | [トクリュウ指示役の女 2件の強盗予備容疑で再逮捕 「武器になるもの準備し](https://news.google.com/rss/articles/CBMickFVX3lxTE45NnZYWTA0Y2owMm5TU0VyMmphUW44OFViLUptcktDZlprR2pNZDRDTWhNLVhadnhlOVhEUkQxUU0yQ2FxRlhsWWtMRW03MTlBRXl1Q3F0dmdHSWhIeGJENjR5ZkRYSk9ZN1ZQT1MwMmNNQQ?oc=5) |
+| high | 調査 | 5 | 7.3 | ×0.7 | 9 | `█▆▃▆▃▁▃` | [「生活苦しい」82％　保護受給世帯、民間調査で](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYnRuSlEwVVNqNG1WeVp6OWFySW96enMwR1NWd0pFWC1rU0lXU29rQVJydm1qYnhidmhMc2JLY1ZaM09RNzZJV3dUNmNkNTVSVHJZUGlVZENmU1RnU0JKY0hzd2ZiNHFMazB1TXBQc2czSlVHY0w5eDlGcV9Ic18zQngwa2hRZXhS0gGOAUFVX3lxTE4zTkliOUlTeVpXZDZwLWk2cFNGTUlRamNIMGVjM2FjbzhET1E5N1BnSi1rTUlPY2Nnd0drTWtadmhlRk5pc3Y0cGFYQW5NVDVkZkRXUlVCUFJkTkNGbUt6amxSOTNHajlhMTczX19PTjJwNzhySFpVcHRpOEd1bnB3RXZVX0Z1a2Fxb1huR1E?oc=5) |
+| high | 千葉 | 5 | 7.7 | ×0.7 | 15 | `▅▅█▄█▁▃` | [【千葉県】12/4の天気予報（FNNプライムオンライン（フジテレビ系））](https://news.google.com/rss/articles/CBMif0FVX3lxTE5OVFdFb3ZOUzFiYWZwa2RMZXBURzA1aWxuMDhrY1JpWjlPT1FoV0lBX3hxSEpzZmdLTWlPOVY2SkFvUVc5M1drVjRTSl9lZnQxUXgxR3hCeXlpZ1Z4c3pLd2p4X2VVUFA2WnNlMkVIb1p4c1ZZcU9RSWJGNEczc3c?oc=5) |
+| high | 書記 | 3 | 4.5 | ×0.7 | 11 | `▁▁▂▃█▁▂` | [国賓訪中の金正恩総書記が帰国の途に 異例の厚遇ぶり 中国側の狙いとは？ ](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1oTHphdmRyUTdhVEN1NVYzczROZVlnMl9PRFhWcmRTNF9jcUJtSmJOUVBVdFRGd21MTTlMWFBNMm52NGdTWWZjcERYdklWU0lOX29YQnZMMA?oc=5) |
+| high | 管理 | 2 | 3.0 | ×0.7 | 6 | `█▆ ▅█▂▃` | [「Akamai Agent Security」発表。プラットフォーム横断](https://internet.watch.impress.co.jp/docs/news/2161345.html) |
+| high | グループ | 2 | 3.0 | ×0.7 | 6 | `█▄▆▄█▆▄` | [アイドルグループの画像をSNSに無断投稿か 会社員を書類送検](https://news.web.nhk/newsweb/na/nd-20261203de85787) |
+| high | 開催 | 4 | 7.2 | ×0.6 | 8 | `▅▃▅▇█▁▃` | [労組系政治団体 議員会館で政治資金パーティー開催](https://news.google.com/rss/articles/CBMic0FVX3lxTE9MMk8xamVHMlJUbUV6UHdQQ0VIY3ljY3NqWFA5MTAtNEZjRXJ2Wjd4VnJLVlVPQ2pTdFFiZWhRU0lUSXgxcVpKeDZhQUNpdjV1QlZ0RG1uSDQxVW5OOXU2S0VfdmJLNXVhNktSenoxbExGREE?oc=5) |
+| high | サイト | 2 | 3.2 | ×0.6 | 6 | `▁▁ █▄▄▂` | [ジオコード[7357]：ジオコード、サイトセキュリティ強化サービス「JA](https://news.google.com/rss/articles/CBMiakFVX3lxTE9JNjdhS3gtRC1TY0RXNkdUejFyTHRIU1NRY0ZwUUFTNHBBQTgtbV93dTVmVXB2M3o3dVRjTEtHMVVKZE5PeGw3TlV0NkVWTVdhR3BvU0pzcnM4UzhSaWFVZzhEMUZULUx3R1E?oc=5) |
+| high | 公開 | 6 | 11.5 | ×0.5 | 8 | `█▅▄▄▃▁▂` | [新幹線“新車両”公開 車体の色“今までにないブルー”その理由は…](https://news.google.com/rss/articles/CBMickFVX3lxTE5uQ201cEtMVFpSWGQxWnJqczg2THFLT1dRT016c1p5YlI3RG5lYVBjbGlKMlFRU3phZU1QNzcya0pQMmk0dnU5b2RzYkdwd0VGTDNWajF3ZldQd2s2ejVUR21CQzB0WEZjcUdkVk1VVDZxQQ?oc=5) |
+| high | 容疑 | 4 | 7.5 | ×0.5 | 13 | `▁▇▆██▂▃` | [トクリュウ指示役の女 2件の強盗予備容疑で再逮捕 「武器になるもの準備し](https://news.google.com/rss/articles/CBMickFVX3lxTE45NnZYWTA0Y2owMm5TU0VyMmphUW44OFViLUptcktDZlprR2pNZDRDTWhNLVhadnhlOVhEUkQxUU0yQ2FxRlhsWWtMRW03MTlBRXl1Q3F0dmdHSWhIeGJENjR5ZkRYSk9ZN1ZQT1MwMmNNQQ?oc=5) |
+| high | 北海道 | 4 | 7.8 | ×0.5 | 15 | `▅▆█▄▂▁▂` | [北～西日本 急な雷雨 突風に注意 北海道 雪による交通影響注意](https://news.web.nhk/newsweb/na/nd-20261203de85399) |
+| high | 停止 | 4 | 8.8 | ×0.5 | 8 | `█▂▃▄▃▂▂` | [【 倒産 】花巻市の石材製品製造・販売業 清水石材が事業停止 破産申請準](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Yc1JqVmNEemVITFlxdFhPRkNGUkY1eVZaMEMzYjFhRks0cGRoZWt6M1d2OFpHQVVaMnI5X0Ywak5GNEVPX1VtcUc1V0VfRzBZLVBsYktJcw?oc=5) |
+| high | データ | 3 | 5.5 | ×0.5 | 6 | `▅█▂▄▂▆▂` | [船舶追跡データを用いた、物価上昇の要因解明に役立つ新たな研究](https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zRkxPeXh4SVFVNzRhdXB4dFY4eWpzeEdlUGw1MEhHbWF2YU1kVTlRZDZYWkp1SklSR2puZEItYmtTTVdZbFhIdW1iQkl5bFJpZWlFT0NFME1MQQ?oc=5) |
