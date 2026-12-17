@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-18T04:31:26.302426+09:00",
- "new_events": 78,
+ "generated": "2026-12-18T08:05:51.640666+09:00",
+ "new_events": 127,
  "keywords": [
   {
    "kw": "税収",
    "level": "high",
-   "d24": 20,
+   "d24": 21,
    "baseline": 0.7,
-   "ratio": 30.0,
-   "consecutive": 4,
+   "ratio": 31.5,
+   "consecutive": 5,
    "days": [
     2,
     1,
@@ -16,13 +16,19 @@
     0,
     0,
     1,
-    20
+    21
    ],
    "latest": [
-    "東京の税収4800億円を地方へ 法人事業税の再配分52％に（FNNプライムオンライン（フジテレビ系））",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1sbVZVZ2Q2Ny1rQ1R4R3RIMkNyc1dZY0l6UElYaXVwM0NYb201bUxsaVd6alBLdmt2YVl2RGYyVENhWGN0TFphenZNOGFGUWpBaXVtMkxfRzkzSXZmeFdzZWlSdzRjaG5hUnZSYUtEay0zRzFLdEpNMmNpeFAyLTg?oc=5"
+    "東京と地方の税収格差是正へ きょう税制改正大綱決定",
+    "https://news.web.nhk/newsweb/na/nd-20261218de93423"
    ],
    "samples": [
+    {
+     "title": "東京と地方の税収格差是正へ きょう税制改正大綱決定",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261218de93423",
+     "source": "NHK 主要",
+     "published": "2026-12-18T05:13:00+09:00"
+    },
     {
      "title": "東京の税収4800億円を地方へ 法人事業税の再配分52％に（FNNプライムオンライン（フジテレビ系））",
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1sbVZVZ2Q2Ny1rQ1R4R3RIMkNyc1dZY0l6UElYaXVwM0NYb201bUxsaVd6alBLdmt2YVl2RGYyVENhWGN0TFphenZNOGFGUWpBaXVtMkxfRzkzSXZmeFdzZWlSdzRjaG5hUnZSYUtEay0zRzFLdEpNMmNpeFAyLTg?oc=5",
@@ -34,12 +40,6 @@
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1PRXU5alFpdEdpOWRQRnhEZ2xtaU96VjdieVVfVkNlS3UyQjZiLXpfdkI1U3ZyZm5HVXpDa09ZZzhJcFlGaXdvSjNYVnBaUXREcVdvVGlsd1FVbTF6LUFfQlc5WDE?oc=5",
      "source": "TBS NEWS DIG",
      "published": "2026-12-17T23:45:38+09:00"
-    },
-    {
-     "title": "高市総理と東京都・小池知事が“税収の一極集中”是正で合意 「一定の評価をしたい」（TBS NEWS DIG Powered by JNN）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFWTVLaFJINFlGTXpSdjhEaW1NdTEzcC1vU1dTSnJXVlpBSlNjM0pjWFZVeGx5ZmdhVk9lU29tcktleUJRMUh1Y3RvWFIzeEw0T1dmYV92SVV1d3FpcXpxWkw2TkE4OEpRWjZnWVg4Y09aZGJIOUFmT1UyX1htSlU?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-17T23:43:25+09:00"
     }
    ],
    "watch": false,
@@ -89,10 +89,10 @@
    "alerted_at": "2026-12-17T23:53:47.296093+09:00"
   },
   {
-   "kw": "現役自衛",
+   "kw": "ドコモ",
    "level": "high",
    "d24": 11,
-   "baseline": 0.0,
+   "baseline": 0.2,
    "ratio": 22.0,
    "consecutive": 4,
    "days": [
@@ -101,51 +101,8 @@
     0,
     0,
     0,
-    0,
-    11
-   ],
-   "latest": [
-    "小泉防衛大臣「責任を逃れるつもりはない」「出処進退は自分で判断」 現役自衛官ら5人逮捕「極めて深刻、最大の危機感」",
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeEJmQTBfc3JrVmhxS3EyMDJISjZIZi1OM3MtVzY4TmF1Tng0REYxY0lWT210endFeWJuaE5sR0VSNVNibm9OWlVqY1BCQWVpOVZjWkp4OF83ZGZ1RXlYWHFMME8wa2JPbUNZa2tKemZubTdPeFNKUDNzdTREU3VHR05TaHJFRFFibGZXQndR?oc=5"
-   ],
-   "samples": [
-    {
-     "title": "小泉防衛大臣「責任を逃れるつもりはない」「出処進退は自分で判断」 現役自衛官ら5人逮捕「極めて深刻、最大の危機感」",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeEJmQTBfc3JrVmhxS3EyMDJISjZIZi1OM3MtVzY4TmF1Tng0REYxY0lWT210endFeWJuaE5sR0VSNVNibm9OWlVqY1BCQWVpOVZjWkp4OF83ZGZ1RXlYWHFMME8wa2JPbUNZa2tKemZubTdPeFNKUDNzdTREU3VHR05TaHJFRFFibGZXQndR?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-17T20:51:24+09:00"
-    },
-    {
-     "title": "陸幕長「極めて重く受け止める」 “私的訓練”で陸自隊員死亡 現役自衛官ら5人逮捕 「私自身が先頭に立って必要な対応に取り組む」",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9sOG05bUwyX2J1YkRjNDNka1RrN25MaVNQU3p5ZzgxR05ueFZCMEZmMXVpSUFfSGU0al82TkhkSXhkRzROMXJwQzFNdXNNUl9mN1NqZ3hzWjBqR1J2RDJjb2prR2VSME5FbHlQUi1XVm9MR3c?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-17T17:43:00+09:00"
-    },
-    {
-     "title": "「責任を逃れるつもりはない」 国会で小泉防衛大臣 現役自衛官の逮捕を受け",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9yanVVdEotcm9jb2hvWmdtYnpUN3ZkUUVleFFneFoyMmpJRE82RHdUZFIwMGpJWno0TEdYVWtIOC1hdXZGOTdZWWtJY1hWenFCM2I4UXV3dXNCUl8zcEhQZkNoRXZpTTBWcFN0M2xoYlBTY1U?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-17T12:14:38+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-12-17T16:47:09.133052+09:00"
-  },
-  {
-   "kw": "ドコモ",
-   "level": "high",
-   "d24": 10,
-   "baseline": 0.2,
-   "ratio": 20.0,
-   "consecutive": 3,
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
     1,
-    10
+    11
    ],
    "latest": [
     "◎ドコモ障害、４９５万人に影響",
@@ -177,10 +134,10 @@
   {
    "kw": "起訴内容",
    "level": "high",
-   "d24": 9,
+   "d24": 10,
    "baseline": 0.5,
-   "ratio": 18.0,
-   "consecutive": 2,
+   "ratio": 20.0,
+   "consecutive": 1,
    "days": [
     0,
     0,
@@ -188,7 +145,7 @@
     0,
     2,
     1,
-    9
+    10
    ],
    "latest": [
     "小6息子の首絞めて殺害した罪 父親が初公判で起訴内容を認める 「殺害のうえ自殺決意」など検察側が指摘 千葉地裁",
@@ -202,27 +159,27 @@
      "published": "2026-12-17T20:28:21+09:00"
     },
     {
-     "title": "睡眠時無呼吸症候群で死亡事故 危険運転致死に問われた男 起訴内容認める（FNNプライムオンライン（フジテレビ系））",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8waDFkYmhYMGJuZjNmTVVrc1ZScW5uTzVEM19leEpqZ01tTnA3SnRTMlk0Q1NsNlVMV3A5UWtkaHJSVWt1OWM5NnVtN3pmbFo3ZEhPRXZRZEluZEZkM2czRl9BTHp6Zllfa1dLamZXSmJGUHFOTG5aTXJIMmtNMXc?oc=5",
+     "title": "睡眠時無呼吸症候群で死亡事故 危険運転致死に問われた男 起訴内容認める (FNNプライムオンライン（フジテレビ系）)",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ1dUc1FxWkljdmltRmUyMVUtdlFjRGpoQXduUjBOUkh4aWFrZzRJQVpuRTNoOG16cm1NT2RtVVRGa19Hc0otUG5iXy1iWmlRdG56blJEZllNZmFYVEV1UFdnWDZTamhXNm5WQTdPdWtfNXcyYldMLXV2elR3bXlic2trR1JDM0FBMUNMcmJ3?oc=5",
      "source": "Yahoo!ニュース",
      "published": "2026-12-17T19:18:25+09:00"
     },
     {
-     "title": "睡眠時無呼吸症候群で死亡事故 危険運転致死に問われた男 起訴内容認める",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9sYm1FSlVaYnlxNnZHX2Y3YnFETTZMUEgzTlpwcW0yelZPSGEyZV9hOGJ0OWlSRUZJSGpoOW1EcWVLMU53VGdiZjdFZ3BDdw?oc=5",
-     "source": "FNNプライムオンライン",
-     "published": "2026-12-17T19:16:00+09:00"
+     "title": "睡眠時無呼吸症候群で死亡事故 危険運転致死に問われた男 起訴内容認める（FNNプライムオンライン（フジテレビ系））",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8waDFkYmhYMGJuZjNmTVVrc1ZScW5uTzVEM19leEpqZ01tTnA3SnRTMlk0Q1NsNlVMV3A5UWtkaHJSVWt1OWM5NnVtN3pmbFo3ZEhPRXZRZEluZEZkM2czRl9BTHp6Zllfa1dLamZXSmJGUHFOTG5aTXJIMmtNMXc?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-17T19:18:25+09:00"
     }
    ],
    "watch": false,
    "alerted_at": "2026-11-12T03:29:16.283336+09:00"
   },
   {
-   "kw": "OB",
+   "kw": "現役自衛",
    "level": "high",
-   "d24": 9,
-   "baseline": 0.2,
-   "ratio": 18.0,
+   "d24": 10,
+   "baseline": 0.3,
+   "ratio": 20.0,
    "consecutive": 5,
    "days": [
     0,
@@ -230,41 +187,84 @@
     0,
     0,
     0,
-    1,
-    9
+    2,
+    10
    ],
    "latest": [
-    "「逮捕されるわけない」“私的訓練”陸自OBら5人逮捕 今後の捜査の“焦点”は",
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTE1YcTliazZFVEJmcG1rRWpTODM1SHdpdGtvbnB6WEotbnZBOHJHMU1fdmhDVm1zeThZZ2dJRWJmMXpGN2dyV2pRYndQTWdtc0NXT2tLZ1RCcEtsLWQ3eUZVVkt3ZldjeDhkX252eWlDdnlYRXc?oc=5"
+    "“私的訓練”現役自衛官ら5人逮捕 荒井陸上幕僚長「極めて重く受け止める」",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE9SZ09VQXlrbmYyQ0V3b3A4S1R1d0xHYzBNY3BuQ0FfckNRWUM4UFdEbkR4bkI0Q05pU09JaVR2ZlAxNHRkLUhQY2ZPSVJkaUtuSVRoOC1tcjBSeFFtWmU1V21xS3hKbmhxV3B2SmRKMEhYS0U?oc=5"
    ],
    "samples": [
     {
-     "title": "「逮捕されるわけない」“私的訓練”陸自OBら5人逮捕 今後の捜査の“焦点”は",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1YcTliazZFVEJmcG1rRWpTODM1SHdpdGtvbnB6WEotbnZBOHJHMU1fdmhDVm1zeThZZ2dJRWJmMXpGN2dyV2pRYndQTWdtc0NXT2tLZ1RCcEtsLWQ3eUZVVkt3ZldjeDhkX252eWlDdnlYRXc?oc=5",
+     "title": "“私的訓練”現役自衛官ら5人逮捕 荒井陸上幕僚長「極めて重く受け止める」",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9SZ09VQXlrbmYyQ0V3b3A4S1R1d0xHYzBNY3BuQ0FfckNRWUM4UFdEbkR4bkI0Q05pU09JaVR2ZlAxNHRkLUhQY2ZPSVJkaUtuSVRoOC1tcjBSeFFtWmU1V21xS3hKbmhxV3B2SmRKMEhYS0U?oc=5",
      "source": "テレ朝NEWS",
-     "published": "2026-12-18T00:23:00+09:00"
+     "published": "2026-12-18T05:52:35+09:00"
     },
     {
-     "title": "「私的訓練」陸自OBや現役隊員ら5人逮捕",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ190b1RVZFVyYmhlU3JYSkc3cFNLSk1JZFVsZ1ZIdFM2bUhpbVJRN3VncWl3cjhWNFluUzJMOEFOT09pU2JabWlxVDB2T3FRT0FBU1BONkJNdWlSUHloNFU0dnZrNGRsNjVkTDM0Q3ptdXdDYW9pSW0xZFNNMkJyS2k3SzcwSzh4dV85cklqejJhQjhlbl9lLXVKMDBDUFR3S2liYzBnOUtKQk5qbTh4Ul93dnJMc3hZTEE?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-17T20:14:00+09:00"
+     "title": "小泉防衛大臣「責任を逃れるつもりはない」「出処進退は自分で判断」 現役自衛官ら5人逮捕「極めて深刻、最大の危機感」",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeEJmQTBfc3JrVmhxS3EyMDJISjZIZi1OM3MtVzY4TmF1Tng0REYxY0lWT210endFeWJuaE5sR0VSNVNibm9OWlVqY1BCQWVpOVZjWkp4OF83ZGZ1RXlYWHFMME8wa2JPbUNZa2tKemZubTdPeFNKUDNzdTREU3VHR05TaHJFRFFibGZXQndR?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-17T20:51:24+09:00"
     },
     {
-     "title": "「私的な訓練」20代の自衛官が死亡 傷害容疑で5人逮捕 陸自OBと現役隊員4人 多数回、鞭と竹刀で背中など殴打、スタンガンを体に押し当て感電させたか OBが「訓練」を企画か 傷害致死容疑も視野に捜査",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5MczJfbk8za0RSbG9mN3JXY1llc3c1bGM1MTFVT29QTFpDY0lnN3pwM0VDUWl5WXNIR0d5NVdISWZYWTJlWWY1c2FYWmRtUQ?oc=5",
-     "source": "FNNプライムオンライン",
-     "published": "2026-12-17T10:54:00+09:00"
+     "title": "陸幕長「極めて重く受け止める」 “私的訓練”で陸自隊員死亡 現役自衛官ら5人逮捕 「私自身が先頭に立って必要な対応に取り組む」",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9sOG05bUwyX2J1YkRjNDNka1RrN25MaVNQU3p5ZzgxR05ueFZCMEZmMXVpSUFfSGU0al82TkhkSXhkRzROMXJwQzFNdXNNUl9mN1NqZ3hzWjBqR1J2RDJjb2prR2VSME5FbHlQUi1XVm9MR3c?oc=5",
+     "source": "テレ朝NEWS",
+     "published": "2026-12-17T17:43:00+09:00"
     }
    ],
    "watch": false,
    "alerted_at": "2026-12-17T16:47:09.133052+09:00"
   },
   {
-   "kw": "暴風",
+   "kw": "時点",
+   "level": "high",
+   "d24": 9,
+   "baseline": 0.2,
+   "ratio": 18.0,
+   "consecutive": 3,
+   "days": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    9
+   ],
+   "latest": [
+    "【波浪警報】秋田県・秋田市、能代市、男鹿市などに発表 06:50時点（TBS NEWS DIG Powered by JNN）",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uVlN0QzAwR3JyOGItbkJTVzRfQVRja3hvd01VN1c0UDJZbl94bWYzMXlDUHdacUtudFJyOTdJclNyY1NUN2VTMTRQR3V1OEU0UE5aNmVrbjNYbUlYakVxc0FGcjVSQ25VYy1ZdlFMYWV4clp6MzZ0cGVkY0UtbTA?oc=5"
+   ],
+   "samples": [
+    {
+     "title": "【波浪警報】秋田県・秋田市、能代市、男鹿市などに発表 06:50時点（TBS NEWS DIG Powered by JNN）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uVlN0QzAwR3JyOGItbkJTVzRfQVRja3hvd01VN1c0UDJZbl94bWYzMXlDUHdacUtudFJyOTdJclNyY1NUN2VTMTRQR3V1OEU0UE5aNmVrbjNYbUlYakVxc0FGcjVSQ25VYy1ZdlFMYWV4clp6MzZ0cGVkY0UtbTA?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-18T07:08:52+09:00"
+    },
+    {
+     "title": "【波浪警報】山形県・鶴岡市、酒田市、遊佐町に発表 06:50時点（TBS NEWS DIG Powered by JNN）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBReGNRRzQzNWNPT21BX2QxUkN6OXRJdUphbW5Ma3R2TjNUUktueDBNaXZ0WkthOUE5cE8wVFlXZDFzdWdBRlBlcFM2cWdQelQ1ZkRBVU81M3k1c1dZZTJuclo2aVBiX1RsNmw5bEpfSXMwU2NxbUhuaTNGWWVhR0U?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-18T07:06:18+09:00"
+    },
+    {
+     "title": "【波浪警報】秋田県・秋田市、能代市、男鹿市などに発表 06:50時点",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9RYmZXb2paRHlJS1BmLXMwbmwtemRPekRRWWFxV1NEY3c4cXZjQzI4OUd3UENQZl80eTVxX3ZSUGlyOGgyZDdBa1hGdmNtbjFUZGk5NFlhaw?oc=5",
+     "source": "TBS NEWS DIG",
+     "published": "2026-12-18T06:50:00+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-10-14T21:52:59.861526+09:00"
+  },
+  {
+   "kw": "ゴンドラ",
    "level": "high",
    "d24": 8,
-   "baseline": 0.5,
+   "baseline": 0.2,
    "ratio": 16.0,
    "consecutive": 4,
    "days": [
@@ -273,35 +273,78 @@
     1,
     0,
     0,
-    2,
+    0,
     8
    ],
    "latest": [
-    "【暴風警報】岩手県・宮古市、大船渡市、久慈市などに発表 02:56時点",
-    "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ROFRBSE9UXzdwSjNzSnpqREVVZGZoN2k4TVNscktmQzBCcWpqN0tadldiVVBzS1ZoaXdVd2lSOXp2dDZlMEpGLUFuckx0OC1yMEN0VjlmYw?oc=5"
+    "29階建てタワマンからゴンドラ落下3人死亡 業務上過失致死も視野に捜査 東京・江戸川区",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XUzVQUWgydXZLb0oyck1TNS0ydmdIc2g4NXgxYXBjR0NvenBNWWZyalY4eVBGbHN3NFZLX0NhTmVrdDlaMzVINHNxTU1QckY2VjhZcFU2Q2FLYWh2OW9POXRlbmh2TFVQM0NFYVk2TThUa0hKTjhqbFFjaDlneE0?oc=5"
    ],
    "samples": [
     {
-     "title": "【暴風警報】岩手県・宮古市、大船渡市、久慈市などに発表 02:56時点",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ROFRBSE9UXzdwSjNzSnpqREVVZGZoN2k4TVNscktmQzBCcWpqN0tadldiVVBzS1ZoaXdVd2lSOXp2dDZlMEpGLUFuckx0OC1yMEN0VjlmYw?oc=5",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-18T02:56:00+09:00"
+     "title": "29階建てタワマンからゴンドラ落下3人死亡 業務上過失致死も視野に捜査 東京・江戸川区",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XUzVQUWgydXZLb0oyck1TNS0ydmdIc2g4NXgxYXBjR0NvenBNWWZyalY4eVBGbHN3NFZLX0NhTmVrdDlaMzVINHNxTU1QckY2VjhZcFU2Q2FLYWh2OW9POXRlbmh2TFVQM0NFYVk2TThUa0hKTjhqbFFjaDlneE0?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-18T06:33:08+09:00"
     },
     {
-     "title": "【暴風警報】北海道・奥尻町に発表 22:10時点（TBS NEWS DIG Powered by JNN）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SMjlnTUcyaG0wZmpqcUZUWUdYX1JGRlN5R3FtQVU1dnJHSXk2UW1nTzl2U3ZFbXl1RHhnaGllZmhyd0ZLcjhKRlNMRXp0QVBqcl9YaHVremRUc0Y2bzE3X2tIc1pscmZJWERsM2JBYktLOXRwNUlKTmFRNklyQVk?oc=5",
+     "title": "29階建てタワーマンションでゴンドラ落下 外壁工事中の作業員3人死亡 東京・江戸川区（TBS NEWS DIG Powered by JNN）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WWEhrV0dtZC1MVFQ4OTVtUTNCbXRxVXNNVldCcTJxdlV0T3d3N0lPZnRUeElXWHpXUXhXRHFvdkpZM2N5QzdWVkI0d3BvZkpEQVQtTlVPOWVrSkRtMWJ6QklMQ014RC1UazB3XzFvcGlJbGF1c0RqeS1oREVJa1E?oc=5",
      "source": "Yahoo!ニュース",
-     "published": "2026-12-17T22:12:17+09:00"
+     "published": "2026-12-17T23:55:40+09:00"
     },
     {
-     "title": "【暴風警報】新潟県・佐渡市に発表 20:15時点（TBS NEWS DIG Powered by JNN）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16YjJXNkVnMHJ1azAxSnc0SzU3NmNRZUlsT3h0QVA5VHd3Z1JGZklTRWk1dW1JX1JRdXV2cFJQU2xYVUtfYWxfSW1vdEttXzkzNHhVaVB4dWZ0R0FCbi1QZ2llLXpLUG0zbUVoRUQ2V1BVX05FcXRFTGtERnloSTg?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-17T20:17:12+09:00"
+     "title": "29階建てタワマンから作業用ゴンドラが落下 3人死亡",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAtSnlEaUVxT0RsaTB3aW5SaXBwcFhVM2taLXVQb3RZYVJNWkVtRUQ3blp0N3h3WFFTUXZHZGQ2elhXOWdTNy1zY043RnBXNzFTMGV3NFRSTURfZ2pnMTZreFJrSU5GZkRtY3Jjb0MteDV3dw?oc=5",
+     "source": "テレ朝NEWS",
+     "published": "2026-12-17T23:47:00+09:00"
     }
    ],
    "watch": false,
-   "alerted_at": "2026-10-14T08:08:17.917751+09:00"
+   "alerted_at": "2026-12-17T23:53:47.296093+09:00"
+  },
+  {
+   "kw": "落下",
+   "level": "high",
+   "d24": 8,
+   "baseline": 0.5,
+   "ratio": 16.0,
+   "consecutive": 4,
+   "days": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    8
+   ],
+   "latest": [
+    "29階建てタワマンからゴンドラ落下3人死亡 業務上過失致死も視野に捜査 東京・江戸川区",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XUzVQUWgydXZLb0oyck1TNS0ydmdIc2g4NXgxYXBjR0NvenBNWWZyalY4eVBGbHN3NFZLX0NhTmVrdDlaMzVINHNxTU1QckY2VjhZcFU2Q2FLYWh2OW9POXRlbmh2TFVQM0NFYVk2TThUa0hKTjhqbFFjaDlneE0?oc=5"
+   ],
+   "samples": [
+    {
+     "title": "29階建てタワマンからゴンドラ落下3人死亡 業務上過失致死も視野に捜査 東京・江戸川区",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XUzVQUWgydXZLb0oyck1TNS0ydmdIc2g4NXgxYXBjR0NvenBNWWZyalY4eVBGbHN3NFZLX0NhTmVrdDlaMzVINHNxTU1QckY2VjhZcFU2Q2FLYWh2OW9POXRlbmh2TFVQM0NFYVk2TThUa0hKTjhqbFFjaDlneE0?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-18T06:33:08+09:00"
+    },
+    {
+     "title": "29階建てタワーマンションでゴンドラ落下 外壁工事中の作業員3人死亡 東京・江戸川区（TBS NEWS DIG Powered by JNN）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WWEhrV0dtZC1MVFQ4OTVtUTNCbXRxVXNNVldCcTJxdlV0T3d3N0lPZnRUeElXWHpXUXhXRHFvdkpZM2N5QzdWVkI0d3BvZkpEQVQtTlVPOWVrSkRtMWJ6QklMQ014RC1UazB3XzFvcGlJbGF1c0RqeS1oREVJa1E?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-17T23:55:40+09:00"
+    },
+    {
+     "title": "29階建てタワマンから作業用ゴンドラが落下 3人死亡",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAtSnlEaUVxT0RsaTB3aW5SaXBwcFhVM2taLXVQb3RZYVJNWkVtRUQ3blp0N3h3WFFTUXZHZGQ2elhXOWdTNy1zY043RnBXNzFTMGV3NFRSTURfZ2pnMTZreFJrSU5GZkRtY3Jjb0MteDV3dw?oc=5",
+     "source": "テレ朝NEWS",
+     "published": "2026-12-17T23:47:00+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-10-29T13:34:59.140008+09:00"
   },
   {
    "kw": "ヨーグルト",
@@ -341,92 +384,6 @@
      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVUFWSzdZV1hodGpnbHB3RDBKdVNqNkpOVWU0bDlvaVBSNFpRaHM2QjY3bnRaMEZIS1pEYXRVRnBXOTRHcDBDSnFEYk9Cc1NLN2wxMHFSOWlhUVcyaWh4Y0paQjFTZVVnT09UNnZCa3FkX2NtZDJwN2dFV2Q4XzNnbXRXONIBiAFBVV95cUxPdGdkY0NSMHV3aUw1Z1pnd2gzM0REdUF3eDl2V2QzYlQ1YUF2LWVNR2JhaTAyMXJhZTd4bk1UZDhybi1zQ1pfUFJqcFNoWDFSM3k5dVJEYk0tckZLNTVwN0twMmMyd215Q0x5Z0NxdUNfemRyY1VqUGt1dkNuS09JSUlSMFBESklV?oc=5",
      "source": "ｄメニューニュース",
      "published": "2026-12-17T15:02:00+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-12-17T23:53:47.296093+09:00"
-  },
-  {
-   "kw": "落下",
-   "level": "high",
-   "d24": 7,
-   "baseline": 0.5,
-   "ratio": 14.0,
-   "consecutive": 3,
-   "days": [
-    1,
-    0,
-    0,
-    0,
-    1,
-    1,
-    7
-   ],
-   "latest": [
-    "29階建てタワーマンションでゴンドラ落下 外壁工事中の作業員3人死亡 東京・江戸川区（TBS NEWS DIG Powered by JNN）",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WWEhrV0dtZC1MVFQ4OTVtUTNCbXRxVXNNVldCcTJxdlV0T3d3N0lPZnRUeElXWHpXUXhXRHFvdkpZM2N5QzdWVkI0d3BvZkpEQVQtTlVPOWVrSkRtMWJ6QklMQ014RC1UazB3XzFvcGlJbGF1c0RqeS1oREVJa1E?oc=5"
-   ],
-   "samples": [
-    {
-     "title": "29階建てタワーマンションでゴンドラ落下 外壁工事中の作業員3人死亡 東京・江戸川区（TBS NEWS DIG Powered by JNN）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WWEhrV0dtZC1MVFQ4OTVtUTNCbXRxVXNNVldCcTJxdlV0T3d3N0lPZnRUeElXWHpXUXhXRHFvdkpZM2N5QzdWVkI0d3BvZkpEQVQtTlVPOWVrSkRtMWJ6QklMQ014RC1UazB3XzFvcGlJbGF1c0RqeS1oREVJa1E?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-17T23:55:40+09:00"
-    },
-    {
-     "title": "29階建てタワマンから作業用ゴンドラが落下 3人死亡",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAtSnlEaUVxT0RsaTB3aW5SaXBwcFhVM2taLXVQb3RZYVJNWkVtRUQ3blp0N3h3WFFTUXZHZGQ2elhXOWdTNy1zY043RnBXNzFTMGV3NFRSTURfZ2pnMTZreFJrSU5GZkRtY3Jjb0MteDV3dw?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-17T23:47:00+09:00"
-    },
-    {
-     "title": "洗濯機に落下の2歳児死亡 父親に懲役3年・執行猶予5年判決 水戸地裁",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5LeGlHMmFZOXRCUVJNUmQ1c2cwXzR0OW9NSTNEZzVjbEdXRTVEWGdjRWZtdGJGX1BfdHhRRDVOUENQQ095YjVEVERuVm1NR0w3a3BkX3YxMnBRQXR6SnpCMEQ0Vm9ienlTcGJBb1I4X1RkUQ?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-17T19:45:08+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-10-29T13:34:59.140008+09:00"
-  },
-  {
-   "kw": "ゴンドラ",
-   "level": "high",
-   "d24": 7,
-   "baseline": 0.2,
-   "ratio": 14.0,
-   "consecutive": 3,
-   "days": [
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    7
-   ],
-   "latest": [
-    "29階建てタワーマンションでゴンドラ落下 外壁工事中の作業員3人死亡 東京・江戸川区（TBS NEWS DIG Powered by JNN）",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WWEhrV0dtZC1MVFQ4OTVtUTNCbXRxVXNNVldCcTJxdlV0T3d3N0lPZnRUeElXWHpXUXhXRHFvdkpZM2N5QzdWVkI0d3BvZkpEQVQtTlVPOWVrSkRtMWJ6QklMQ014RC1UazB3XzFvcGlJbGF1c0RqeS1oREVJa1E?oc=5"
-   ],
-   "samples": [
-    {
-     "title": "29階建てタワーマンションでゴンドラ落下 外壁工事中の作業員3人死亡 東京・江戸川区（TBS NEWS DIG Powered by JNN）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WWEhrV0dtZC1MVFQ4OTVtUTNCbXRxVXNNVldCcTJxdlV0T3d3N0lPZnRUeElXWHpXUXhXRHFvdkpZM2N5QzdWVkI0d3BvZkpEQVQtTlVPOWVrSkRtMWJ6QklMQ014RC1UazB3XzFvcGlJbGF1c0RqeS1oREVJa1E?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-17T23:55:40+09:00"
-    },
-    {
-     "title": "29階建てタワマンから作業用ゴンドラが落下 3人死亡",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAtSnlEaUVxT0RsaTB3aW5SaXBwcFhVM2taLXVQb3RZYVJNWkVtRUQ3blp0N3h3WFFTUXZHZGQ2elhXOWdTNy1zY043RnBXNzFTMGV3NFRSTURfZ2pnMTZreFJrSU5GZkRtY3Jjb0MteDV3dw?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-17T23:47:00+09:00"
-    },
-    {
-     "title": "ゴンドラ3人死亡 ワイヤ切れたか",
-     "url": "https://news.yahoo.co.jp/pickup/6606611?source=rss",
-     "source": "Yahoo 主要",
-     "published": "2026-12-17T21:19:19+09:00"
     }
    ],
    "watch": false,
@@ -476,49 +433,6 @@
    "alerted_at": "2026-12-17T23:53:47.296093+09:00"
   },
   {
-   "kw": "竹刀",
-   "level": "high",
-   "d24": 7,
-   "baseline": 0.0,
-   "ratio": 14.0,
-   "consecutive": 1,
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    7
-   ],
-   "latest": [
-    "「私的訓練」鞭や竹刀、スタンガンで負傷させた疑い 35歳元自衛官、34歳現役自衛官ら5人を逮捕 死亡した自衛官とは知人関係",
-    "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB0aWMxSjl1c2V0VDdfMXJLdjZCaHdyeTFEdHZaY1RwcXJ4T1NaeXhocE5nZ1dBdURIdGZGdEZQRVJCT2VGTjBlS0xXSVFzZw?oc=5"
-   ],
-   "samples": [
-    {
-     "title": "「私的訓練」鞭や竹刀、スタンガンで負傷させた疑い 35歳元自衛官、34歳現役自衛官ら5人を逮捕 死亡した自衛官とは知人関係",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB0aWMxSjl1c2V0VDdfMXJLdjZCaHdyeTFEdHZaY1RwcXJ4T1NaeXhocE5nZ1dBdURIdGZGdEZQRVJCT2VGTjBlS0xXSVFzZw?oc=5",
-     "source": "FNNプライムオンライン",
-     "published": "2026-12-17T11:13:00+09:00"
-    },
-    {
-     "title": "【冒頭全文】自衛隊員ら5人を傷害容疑で逮捕 長野県警が記者会見 “私的訓練”参加の自衛隊員死亡…鞭や竹刀で殴打しスタンガンで感電させるなどしたか",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YZlFIWURKaU83bkU1WkNXS3ZMRHlOQl9hc1pIYXR4Q19IYWM4ZlppdElkS0hIZXFiWElzUGJhNXUzNHROMl9uVFRSNzZHc3RRVHJlWWMzYUdTYjlXd0s5Ug?oc=5",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-17T11:00:00+09:00"
-    },
-    {
-     "title": "「私的な訓練」20代の自衛官が死亡 傷害容疑で5人逮捕 陸自OBと現役隊員4人 多数回、鞭と竹刀で背中など殴打、スタンガンを体に押し当て感電させたか OBが「訓練」を企画か 傷害致死容疑も視野に捜査",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5MczJfbk8za0RSbG9mN3JXY1llc3c1bGM1MTFVT29QTFpDY0lnN3pwM0VDUWl5WXNIR0d5NVdISWZYWTJlWWY1c2FYWmRtUQ?oc=5",
-     "source": "FNNプライムオンライン",
-     "published": "2026-12-17T10:54:00+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-12-17T16:47:09.133052+09:00"
-  },
-  {
    "kw": "小泉防衛大臣",
    "level": "high",
    "d24": 7,
@@ -562,63 +476,63 @@
    "alerted_at": "2026-12-17T23:53:47.296093+09:00"
   },
   {
-   "kw": "県警",
+   "kw": "制裁",
    "level": "high",
-   "d24": 9,
-   "baseline": 0.7,
-   "ratio": 13.5,
-   "consecutive": 2,
+   "d24": 7,
+   "baseline": 0.2,
+   "ratio": 14.0,
+   "consecutive": 3,
    "days": [
-    3,
     0,
     0,
     0,
     0,
     1,
-    9
+    0,
+    7
    ],
    "latest": [
-    "成田空港利用者に防犯など呼びかけ 警備犬もパトロールに参加 千葉県警（FNNプライムオンライン（フジテレビ系））",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hS2xtRGtNWmpTaVJpaE5xMjdzS1ZkeWYyM2xsX3Y0aC1oNlRXRkNXTV9WMDdxRlJUcFQ1cWpSWTFSWi1Fb0NmbnJ1SjctcENfV044UkFRRVNjQ0d4U0pHMFhGNmJSOTV5VG9Ma3kxSDRSTkRTdHZ6WHJ0MGY0a1U?oc=5"
+    "EU委員会「TikTok」に3300億円の制裁金 “無限スクロール”など中毒性ある設計が未成年者に有害として",
+    "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9xelVnRFU1T0lZWTFYaVYwMm4zSXpxOFlQbENGTHMzQnZOSTYzQ2YwOWNObzh0czlkYXM3b2kxRC0xZ1VUbzduRkVOYkdydkVPRmlPMjVsRQ?oc=5"
    ],
    "samples": [
     {
-     "title": "成田空港利用者に防犯など呼びかけ 警備犬もパトロールに参加 千葉県警（FNNプライムオンライン（フジテレビ系））",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hS2xtRGtNWmpTaVJpaE5xMjdzS1ZkeWYyM2xsX3Y0aC1oNlRXRkNXTV9WMDdxRlJUcFQ1cWpSWTFSWi1Fb0NmbnJ1SjctcENfV044UkFRRVNjQ0d4U0pHMFhGNmJSOTV5VG9Ma3kxSDRSTkRTdHZ6WHJ0MGY0a1U?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-17T21:03:23+09:00"
-    },
-    {
-     "title": "成田空港利用者に防犯など呼びかけ 警備犬もパトロールに参加 千葉県警",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBVZTctY0xmbGVKQVUxVUlWbUV2d3hmYW1uaUxIODVRaThVUFM0S0R1MXVZWGxmUVllQWhwTlpoNXJub09Cb3lqOTFMNXhZdw?oc=5",
-     "source": "FNNプライムオンライン",
-     "published": "2026-12-17T21:03:00+09:00"
-    },
-    {
-     "title": "飲酒運転取締り強化月間 県警が一斉取り締まり | TBS NEWS DIG",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrb3plRGF1TFlvQWVnanpQMUltaFN0M2FXQ0laQ1B1UHRTZ2NBN1h3eEE5ZnZuUFQ4by02ejlSUFBrQ3Y3c0R6MG1yS2FBeHh6cVdPMkw0SWU1U2JV?oc=5",
+     "title": "EU委員会「TikTok」に3300億円の制裁金 “無限スクロール”など中毒性ある設計が未成年者に有害として",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9xelVnRFU1T0lZWTFYaVYwMm4zSXpxOFlQbENGTHMzQnZOSTYzQ2YwOWNObzh0czlkYXM3b2kxRC0xZ1VUbzduRkVOYkdydkVPRmlPMjVsRQ?oc=5",
      "source": "TBS NEWS DIG",
-     "published": "2026-12-17T15:26:54+09:00"
+     "published": "2026-12-18T02:50:33+09:00"
+    },
+    {
+     "title": "EUがTikTokに巨額制裁金3300億円",
+     "url": "https://news.yahoo.co.jp/pickup/6606623?source=rss",
+     "source": "Yahoo IT",
+     "published": "2026-12-17T23:19:07+09:00"
+    },
+    {
+     "title": "TikTokに制裁金約3300億円 欧州委員会「子どもへの悪影響を放置」",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB3Y05GdDdVTWZJOVhRb0pQN2ptQk5MWVB5aUNUYTlzX1BPT293SjZSWHNaODVxYlBIekc1OU5NUUFCNWdrUG8tRERpYUY4V2xLNkwyWERQanU2TUFMcWtmV3FuaWtldkRldGUyOF9DYm9faXNzUEJKZWhR?oc=5",
+     "source": "テレ朝NEWS",
+     "published": "2026-12-17T23:00:24+09:00"
     }
    ],
    "watch": false,
-   "alerted_at": "2026-10-23T05:49:56.324585+09:00"
+   "alerted_at": "2026-10-14T10:55:08.346362+09:00"
   },
   {
    "kw": "金利",
    "level": "high",
-   "d24": 8,
+   "d24": 9,
    "baseline": 0.7,
-   "ratio": 12.0,
-   "consecutive": 3,
+   "ratio": 13.5,
+   "consecutive": 4,
    "days": [
     0,
     1,
     0,
+    2,
+    0,
     1,
-    1,
-    1,
-    8
+    9
    ],
    "latest": [
     "ヨーロッパ中央銀行が政策金利を0.25％引き上げ 2会合ぶり今年3回目（TBS NEWS DIG Powered by JNN）",
@@ -648,47 +562,133 @@
    "alerted_at": "2026-10-29T20:07:00.948784+09:00"
   },
   {
-   "kw": "愛子",
+   "kw": "是正",
    "level": "high",
-   "d24": 6,
-   "baseline": 0.3,
+   "d24": 14,
+   "baseline": 1.2,
    "ratio": 12.0,
-   "consecutive": 3,
+   "consecutive": 5,
    "days": [
+    2,
     0,
+    2,
     0,
-    0,
+    2,
     1,
-    1,
-    0,
-    6
+    14
    ],
    "latest": [
-    "愛子さまが鴨場で外交団接遇",
-    "https://news.google.com/rss/articles/CBMickFVX3lxTFBCNmtmckFTT2w2RFdWZHdTS2lDSFhBYjhZRmk2YnVOWE1ucldhTEIza1FIblVpaGtPcm1rMjhlSVdIa1RjemkzNlhwcVVSMm5ES2MwVmotWGoxZjc5UV9KT0VuRnhqMEZ2NHhCNGRjZlhLUQ?oc=5"
+    "東京と地方の税収格差是正へ きょう税制改正大綱決定",
+    "https://news.web.nhk/newsweb/na/nd-20261218de93423"
    ],
    "samples": [
     {
-     "title": "愛子さまが鴨場で外交団接遇",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCNmtmckFTT2w2RFdWZHdTS2lDSFhBYjhZRmk2YnVOWE1ucldhTEIza1FIblVpaGtPcm1rMjhlSVdIa1RjemkzNlhwcVVSMm5ES2MwVmotWGoxZjc5UV9KT0VuRnhqMEZ2NHhCNGRjZlhLUQ?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-17T19:17:33+09:00"
+     "title": "東京と地方の税収格差是正へ きょう税制改正大綱決定",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261218de93423",
+     "source": "NHK 主要",
+     "published": "2026-12-18T05:13:00+09:00"
     },
     {
-     "title": "愛子さまローズピンクのジャケット姿で大使らをおもてなし 新浜鴨場で「鴨場接遇」（FNNプライムオンライン（フジテレビ系））",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HYmdXZURxTHA0RHhBaEVvV3NzVUFVX3VMWFp1VVdHamc3aEJNYlh3aTdXRlNDY2hvbE5HODlHMkhZV3puYUpFczV3YXdlTERWdjVrclBleWtFWUpRclBWS2ROUVJVa0drOUIwWVBYQVZIWFQwMmJhOGlpS0ZSZ1U?oc=5",
+     "title": "高市総理と東京都・小池知事が“税収の一極集中”是正で合意 「一定の評価をしたい」",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1PRXU5alFpdEdpOWRQRnhEZ2xtaU96VjdieVVfVkNlS3UyQjZiLXpfdkI1U3ZyZm5HVXpDa09ZZzhJcFlGaXdvSjNYVnBaUXREcVdvVGlsd1FVbTF6LUFfQlc5WDE?oc=5",
+     "source": "TBS NEWS DIG",
+     "published": "2026-12-17T23:45:38+09:00"
+    },
+    {
+     "title": "高市総理と東京都・小池知事が“税収の一極集中”是正で合意 「一定の評価をしたい」（TBS NEWS DIG Powered by JNN）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFWTVLaFJINFlGTXpSdjhEaW1NdTEzcC1vU1dTSnJXVlpBSlNjM0pjWFZVeGx5ZmdhVk9lU29tcktleUJRMUh1Y3RvWFIzeEw0T1dmYV92SVV1d3FpcXpxWkw2TkE4OEpRWjZnWVg4Y09aZGJIOUFmT1UyX1htSlU?oc=5",
      "source": "Yahoo!ニュース",
-     "published": "2026-12-17T14:35:28+09:00"
-    },
-    {
-     "title": "愛子さまローズピンクのジャケット姿で大使らをおもてなし 新浜鴨場で「鴨場接遇」",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9aSUR5d0tPbkNzUTJGdmxuTzZjMjdVQ3ZBdVRieENsVUJEcFdrNkdOOHJKZTBDOC1mblgyZWtScnpvVDMxU2N3c3VqR2w0Zw?oc=5",
-     "source": "FNNプライムオンライン",
-     "published": "2026-12-17T14:34:00+09:00"
+     "published": "2026-12-17T23:43:25+09:00"
     }
    ],
    "watch": false,
-   "alerted_at": "2026-10-13T20:49:50.638112+09:00"
+   "alerted_at": "2026-12-17T16:47:09.133052+09:00"
+  },
+  {
+   "kw": "暴風",
+   "level": "high",
+   "d24": 8,
+   "baseline": 0.7,
+   "ratio": 12.0,
+   "consecutive": 5,
+   "days": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    3,
+    8
+   ],
+   "latest": [
+    "【暴風警報】岩手県・宮古市、大船渡市、久慈市などに発表 02:56時点",
+    "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ROFRBSE9UXzdwSjNzSnpqREVVZGZoN2k4TVNscktmQzBCcWpqN0tadldiVVBzS1ZoaXdVd2lSOXp2dDZlMEpGLUFuckx0OC1yMEN0VjlmYw?oc=5"
+   ],
+   "samples": [
+    {
+     "title": "【暴風警報】岩手県・宮古市、大船渡市、久慈市などに発表 02:56時点",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ROFRBSE9UXzdwSjNzSnpqREVVZGZoN2k4TVNscktmQzBCcWpqN0tadldiVVBzS1ZoaXdVd2lSOXp2dDZlMEpGLUFuckx0OC1yMEN0VjlmYw?oc=5",
+     "source": "TBS NEWS DIG",
+     "published": "2026-12-18T02:56:00+09:00"
+    },
+    {
+     "title": "【暴風警報】北海道・奥尻町に発表 22:10時点（TBS NEWS DIG Powered by JNN）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SMjlnTUcyaG0wZmpqcUZUWUdYX1JGRlN5R3FtQVU1dnJHSXk2UW1nTzl2U3ZFbXl1RHhnaGllZmhyd0ZLcjhKRlNMRXp0QVBqcl9YaHVremRUc0Y2bzE3X2tIc1pscmZJWERsM2JBYktLOXRwNUlKTmFRNklyQVk?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-17T22:12:17+09:00"
+    },
+    {
+     "title": "【暴風警報】北海道・奥尻町に発表 22:10時点",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WcGp3X0Yzck95dXBZVmlhRGR6X0pxcDZ4NDZZbFV0RVl5Y1NhQTJib3VWNjFIYkRZeEduQWNMZFFlaE5TM0JkRnBoRUJKbUJISXpibU15TQ?oc=5",
+     "source": "TBS NEWS DIG",
+     "published": "2026-12-17T22:10:00+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-10-14T08:08:17.917751+09:00"
+  },
+  {
+   "kw": "インド",
+   "level": "high",
+   "d24": 8,
+   "baseline": 0.7,
+   "ratio": 12.0,
+   "consecutive": 5,
+   "days": [
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    8
+   ],
+   "latest": [
+    "高機能バイクの販売強化 インド、東南アジアで―ヤマハ発社長",
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1MeGhsTHd5Z29QTHBKOHVSWWYwNWZpbVZ5N1QtcXNZd1h2cTA4UHNLZ0s3b055MHpHYlk3aHdmY3o0akhUbEdJUWtIaDRid1M1SDhiallMN3pPdi1TX3d6NmJQcw?oc=5"
+   ],
+   "samples": [
+    {
+     "title": "高機能バイクの販売強化 インド、東南アジアで―ヤマハ発社長",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1MeGhsTHd5Z29QTHBKOHVSWWYwNWZpbVZ5N1QtcXNZd1h2cTA4UHNLZ0s3b055MHpHYlk3aHdmY3o0akhUbEdJUWtIaDRid1M1SDhiallMN3pPdi1TX3d6NmJQcw?oc=5",
+     "source": "時事ドットコム",
+     "published": "2026-12-18T06:56:00+09:00"
+    },
+    {
+     "title": "インド、FTAで欧州シフト 日本企業の競争環境にも影",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvci0wS1Bsc1JKLXNDQm5kWmR6c2ZuZVlkZTlyaVY0VXZ2ZGdXQV92VEJSd3NvbEdsdTFyd015VzljaTVjNXZzTWlKN0VhMG5fUktraWxxV2sxMHBoMEZpcTAwMVgzZlduZE9Odg?oc=5",
+     "source": "日本経済新聞",
+     "published": "2026-12-17T19:29:23+09:00"
+    },
+    {
+     "title": "作業員ら33人死亡 炭鉱で爆発事故 現在も20人以上閉じ込めか 有毒ガス充満で捜索活動難航 採掘中にメタンガスが爆発の可能性 インド (FNNプライムオンライン（フジテレビ系）)",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObDI0alhCRHBaLTZqMGhkRE0zdHphUV9fTHlEaGM4WW1TaC1rZmF4dnBIUUZ0X0QycHZzRVZ6ajZEMGtNZVoxbEJGempnTVZIaWxqWFZMRV9YeDZ2RFNfQjg0aHpEeHZYRlhsbDlCcVFrdE1TTG8tZ05TR1BDakdVR2RJZTRJRGRGUjU1VkhB?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-17T19:13:20+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-10-17T15:13:48.744681+09:00"
   },
   {
    "kw": "値下げ",
@@ -734,57 +734,14 @@
    "alerted_at": "2026-11-13T01:48:26.295372+09:00"
   },
   {
-   "kw": "傷害容疑",
+   "kw": "内需拡大",
    "level": "high",
    "d24": 6,
    "baseline": 0.0,
    "ratio": 12.0,
-   "consecutive": 1,
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    6
-   ],
-   "latest": [
-    "【冒頭全文】自衛隊員ら5人を傷害容疑で逮捕 長野県警が記者会見 “私的訓練”参加の自衛隊員死亡…鞭や竹刀で殴打しスタンガンで感電させるなどしたか",
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YZlFIWURKaU83bkU1WkNXS3ZMRHlOQl9hc1pIYXR4Q19IYWM4ZlppdElkS0hIZXFiWElzUGJhNXUzNHROMl9uVFRSNzZHc3RRVHJlWWMzYUdTYjlXd0s5Ug?oc=5"
-   ],
-   "samples": [
-    {
-     "title": "【冒頭全文】自衛隊員ら5人を傷害容疑で逮捕 長野県警が記者会見 “私的訓練”参加の自衛隊員死亡…鞭や竹刀で殴打しスタンガンで感電させるなどしたか",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YZlFIWURKaU83bkU1WkNXS3ZMRHlOQl9hc1pIYXR4Q19IYWM4ZlppdElkS0hIZXFiWElzUGJhNXUzNHROMl9uVFRSNzZHc3RRVHJlWWMzYUdTYjlXd0s5Ug?oc=5",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-17T11:00:00+09:00"
-    },
-    {
-     "title": "「私的な訓練」20代の自衛官が死亡 傷害容疑で5人逮捕 陸自OBと現役隊員4人 多数回、鞭と竹刀で背中など殴打、スタンガンを体に押し当て感電させたか OBが「訓練」を企画か 傷害致死容疑も視野に捜査",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5MczJfbk8za0RSbG9mN3JXY1llc3c1bGM1MTFVT29QTFpDY0lnN3pwM0VDUWl5WXNIR0d5NVdISWZYWTJlWWY1c2FYWmRtUQ?oc=5",
-     "source": "FNNプライムオンライン",
-     "published": "2026-12-17T10:54:00+09:00"
-    },
-    {
-     "title": "【警察会見速報中】“私的訓練”死亡事件 5人を傷害容疑で逮捕",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261217de92764",
-     "source": "NHK 主要",
-     "published": "2026-12-17T10:29:49+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-12-18T04:31:26.302426+09:00"
-  },
-  {
-   "kw": "内需拡大",
-   "level": "high",
-   "d24": 6,
-   "baseline": 0.2,
-   "ratio": 12.0,
    "consecutive": 2,
    "days": [
-    1,
+    0,
     0,
     0,
     0,
@@ -820,26 +777,247 @@
    "alerted_at": "2026-12-18T04:31:26.302426+09:00"
   },
   {
-   "kw": "制裁",
+   "kw": "竹刀",
    "level": "high",
    "d24": 6,
    "baseline": 0.2,
    "ratio": 12.0,
-   "consecutive": 2,
+   "consecutive": 1,
    "days": [
     0,
     0,
     0,
     0,
+    0,
     1,
+    6
+   ],
+   "latest": [
+    "「私的訓練」鞭や竹刀、スタンガンで負傷させた疑い 35歳元自衛官、34歳現役自衛官ら5人を逮捕 死亡した自衛官とは知人関係",
+    "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB0aWMxSjl1c2V0VDdfMXJLdjZCaHdyeTFEdHZaY1RwcXJ4T1NaeXhocE5nZ1dBdURIdGZGdEZQRVJCT2VGTjBlS0xXSVFzZw?oc=5"
+   ],
+   "samples": [
+    {
+     "title": "「私的訓練」鞭や竹刀、スタンガンで負傷させた疑い 35歳元自衛官、34歳現役自衛官ら5人を逮捕 死亡した自衛官とは知人関係",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB0aWMxSjl1c2V0VDdfMXJLdjZCaHdyeTFEdHZaY1RwcXJ4T1NaeXhocE5nZ1dBdURIdGZGdEZQRVJCT2VGTjBlS0xXSVFzZw?oc=5",
+     "source": "FNNプライムオンライン",
+     "published": "2026-12-17T11:13:00+09:00"
+    },
+    {
+     "title": "【冒頭全文】自衛隊員ら5人を傷害容疑で逮捕 長野県警が記者会見 “私的訓練”参加の自衛隊員死亡…鞭や竹刀で殴打しスタンガンで感電させるなどしたか",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YZlFIWURKaU83bkU1WkNXS3ZMRHlOQl9hc1pIYXR4Q19IYWM4ZlppdElkS0hIZXFiWElzUGJhNXUzNHROMl9uVFRSNzZHc3RRVHJlWWMzYUdTYjlXd0s5Ug?oc=5",
+     "source": "TBS NEWS DIG",
+     "published": "2026-12-17T11:00:00+09:00"
+    },
+    {
+     "title": "「私的な訓練」20代の自衛官が死亡 傷害容疑で5人逮捕 陸自OBと現役隊員4人 多数回、鞭と竹刀で背中など殴打、スタンガンを体に押し当て感電させたか OBが「訓練」を企画か 傷害致死容疑も視野に捜査",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5MczJfbk8za0RSbG9mN3JXY1llc3c1bGM1MTFVT29QTFpDY0lnN3pwM0VDUWl5WXNIR0d5NVdISWZYWTJlWWY1c2FYWmRtUQ?oc=5",
+     "source": "FNNプライムオンライン",
+     "published": "2026-12-17T10:54:00+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-12-17T16:47:09.133052+09:00"
+  },
+  {
+   "kw": "ミス",
+   "level": "high",
+   "d24": 6,
+   "baseline": 0.2,
+   "ratio": 12.0,
+   "consecutive": 1,
+   "days": [
+    0,
+    0,
+    1,
+    0,
+    0,
     0,
     6
    ],
    "latest": [
-    "EUがTikTokに巨額制裁金3300億円",
-    "https://news.yahoo.co.jp/pickup/6606623?source=rss"
+    "関大臣 元秘書の給与で「事務的ミス」 参院で追及",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE9yRXJiblc4aFdmSV8tb3otMnh3V3hHb2RUX3NKUmpMUjEyN0oyaHRBTzRrZy1xUGh1N0hsWUpTSVhOWURyejl0dFJaWG9Pc2taNUxWMVFhSmdIS1hsTWQyU18tTUpWdm85M3ZzaVZPT1NZc1U?oc=5"
    ],
    "samples": [
+    {
+     "title": "関大臣 元秘書の給与で「事務的ミス」 参院で追及",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9yRXJiblc4aFdmSV8tb3otMnh3V3hHb2RUX3NKUmpMUjEyN0oyaHRBTzRrZy1xUGh1N0hsWUpTSVhOWURyejl0dFJaWG9Pc2taNUxWMVFhSmdIS1hsTWQyU18tTUpWdm85M3ZzaVZPT1NZc1U?oc=5",
+     "source": "テレ朝NEWS",
+     "published": "2026-12-17T19:36:06+09:00"
+    },
+    {
+     "title": "ドコモ、欠陥と判断ミス重なる 3度の通信障害で説明",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBUalhVWmNEYnZmRTYwU3hKT3BJX2tmRWc1WGdKVXVtN0hwdlJSa2FoZHZrN3ctdnBWRkdwUjhmSE1IMnJzZEtpS1VObw?oc=5",
+     "source": "47NEWS",
+     "published": "2026-12-17T17:04:00+09:00"
+    },
+    {
+     "title": "ドコモ通信障害 欠陥とミス重なる",
+     "url": "https://news.yahoo.co.jp/pickup/6606575?source=rss",
+     "source": "Yahoo IT",
+     "published": "2026-12-17T17:01:17+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-10-14T16:08:34.892553+09:00"
+  },
+  {
+   "kw": "参与",
+   "level": "high",
+   "d24": 6,
+   "baseline": 0.0,
+   "ratio": 12.0,
+   "consecutive": 4,
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    6
+   ],
+   "latest": [
+    "自民都連「参与」に就任の小池知事、選挙への関与は否定 「まちづくりの参与」を強調",
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kajBnOHQtdW44bUtyMGMySWVQQ1QyZ0dYMjNGck45am1TaEdYall5SDhKR0I5QkpjWk9tYmd0c3Qwczg5Vl9wcjRySGZPVEtkMXRWX2M0cmhJYkFwalVGeXNGdGE?oc=5"
+   ],
+   "samples": [
+    {
+     "title": "自民都連「参与」に就任の小池知事、選挙への関与は否定 「まちづくりの参与」を強調",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kajBnOHQtdW44bUtyMGMySWVQQ1QyZ0dYMjNGck45am1TaEdYall5SDhKR0I5QkpjWk9tYmd0c3Qwczg5Vl9wcjRySGZPVEtkMXRWX2M0cmhJYkFwalVGeXNGdGE?oc=5",
+     "source": "TBS NEWS DIG",
+     "published": "2026-12-17T21:10:33+09:00"
+    },
+    {
+     "title": "自民都連「参与」に就任の小池知事、選挙への関与は否定 「まちづくりの参与」を強調 (TBS NEWS DIG Powered by JNN)",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeHJXYktfU3pHOXFvajRjZW8tcFpXLWtWeWpxNnlKSFoycV9Wb0stYTdPRVlrVnV6cVY5NU5WYUwxNU45NVFuM09MM2JXQnpSUzRDSHpKYmE5RWd2YWdpX0E4cURYRUF4MHI1Z3FJSFo5c3htRU9wMFpON3ZsNUpBMkR1d3drdTVVVGRuX3ln?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-17T21:09:58+09:00"
+    },
+    {
+     "title": "小池百合子都知事が自民党東京都連の参与に就任へ 総務会で人事決定 2017年に離党",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YVjd4TmdjRVVEaXNQWFFFQWY0TzFyT1lwOGhkaDBOMU9hMXRSZ0h3amlUM1FsT2RUMlRScXJfNUlsbEUyZWhxcU1UUkN2Tl9GaFpNTGRYRQ?oc=5",
+     "source": "TBS NEWS DIG",
+     "published": "2026-12-17T20:56:21+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-12-18T08:05:51.640666+09:00"
+  },
+  {
+   "kw": "喫茶店",
+   "level": "high",
+   "d24": 6,
+   "baseline": 0.0,
+   "ratio": 12.0,
+   "consecutive": 3,
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    6
+   ],
+   "latest": [
+    "喫茶店で4000万円相当の金持ち逃げ 取引中に1人が「本物かどうか確認する」、もう1人が「トイレ」と離席 男2人が逃走中",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE45VTJRaURIZk5aM1RsVXNsOGtzbFFsSUZwZkVNSDR4S0g2QVJLNnJUYUw5WXFGNC10cEJVSTNYSFIzSm1QelZINmtoeWk0dk03WER6Y3dEcFNqZk1YZjhiMGVzUjZZYXRBXzZ3WmRzblptZTA5MzJpNnlBamNvUjQ?oc=5"
+   ],
+   "samples": [
+    {
+     "title": "喫茶店で4000万円相当の金持ち逃げ 取引中に1人が「本物かどうか確認する」、もう1人が「トイレ」と離席 男2人が逃走中",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45VTJRaURIZk5aM1RsVXNsOGtzbFFsSUZwZkVNSDR4S0g2QVJLNnJUYUw5WXFGNC10cEJVSTNYSFIzSm1QelZINmtoeWk0dk03WER6Y3dEcFNqZk1YZjhiMGVzUjZZYXRBXzZ3WmRzblptZTA5MzJpNnlBamNvUjQ?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-18T06:37:41+09:00"
+    },
+    {
+     "title": "東京・上野の喫茶店で取引中 金4000万円相当盗み男2人逃走",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE16S0NiVUh5WXBjTXFNMkVmT05aUmNCX0d3NlgzUnd6WmE2VjUxNEZNcjJ4Y0FaQ2FqR3h0SVh6N0F0ZEg4Um9rMkMzckpXVlBEWXY3YnRNUlVWSDhCQkNlY3FkelBpNURteGcwbVkta0ZMZw?oc=5",
+     "source": "テレ朝NEWS",
+     "published": "2026-12-18T05:50:37+09:00"
+    },
+    {
+     "title": "【速報】金4000万円相当盗み逃走中 東京・上野の喫茶店で（FNNプライムオンライン（フジテレビ系））",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WbW1ycmJDeTJzYWVVQ3dwUEhYc0lkcXlINmFXVHZiZV9CdF9xMlBoa0c5eU9VaWEydHdPcFR6cTBvcmV6T04wUzhQVldzdm5IUEVtQVdvNHIyZkZOR2ZIUEdqalRaSmQ4bkdpWFRPb2owX0ZVWjdtQmdvUnJZd0U?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-17T23:50:31+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-12-18T08:05:51.640666+09:00"
+  },
+  {
+   "kw": "ウクライナ支援",
+   "level": "high",
+   "d24": 6,
+   "baseline": 0.0,
+   "ratio": 12.0,
+   "consecutive": 1,
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    6
+   ],
+   "latest": [
+    "日本、ウクライナ支援で５６００億円拠出",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9kZGhXVDBiXzNmaDFNakFiSkh4djJ0Tk05cEhuN0ZMa3FrWk5KOTVqZE9zLWhKRkFKM0JFSFJlLXhtQnlEMEg3aFlpMXZySzl3ajNreTZMcWNZUlhiOEE?oc=5"
+   ],
+   "samples": [
+    {
+     "title": "日本、ウクライナ支援で５６００億円拠出",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9kZGhXVDBiXzNmaDFNakFiSkh4djJ0Tk05cEhuN0ZMa3FrWk5KOTVqZE9zLWhKRkFKM0JFSFJlLXhtQnlEMEg3aFlpMXZySzl3ajNreTZMcWNZUlhiOEE?oc=5",
+     "source": "沖縄タイムス社",
+     "published": "2026-12-17T23:30:29+09:00"
+    },
+    {
+     "title": "【速報】日本、ウクライナ支援で5600億円拠出",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE80T0NOcDF1RXpWdHNVa3dLV2RsbDV0aVhPOFh0M211LW1TSWRGNWNvc2FPeFpWam90VXpOQVJqejlaNDk4VG5BSlpRTQ?oc=5",
+     "source": "47NEWS",
+     "published": "2026-12-17T23:30:29+09:00"
+    },
+    {
+     "title": "日本、ウクライナ支援で5600億円拠出",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNFd0UmcwYXBFNVRmSUYzenZ0aGo3MHhZWkZRdUtsd3dFSnlDQ1pnblBobU5oU20xd29NLWZ2emRtQ2hfVGlDcnJIYlc0elBpRFhKQnMyOG5kQ1ctVW1NSDdBNVZ5bDJxTmpVN3g3VkFydDlBUUNTanRMNmxMOXVlZWVuMXRfSFRsY3UzYTBrbzRJbks4R1Q2U1pwQkk5TlRw0gGTAUFVX3lxTFAyQmRDYWUwbGk3MmdNN20wOGRyY2xYSFJzaFBZZzNQems1WERHbWFVUi1KNGNid1U0elY3a19vUXFiSTBPeDBMTDR5d3pQLWktTzlqb3VuUERLdlZ5SGwxbjVPTWdrcGxQbEpkSUR2WmY0T1NDTnlvWm9rZFMtLUNEZXRfalNzdWdmdWVWVzBvTUFVOA?oc=5",
+     "source": "ｄメニューニュース",
+     "published": "2026-12-17T23:30:00+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-12-18T08:05:51.640666+09:00"
+  },
+  {
+   "kw": "TikTok",
+   "level": "high",
+   "d24": 6,
+   "baseline": 0.2,
+   "ratio": 12.0,
+   "consecutive": 3,
+   "days": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    6
+   ],
+   "latest": [
+    "EU委員会「TikTok」に3300億円の制裁金 “無限スクロール”など中毒性ある設計が未成年者に有害として",
+    "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9xelVnRFU1T0lZWTFYaVYwMm4zSXpxOFlQbENGTHMzQnZOSTYzQ2YwOWNObzh0czlkYXM3b2kxRC0xZ1VUbzduRkVOYkdydkVPRmlPMjVsRQ?oc=5"
+   ],
+   "samples": [
+    {
+     "title": "EU委員会「TikTok」に3300億円の制裁金 “無限スクロール”など中毒性ある設計が未成年者に有害として",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9xelVnRFU1T0lZWTFYaVYwMm4zSXpxOFlQbENGTHMzQnZOSTYzQ2YwOWNObzh0czlkYXM3b2kxRC0xZ1VUbzduRkVOYkdydkVPRmlPMjVsRQ?oc=5",
+     "source": "TBS NEWS DIG",
+     "published": "2026-12-18T02:50:33+09:00"
+    },
     {
      "title": "EUがTikTokに巨額制裁金3300億円",
      "url": "https://news.yahoo.co.jp/pickup/6606623?source=rss",
@@ -851,118 +1029,284 @@
      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB3Y05GdDdVTWZJOVhRb0pQN2ptQk5MWVB5aUNUYTlzX1BPT293SjZSWHNaODVxYlBIekc1OU5NUUFCNWdrUG8tRERpYUY4V2xLNkwyWERQanU2TUFMcWtmV3FuaWtldkRldGUyOF9DYm9faXNzUEJKZWhR?oc=5",
      "source": "テレ朝NEWS",
      "published": "2026-12-17T23:00:24+09:00"
-    },
-    {
-     "title": "EU TikTokに最大規模の制裁金“中毒性ある設計 心身に悪影響”",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261217de93347",
-     "source": "NHK 経済",
-     "published": "2026-12-17T22:47:37+09:00"
     }
    ],
    "watch": false,
-   "alerted_at": "2026-10-14T10:55:08.346362+09:00"
+   "alerted_at": "2026-12-18T08:05:51.640666+09:00"
   },
   {
-   "kw": "是正",
+   "kw": "貿易休戦",
    "level": "high",
-   "d24": 13,
-   "baseline": 1.2,
-   "ratio": 11.1,
-   "consecutive": 4,
+   "d24": 6,
+   "baseline": 0.3,
+   "ratio": 12.0,
+   "consecutive": 3,
    "days": [
-    2,
+    0,
+    0,
+    0,
+    0,
     0,
     2,
-    0,
-    2,
-    1,
-    13
+    6
    ],
    "latest": [
-    "高市総理と東京都・小池知事が“税収の一極集中”是正で合意 「一定の評価をしたい」",
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1PRXU5alFpdEdpOWRQRnhEZ2xtaU96VjdieVVfVkNlS3UyQjZiLXpfdkI1U3ZyZm5HVXpDa09ZZzhJcFlGaXdvSjNYVnBaUXREcVdvVGlsd1FVbTF6LUFfQlc5WDE?oc=5"
+    "トランプ氏、米中「貿易休戦」延長の意向",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxakZkSFc0bVdBUTlNemlOMHFUdnREWTlfdXhiZGhlejJCWUFmMzlIaVRtMFBzMG15MFNhelVIQ24ybnpEMWhUTDRudk5TWHZfXzRhc3dEWmFfWHd5MFE?oc=5"
    ],
    "samples": [
     {
-     "title": "高市総理と東京都・小池知事が“税収の一極集中”是正で合意 「一定の評価をしたい」",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1PRXU5alFpdEdpOWRQRnhEZ2xtaU96VjdieVVfVkNlS3UyQjZiLXpfdkI1U3ZyZm5HVXpDa09ZZzhJcFlGaXdvSjNYVnBaUXREcVdvVGlsd1FVbTF6LUFfQlc5WDE?oc=5",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-17T23:45:38+09:00"
+     "title": "トランプ氏、米中「貿易休戦」延長の意向",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxakZkSFc0bVdBUTlNemlOMHFUdnREWTlfdXhiZGhlejJCWUFmMzlIaVRtMFBzMG15MFNhelVIQ24ybnpEMWhUTDRudk5TWHZfXzRhc3dEWmFfWHd5MFE?oc=5",
+     "source": "沖縄タイムス社",
+     "published": "2026-12-18T05:27:57+09:00"
     },
     {
-     "title": "高市総理と東京都・小池知事が“税収の一極集中”是正で合意 「一定の評価をしたい」（TBS NEWS DIG Powered by JNN）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFWTVLaFJINFlGTXpSdjhEaW1NdTEzcC1vU1dTSnJXVlpBSlNjM0pjWFZVeGx5ZmdhVk9lU29tcktleUJRMUh1Y3RvWFIzeEw0T1dmYV92SVV1d3FpcXpxWkw2TkE4OEpRWjZnWVg4Y09aZGJIOUFmT1UyX1htSlU?oc=5",
+     "title": "中国 アメリカとの「貿易休戦」再延長へ 具体的なスケジュールは明らかにせず（FNNプライムオンライン（フジテレビ系））",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBTHgxREdqdEtLbGUyY2NheUtvbmN2UUJ4VjI5OGYzYkxYZUVLNDlMOEdoREJLcFdEaUtNXzhWWmFYQ05jUE04OE9MNmpfdHNqLU05bkpremp6c0l0VkZicXZqcmJBcjI2V3laRjhaUWRkT3lPZ2t5Y3I3RGlscTQ?oc=5",
      "source": "Yahoo!ニュース",
-     "published": "2026-12-17T23:43:25+09:00"
+     "published": "2026-12-18T00:26:21+09:00"
     },
     {
-     "title": "偏在是正、高市首相・小池知事が合意",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9EaERTNVZSbnJ3NHJCNGRINE1McDJUdndGcW9aZFVWa0RXWjRWaEtWU2QzZ2FQaGJycEZDWG1oVXRlWE5vMXFBTEl5X3hXcklsaHc?oc=5",
-     "source": "あべの経済新聞",
-     "published": "2026-12-17T19:27:00+09:00"
+     "title": "中国商務省 米中の「貿易休戦」延長する方針 期間は明らかにせず",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE80dXdEbnI0blhFU3RuS2ZFOXlHUFJkeUNRSllZNE9Ib1NhcVJJYXoyUm9qVFZoQUZkSWJfaF9lUE5aVjNGMi1fRnJKbjlSbDd5bVlaTUxOcWl3eWtiVGVTc0R5U19DanlyR25jZ0ZCSTVjNW5TUE5xT2d3?oc=5",
+     "source": "テレ朝NEWS",
+     "published": "2026-12-17T20:58:33+09:00"
     }
    ],
    "watch": false,
-   "alerted_at": "2026-12-17T16:47:09.133052+09:00"
+   "alerted_at": "2026-12-18T08:05:51.640666+09:00"
   },
   {
-   "kw": "インド",
+   "kw": "死亡事故",
    "level": "high",
-   "d24": 7,
-   "baseline": 0.7,
-   "ratio": 10.5,
-   "consecutive": 4,
+   "d24": 6,
+   "baseline": 0.0,
+   "ratio": 12.0,
+   "consecutive": 1,
    "days": [
-    1,
-    1,
-    1,
     0,
-    1,
     0,
-    7
+    0,
+    0,
+    0,
+    0,
+    6
    ],
    "latest": [
-    "インド、FTAで欧州シフト 日本企業の競争環境にも影",
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvci0wS1Bsc1JKLXNDQm5kWmR6c2ZuZVlkZTlyaVY0VXZ2ZGdXQV92VEJSd3NvbEdsdTFyd015VzljaTVjNXZzTWlKN0VhMG5fUktraWxxV2sxMHBoMEZpcTAwMVgzZlduZE9Odg?oc=5"
+    "睡眠時無呼吸症候群で死亡事故 危険運転致死に問われた男 起訴内容認める (FNNプライムオンライン（フジテレビ系）)",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ1dUc1FxWkljdmltRmUyMVUtdlFjRGpoQXduUjBOUkh4aWFrZzRJQVpuRTNoOG16cm1NT2RtVVRGa19Hc0otUG5iXy1iWmlRdG56blJEZllNZmFYVEV1UFdnWDZTamhXNm5WQTdPdWtfNXcyYldMLXV2elR3bXlic2trR1JDM0FBMUNMcmJ3?oc=5"
    ],
    "samples": [
     {
-     "title": "インド、FTAで欧州シフト 日本企業の競争環境にも影",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvci0wS1Bsc1JKLXNDQm5kWmR6c2ZuZVlkZTlyaVY0VXZ2ZGdXQV92VEJSd3NvbEdsdTFyd015VzljaTVjNXZzTWlKN0VhMG5fUktraWxxV2sxMHBoMEZpcTAwMVgzZlduZE9Odg?oc=5",
-     "source": "日本経済新聞",
-     "published": "2026-12-17T19:29:23+09:00"
+     "title": "睡眠時無呼吸症候群で死亡事故 危険運転致死に問われた男 起訴内容認める (FNNプライムオンライン（フジテレビ系）)",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ1dUc1FxWkljdmltRmUyMVUtdlFjRGpoQXduUjBOUkh4aWFrZzRJQVpuRTNoOG16cm1NT2RtVVRGa19Hc0otUG5iXy1iWmlRdG56blJEZllNZmFYVEV1UFdnWDZTamhXNm5WQTdPdWtfNXcyYldMLXV2elR3bXlic2trR1JDM0FBMUNMcmJ3?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-17T19:18:25+09:00"
     },
     {
-     "title": "作業員ら33人死亡 炭鉱で爆発事故 現在も20人以上閉じ込めか 有毒ガス充満で捜索活動難航 採掘中にメタンガスが爆発の可能性 インド (FNNプライムオンライン（フジテレビ系）)",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObDI0alhCRHBaLTZqMGhkRE0zdHphUV9fTHlEaGM4WW1TaC1rZmF4dnBIUUZ0X0QycHZzRVZ6ajZEMGtNZVoxbEJGempnTVZIaWxqWFZMRV9YeDZ2RFNfQjg0aHpEeHZYRlhsbDlCcVFrdE1TTG8tZ05TR1BDakdVR2RJZTRJRGRGUjU1VkhB?oc=5",
+     "title": "睡眠時無呼吸症候群で死亡事故 危険運転致死に問われた男 起訴内容認める（FNNプライムオンライン（フジテレビ系））",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8waDFkYmhYMGJuZjNmTVVrc1ZScW5uTzVEM19leEpqZ01tTnA3SnRTMlk0Q1NsNlVMV3A5UWtkaHJSVWt1OWM5NnVtN3pmbFo3ZEhPRXZRZEluZEZkM2czRl9BTHp6Zllfa1dLamZXSmJGUHFOTG5aTXJIMmtNMXc?oc=5",
      "source": "Yahoo!ニュース",
-     "published": "2026-12-17T19:13:20+09:00"
+     "published": "2026-12-17T19:18:25+09:00"
     },
     {
-     "title": "作業員ら33人死亡 炭鉱で爆発事故 現在も20人以上閉じ込めか 有毒ガス充満で捜索活動難航 採掘中にメタンガスが爆発の可能性 インド（FNNプライムオンライン（フジテレビ系））",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UaVJfcG1oNTZWZ0lpdDVQRzlpdjNvdDZOY0pWY0NFNUp0QWNjOTJKbXdHdnEyWExkR2U4MmJidENrcE42LVNxbXFPdXN2SGFlNDRYUnMzMW4wZ3BHV1JBcGF6d3QyM2pJR01taE0tVi1jcEM0X2ttVDI0T0ZqekU?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-17T19:13:20+09:00"
+     "title": "睡眠時無呼吸症候群で死亡事故 危険運転致死に問われた男 起訴内容認める",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9sYm1FSlVaYnlxNnZHX2Y3YnFETTZMUEgzTlpwcW0yelZPSGEyZV9hOGJ0OWlSRUZJSGpoOW1EcWVLMU53VGdiZjdFZ3BDdw?oc=5",
+     "source": "FNNプライムオンライン",
+     "published": "2026-12-17T19:16:00+09:00"
     }
    ],
    "watch": false,
-   "alerted_at": "2026-10-17T15:13:48.744681+09:00"
+   "alerted_at": "2026-10-21T00:17:13.999149+09:00"
+  },
+  {
+   "kw": "上野",
+   "level": "high",
+   "d24": 6,
+   "baseline": 0.0,
+   "ratio": 12.0,
+   "consecutive": 3,
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    6
+   ],
+   "latest": [
+    "東京・上野の喫茶店で取引中 金4000万円相当盗み男2人逃走",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE16S0NiVUh5WXBjTXFNMkVmT05aUmNCX0d3NlgzUnd6WmE2VjUxNEZNcjJ4Y0FaQ2FqR3h0SVh6N0F0ZEg4Um9rMkMzckpXVlBEWXY3YnRNUlVWSDhCQkNlY3FkelBpNURteGcwbVkta0ZMZw?oc=5"
+   ],
+   "samples": [
+    {
+     "title": "東京・上野の喫茶店で取引中 金4000万円相当盗み男2人逃走",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE16S0NiVUh5WXBjTXFNMkVmT05aUmNCX0d3NlgzUnd6WmE2VjUxNEZNcjJ4Y0FaQ2FqR3h0SVh6N0F0ZEg4Um9rMkMzckpXVlBEWXY3YnRNUlVWSDhCQkNlY3FkelBpNURteGcwbVkta0ZMZw?oc=5",
+     "source": "テレ朝NEWS",
+     "published": "2026-12-18T05:50:37+09:00"
+    },
+    {
+     "title": "【速報】金4000万円相当盗み逃走中 東京・上野の喫茶店で（FNNプライムオンライン（フジテレビ系））",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WbW1ycmJDeTJzYWVVQ3dwUEhYc0lkcXlINmFXVHZiZV9CdF9xMlBoa0c5eU9VaWEydHdPcFR6cTBvcmV6T04wUzhQVldzdm5IUEVtQVdvNHIyZkZOR2ZIUEdqalRaSmQ4bkdpWFRPb2owX0ZVWjdtQmdvUnJZd0U?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-17T23:50:31+09:00"
+    },
+    {
+     "title": "【速報】金4000万円相当盗み逃走中 東京・上野の喫茶店で",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXaXpRTDFWVTZWLXpRZVNGWXp3VVhUZV9fbEhMcFoxb1VJTldjSTJDdC0xU3NmMkJrZDVRZWExSGVMRnRqYXZKaWxLVWZKQQ?oc=5",
+     "source": "FNNプライムオンライン",
+     "published": "2026-12-17T23:49:00+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-12-18T08:05:51.640666+09:00"
+  },
+  {
+   "kw": "江戸川",
+   "level": "high",
+   "d24": 6,
+   "baseline": 0.3,
+   "ratio": 12.0,
+   "consecutive": 4,
+   "days": [
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    6
+   ],
+   "latest": [
+    "29階建てタワマンからゴンドラ落下3人死亡 業務上過失致死も視野に捜査 東京・江戸川区",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XUzVQUWgydXZLb0oyck1TNS0ydmdIc2g4NXgxYXBjR0NvenBNWWZyalY4eVBGbHN3NFZLX0NhTmVrdDlaMzVINHNxTU1QckY2VjhZcFU2Q2FLYWh2OW9POXRlbmh2TFVQM0NFYVk2TThUa0hKTjhqbFFjaDlneE0?oc=5"
+   ],
+   "samples": [
+    {
+     "title": "29階建てタワマンからゴンドラ落下3人死亡 業務上過失致死も視野に捜査 東京・江戸川区",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XUzVQUWgydXZLb0oyck1TNS0ydmdIc2g4NXgxYXBjR0NvenBNWWZyalY4eVBGbHN3NFZLX0NhTmVrdDlaMzVINHNxTU1QckY2VjhZcFU2Q2FLYWh2OW9POXRlbmh2TFVQM0NFYVk2TThUa0hKTjhqbFFjaDlneE0?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-18T06:33:08+09:00"
+    },
+    {
+     "title": "29階建てタワーマンションでゴンドラ落下 外壁工事中の作業員3人死亡 東京・江戸川区（TBS NEWS DIG Powered by JNN）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WWEhrV0dtZC1MVFQ4OTVtUTNCbXRxVXNNVldCcTJxdlV0T3d3N0lPZnRUeElXWHpXUXhXRHFvdkpZM2N5QzdWVkI0d3BvZkpEQVQtTlVPOWVrSkRtMWJ6QklMQ014RC1UazB3XzFvcGlJbGF1c0RqeS1oREVJa1E?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-17T23:55:40+09:00"
+    },
+    {
+     "title": "29階建てタワマンでゴンドラ落下 男性作業員3人死亡 外壁工事中に高所から6階部分に 東京・江戸川区",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFByX2JVc05MRjJQOGdwbnRzcjRhek56R0pjRkU4emVobTJ6UG84RXJia24xa1lTdW45YURpeHZFTkZEUFJkeG1SemRGYW43UQ?oc=5",
+     "source": "FNNプライムオンライン",
+     "published": "2026-12-17T14:20:00+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-12-18T08:05:51.640666+09:00"
+  },
+  {
+   "kw": "ゴンドラ落下",
+   "level": "high",
+   "d24": 6,
+   "baseline": 0.0,
+   "ratio": 12.0,
+   "consecutive": 4,
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    6
+   ],
+   "latest": [
+    "29階建てタワマンからゴンドラ落下3人死亡 業務上過失致死も視野に捜査 東京・江戸川区",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XUzVQUWgydXZLb0oyck1TNS0ydmdIc2g4NXgxYXBjR0NvenBNWWZyalY4eVBGbHN3NFZLX0NhTmVrdDlaMzVINHNxTU1QckY2VjhZcFU2Q2FLYWh2OW9POXRlbmh2TFVQM0NFYVk2TThUa0hKTjhqbFFjaDlneE0?oc=5"
+   ],
+   "samples": [
+    {
+     "title": "29階建てタワマンからゴンドラ落下3人死亡 業務上過失致死も視野に捜査 東京・江戸川区",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XUzVQUWgydXZLb0oyck1TNS0ydmdIc2g4NXgxYXBjR0NvenBNWWZyalY4eVBGbHN3NFZLX0NhTmVrdDlaMzVINHNxTU1QckY2VjhZcFU2Q2FLYWh2OW9POXRlbmh2TFVQM0NFYVk2TThUa0hKTjhqbFFjaDlneE0?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-18T06:33:08+09:00"
+    },
+    {
+     "title": "29階建てタワーマンションでゴンドラ落下 外壁工事中の作業員3人死亡 東京・江戸川区（TBS NEWS DIG Powered by JNN）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WWEhrV0dtZC1MVFQ4OTVtUTNCbXRxVXNNVldCcTJxdlV0T3d3N0lPZnRUeElXWHpXUXhXRHFvdkpZM2N5QzdWVkI0d3BvZkpEQVQtTlVPOWVrSkRtMWJ6QklMQ014RC1UazB3XzFvcGlJbGF1c0RqeS1oREVJa1E?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-17T23:55:40+09:00"
+    },
+    {
+     "title": "29階建てタワマンでゴンドラ落下 男性作業員3人死亡 外壁工事中に高所から6階部分に 東京・江戸川区",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFByX2JVc05MRjJQOGdwbnRzcjRhek56R0pjRkU4emVobTJ6UG84RXJia24xa1lTdW45YURpeHZFTkZEUFJkeG1SemRGYW43UQ?oc=5",
+     "source": "FNNプライムオンライン",
+     "published": "2026-12-17T14:20:00+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-12-18T08:05:51.640666+09:00"
+  },
+  {
+   "kw": "県警",
+   "level": "high",
+   "d24": 9,
+   "baseline": 0.8,
+   "ratio": 10.8,
+   "consecutive": 1,
+   "days": [
+    3,
+    0,
+    0,
+    0,
+    1,
+    1,
+    9
+   ],
+   "latest": [
+    "成田空港利用者に防犯など呼びかけ 警備犬もパトロールに参加 千葉県警 (FNNプライムオンライン（フジテレビ系）)",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ3JJelMxVGNjZHVhTkRpemNTOVIxc1pyNEIwUnNJQU1KakphRjMyV2F2d0g0X1VBVHZtb3B5ekhmN3VFNGphRHk4V3E0OVVwLVNJSW9FRzNjcFBiZFJUdHN4WHlzdTRra0RjSjh2dzVERUF3V2kxQkMyLXFqSzdYVDlURE4xQ21Razd2aC1n?oc=5"
+   ],
+   "samples": [
+    {
+     "title": "成田空港利用者に防犯など呼びかけ 警備犬もパトロールに参加 千葉県警 (FNNプライムオンライン（フジテレビ系）)",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ3JJelMxVGNjZHVhTkRpemNTOVIxc1pyNEIwUnNJQU1KakphRjMyV2F2d0g0X1VBVHZtb3B5ekhmN3VFNGphRHk4V3E0OVVwLVNJSW9FRzNjcFBiZFJUdHN4WHlzdTRra0RjSjh2dzVERUF3V2kxQkMyLXFqSzdYVDlURE4xQ21Razd2aC1n?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-17T21:03:23+09:00"
+    },
+    {
+     "title": "成田空港利用者に防犯など呼びかけ 警備犬もパトロールに参加 千葉県警（FNNプライムオンライン（フジテレビ系））",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hS2xtRGtNWmpTaVJpaE5xMjdzS1ZkeWYyM2xsX3Y0aC1oNlRXRkNXTV9WMDdxRlJUcFQ1cWpSWTFSWi1Fb0NmbnJ1SjctcENfV044UkFRRVNjQ0d4U0pHMFhGNmJSOTV5VG9Ma3kxSDRSTkRTdHZ6WHJ0MGY0a1U?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-17T21:03:23+09:00"
+    },
+    {
+     "title": "成田空港利用者に防犯など呼びかけ 警備犬もパトロールに参加 千葉県警",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBVZTctY0xmbGVKQVUxVUlWbUV2d3hmYW1uaUxIODVRaThVUFM0S0R1MXVZWGxmUVllQWhwTlpoNXJub09Cb3lqOTFMNXhZdw?oc=5",
+     "source": "FNNプライムオンライン",
+     "published": "2026-12-17T21:03:00+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-10-23T05:49:56.324585+09:00"
   },
   {
    "kw": "息子",
    "level": "high",
-   "d24": 8,
+   "d24": 9,
    "baseline": 0.8,
-   "ratio": 9.6,
-   "consecutive": 3,
+   "ratio": 10.8,
+   "consecutive": 4,
    "days": [
     0,
-    1,
-    3,
+    2,
+    2,
     0,
     1,
     0,
-    8
+    9
    ],
    "latest": [
     "イモトアヤコ（40）、息子と沖縄旅行を楽しむ2ショットを公開「なんでこんなにカッコいいの」「息子っちイケメン」などの反響",
@@ -992,47 +1336,47 @@
    "alerted_at": "2026-10-29T13:34:59.140008+09:00"
   },
   {
-   "kw": "自衛",
+   "kw": "就任",
    "level": "high",
-   "d24": 18,
-   "baseline": 2.0,
+   "d24": 9,
+   "baseline": 1.0,
    "ratio": 9.0,
-   "consecutive": 9,
+   "consecutive": 8,
    "days": [
     2,
     0,
     0,
-    4,
+    0,
     1,
-    5,
-    18
+    3,
+    9
    ],
    "latest": [
-    "小泉防衛大臣「責任を逃れるつもりはない」「出処進退は自分で判断」 現役自衛官ら5人逮捕「極めて深刻、最大の危機感」",
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeEJmQTBfc3JrVmhxS3EyMDJISjZIZi1OM3MtVzY4TmF1Tng0REYxY0lWT210endFeWJuaE5sR0VSNVNibm9OWlVqY1BCQWVpOVZjWkp4OF83ZGZ1RXlYWHFMME8wa2JPbUNZa2tKemZubTdPeFNKUDNzdTREU3VHR05TaHJFRFFibGZXQndR?oc=5"
+    "Da-iCE工藤大輝「僕のことをライバルだと思って叩き潰しに来る人がいてもいい」京都芸術大学の客員教授就任",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOdzFZQmFSSmp0UUxtN3U3a0NUSHR1REItODlucjJJSFliMTBzYkhYTmFjbTZQUjMxREozR1FLX29weHpFZ3hOZmR0NWYtWjdSU2l5RTF6eXVQdHRtdHF5cUpiUnczVW5DR293Y1c4NDM?oc=5"
    ],
    "samples": [
     {
-     "title": "小泉防衛大臣「責任を逃れるつもりはない」「出処進退は自分で判断」 現役自衛官ら5人逮捕「極めて深刻、最大の危機感」",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeEJmQTBfc3JrVmhxS3EyMDJISjZIZi1OM3MtVzY4TmF1Tng0REYxY0lWT210endFeWJuaE5sR0VSNVNibm9OWlVqY1BCQWVpOVZjWkp4OF83ZGZ1RXlYWHFMME8wa2JPbUNZa2tKemZubTdPeFNKUDNzdTREU3VHR05TaHJFRFFibGZXQndR?oc=5",
+     "title": "Da-iCE工藤大輝「僕のことをライバルだと思って叩き潰しに来る人がいてもいい」京都芸術大学の客員教授就任",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOdzFZQmFSSmp0UUxtN3U3a0NUSHR1REItODlucjJJSFliMTBzYkhYTmFjbTZQUjMxREozR1FLX29weHpFZ3hOZmR0NWYtWjdSU2l5RTF6eXVQdHRtdHF5cUpiUnczVW5DR293Y1c4NDM?oc=5",
+     "source": "テレ朝NEWS",
+     "published": "2026-12-17T21:49:00+09:00"
+    },
+    {
+     "title": "自民都連「参与」に就任の小池知事、選挙への関与は否定 「まちづくりの参与」を強調",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kajBnOHQtdW44bUtyMGMySWVQQ1QyZ0dYMjNGck45am1TaEdYall5SDhKR0I5QkpjWk9tYmd0c3Qwczg5Vl9wcjRySGZPVEtkMXRWX2M0cmhJYkFwalVGeXNGdGE?oc=5",
+     "source": "TBS NEWS DIG",
+     "published": "2026-12-17T21:10:33+09:00"
+    },
+    {
+     "title": "自民都連「参与」に就任の小池知事、選挙への関与は否定 「まちづくりの参与」を強調 (TBS NEWS DIG Powered by JNN)",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeHJXYktfU3pHOXFvajRjZW8tcFpXLWtWeWpxNnlKSFoycV9Wb0stYTdPRVlrVnV6cVY5NU5WYUwxNU45NVFuM09MM2JXQnpSUzRDSHpKYmE5RWd2YWdpX0E4cURYRUF4MHI1Z3FJSFo5c3htRU9wMFpON3ZsNUpBMkR1d3drdTVVVGRuX3ln?oc=5",
      "source": "Yahoo!ニュース",
-     "published": "2026-12-17T20:51:24+09:00"
-    },
-    {
-     "title": "陸幕長「極めて重く受け止める」 “私的訓練”で陸自隊員死亡 現役自衛官ら5人逮捕 「私自身が先頭に立って必要な対応に取り組む」",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9sOG05bUwyX2J1YkRjNDNka1RrN25MaVNQU3p5ZzgxR05ueFZCMEZmMXVpSUFfSGU0al82TkhkSXhkRzROMXJwQzFNdXNNUl9mN1NqZ3hzWjBqR1J2RDJjb2prR2VSME5FbHlQUi1XVm9MR3c?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-17T17:43:00+09:00"
-    },
-    {
-     "title": "木原長官「極めて遺憾」私的訓練で自衛官ら5人逮捕",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1NkNRV19ncnRaUktHSm9UQTlUWS1RVjFad3hxa1pZYWxjaXBfUGMwYnpLOEs0Yld1MnlvSzRESWhTY3hWUThJZ254T1ZXai1vbHhleUd5S05mN3JoaGFRSl9oVmV4eU5MVUxuTWMwWUU5Sjg?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-17T12:56:49+09:00"
+     "published": "2026-12-17T21:09:58+09:00"
     }
    ],
    "watch": false,
-   "alerted_at": "2026-12-10T20:25:24.941584+09:00"
+   "alerted_at": "2026-10-15T23:20:58.411186+09:00"
   },
   {
    "kw": "河合",
@@ -1078,90 +1422,90 @@
    "alerted_at": "2026-12-17T10:31:59.355340+09:00"
   },
   {
-   "kw": "都知事",
+   "kw": "傷害容疑",
    "level": "high",
-   "d24": 6,
-   "baseline": 0.7,
-   "ratio": 9.0,
-   "consecutive": 5,
+   "d24": 4,
+   "baseline": 0.3,
+   "ratio": 8.0,
+   "consecutive": 1,
    "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
     2,
-    0,
-    0,
-    0,
-    0,
-    2,
-    6
+    4
    ],
    "latest": [
-    "小池百合子都知事が自民党東京都連の参与に就任へ 総務会で人事決定 2017年に離党 (TBS NEWS DIG Powered by JNN)",
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQzJob2szZFFHUW9QeEpqaEFqeWMxeWlCS2c0OTJCMF9aNWJ1NmZPYlJPUlIwYU5ENzBXVXkycWZjVGU3V1FZYnNPdzNUQmp6R2JYbi01LUVJTHBCcEdGVnlYX0IzYzc3QVpRY1BlT0V2ZS1YQi1makQ5YlNyR2xMdFg0WXNNRzNTMEc4aGZB?oc=5"
+    "【冒頭全文】自衛隊員ら5人を傷害容疑で逮捕 長野県警が記者会見 “私的訓練”参加の自衛隊員死亡…鞭や竹刀で殴打しスタンガンで感電させるなどしたか",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YZlFIWURKaU83bkU1WkNXS3ZMRHlOQl9hc1pIYXR4Q19IYWM4ZlppdElkS0hIZXFiWElzUGJhNXUzNHROMl9uVFRSNzZHc3RRVHJlWWMzYUdTYjlXd0s5Ug?oc=5"
    ],
    "samples": [
     {
-     "title": "小池百合子都知事が自民党東京都連の参与に就任へ 総務会で人事決定 2017年に離党 (TBS NEWS DIG Powered by JNN)",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQzJob2szZFFHUW9QeEpqaEFqeWMxeWlCS2c0OTJCMF9aNWJ1NmZPYlJPUlIwYU5ENzBXVXkycWZjVGU3V1FZYnNPdzNUQmp6R2JYbi01LUVJTHBCcEdGVnlYX0IzYzc3QVpRY1BlT0V2ZS1YQi1makQ5YlNyR2xMdFg0WXNNRzNTMEc4aGZB?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-17T20:56:04+09:00"
+     "title": "【冒頭全文】自衛隊員ら5人を傷害容疑で逮捕 長野県警が記者会見 “私的訓練”参加の自衛隊員死亡…鞭や竹刀で殴打しスタンガンで感電させるなどしたか",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YZlFIWURKaU83bkU1WkNXS3ZMRHlOQl9hc1pIYXR4Q19IYWM4ZlppdElkS0hIZXFiWElzUGJhNXUzNHROMl9uVFRSNzZHc3RRVHJlWWMzYUdTYjlXd0s5Ug?oc=5",
+     "source": "TBS NEWS DIG",
+     "published": "2026-12-17T11:00:00+09:00"
     },
     {
-     "title": "小池百合子都知事が自民党東京都連の参与に就任へ 総務会で人事決定 2017年に離党（TBS NEWS DIG Powered by JNN）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sN2o1UXUtNmVXdnZBTXFnZUx4a1NpUjJ1cW9Mc184MDhaalB5MHBPMkhxaGltcG1mSUY4cGM4YzZPbHU1UXk4OVM0UWpJUm12ZHVxNThtQVR6UXR0bkcxM1JWZGhRaVZGd21ZMXY0Sm5Na09uMTNtZ2pRMW81Ync?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-17T20:56:04+09:00"
+     "title": "「私的な訓練」20代の自衛官が死亡 傷害容疑で5人逮捕 陸自OBと現役隊員4人 多数回、鞭と竹刀で背中など殴打、スタンガンを体に押し当て感電させたか OBが「訓練」を企画か 傷害致死容疑も視野に捜査",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5MczJfbk8za0RSbG9mN3JXY1llc3c1bGM1MTFVT29QTFpDY0lnN3pwM0VDUWl5WXNIR0d5NVdISWZYWTJlWWY1c2FYWmRtUQ?oc=5",
+     "source": "FNNプライムオンライン",
+     "published": "2026-12-17T10:54:00+09:00"
     },
     {
-     "title": "「ATM扱い」小池氏が直談判 税収巡り都知事vs総理",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5CcVhjSGVwVXdxOEplUzR2MVNkRVU3eUVSeGlXZUx3Q2ZJTzRKY1RtMFE2VlR4YmMyaDdvazBmalFlUGhVLXVJeGNxR2t2bXVtSjNfdmdJaG1GZ0I2cTdBQjh6clg0bTZDM2pDaHZEeVZVZw?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-17T17:37:51+09:00"
+     "title": "【警察会見速報中】“私的訓練”死亡事件 5人を傷害容疑で逮捕",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261217de92764",
+     "source": "NHK 主要",
+     "published": "2026-12-17T10:29:49+09:00"
     }
    ],
    "watch": false,
    "alerted_at": "2026-12-18T04:31:26.302426+09:00"
   },
   {
-   "kw": "陸自隊員",
+   "kw": "自衛",
    "level": "high",
-   "d24": 6,
-   "baseline": 0.7,
-   "ratio": 9.0,
-   "consecutive": 1,
+   "d24": 18,
+   "baseline": 2.3,
+   "ratio": 7.7,
+   "consecutive": 10,
    "days": [
-    0,
-    1,
-    0,
-    1,
     2,
     0,
-    6
+    1,
+    3,
+    3,
+    5,
+    18
    ],
    "latest": [
-    "遺族「息子は殺された」「加害者はきちんと責任を」 “私的な訓練”陸自隊員ら5人逮捕 駐屯地周辺の住民「私的訓練はやり方が違う」「ショック」「見えないところでまた行われるのでは」「トップは説明を」 (FNNプライムオンライン)",
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ1c3WUh2WVc2UXNwVHJxcndJZnhGUWplQkVlRzZub0prVTJpdmdVTWdVMm9KdjBnM0hUaVBMSUNXNmpQYktjd2dkU3dyaGdsTG5lcXZpalZNbzctclVWRkZXdzNuaThhWGVLdlR3NlZTQVpUNHRtMWV5X1p1WmhmbmZlSEdsUFFfalA4MFln?oc=5"
+    "“私的訓練”現役自衛官ら5人逮捕 荒井陸上幕僚長「極めて重く受け止める」",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE9SZ09VQXlrbmYyQ0V3b3A4S1R1d0xHYzBNY3BuQ0FfckNRWUM4UFdEbkR4bkI0Q05pU09JaVR2ZlAxNHRkLUhQY2ZPSVJkaUtuSVRoOC1tcjBSeFFtWmU1V21xS3hKbmhxV3B2SmRKMEhYS0U?oc=5"
    ],
    "samples": [
     {
-     "title": "遺族「息子は殺された」「加害者はきちんと責任を」 “私的な訓練”陸自隊員ら5人逮捕 駐屯地周辺の住民「私的訓練はやり方が違う」「ショック」「見えないところでまた行われるのでは」「トップは説明を」 (FNNプライムオンライン)",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ1c3WUh2WVc2UXNwVHJxcndJZnhGUWplQkVlRzZub0prVTJpdmdVTWdVMm9KdjBnM0hUaVBMSUNXNmpQYktjd2dkU3dyaGdsTG5lcXZpalZNbzctclVWRkZXdzNuaThhWGVLdlR3NlZTQVpUNHRtMWV5X1p1WmhmbmZlSEdsUFFfalA4MFln?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-17T20:36:25+09:00"
+     "title": "“私的訓練”現役自衛官ら5人逮捕 荒井陸上幕僚長「極めて重く受け止める」",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9SZ09VQXlrbmYyQ0V3b3A4S1R1d0xHYzBNY3BuQ0FfckNRWUM4UFdEbkR4bkI0Q05pU09JaVR2ZlAxNHRkLUhQY2ZPSVJkaUtuSVRoOC1tcjBSeFFtWmU1V21xS3hKbmhxV3B2SmRKMEhYS0U?oc=5",
+     "source": "テレ朝NEWS",
+     "published": "2026-12-18T05:52:35+09:00"
     },
     {
-     "title": "「鞭・竹刀・スタンガンで暴行」陸自隊員「私的訓練」死亡事件で長野県警が会見 兵庫・尼崎市の会社役員ら5人逮捕",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9vNlVyS2dpYmlYUnFnaGs4UDdfdXBjTlNaZlNWX25TQUtsN2N0bVZSb01YbHhDd3M0QlhfUFlvTjlud0ZMaEsxc0JoQXpfQQ?oc=5",
-     "source": "FNNプライムオンライン",
-     "published": "2026-12-17T10:15:00+09:00"
+     "title": "“私的訓練”参加の自衛官死亡 容疑者らが車で青森へ運ぶ",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE43NlZjUlRnYXBSTVdxYzJOZnFJUkdRbGx5Mk9LS0RIdzNWVmppdUxfZ282ZXVucnFPWUZVRmNZRzBoenJ4ajNUMWpUM01EOTN2NXo4N2Y0M3dBR0JaMTdnS3pJbTMwLXFHS1dqa2p0R1J6dw?oc=5",
+     "source": "テレ朝NEWS",
+     "published": "2026-12-18T05:51:36+09:00"
     },
     {
-     "title": "「私的訓練」陸自隊員ら5人逮捕 陸自トップは無言 統幕長は「重く受け止める」（FNNプライムオンライン（フジテレビ系））",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjVENDZXEtRUl3N0dNQTE1SzFtR2VsUzlWWTR1OFVFQ3hqMDQ0Vkd4dEhwcXAwQVZtZEVZNjctcXl4bDRCNnVYaVFRVE1WQmZCeU9mTXVUcE5KQ1JPUzQzbVRoN3FzN0g4ZTVvdnpURE83TnBJZC1jZmRlU2ZTSUU?oc=5",
+     "title": "小泉防衛大臣「責任を逃れるつもりはない」「出処進退は自分で判断」 現役自衛官ら5人逮捕「極めて深刻、最大の危機感」",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeEJmQTBfc3JrVmhxS3EyMDJISjZIZi1OM3MtVzY4TmF1Tng0REYxY0lWT210endFeWJuaE5sR0VSNVNibm9OWlVqY1BCQWVpOVZjWkp4OF83ZGZ1RXlYWHFMME8wa2JPbUNZa2tKemZubTdPeFNKUDNzdTREU3VHR05TaHJFRFFibGZXQndR?oc=5",
      "source": "Yahoo!ニュース",
-     "published": "2026-12-17T09:09:22+09:00"
+     "published": "2026-12-17T20:51:24+09:00"
     }
    ],
    "watch": false,
-   "alerted_at": "2026-12-18T04:31:26.302426+09:00"
+   "alerted_at": "2026-12-10T20:25:24.941584+09:00"
   },
   {
    "kw": "要請",
@@ -1173,8 +1517,8 @@
    "days": [
     0,
     1,
-    0,
-    2,
+    1,
+    1,
     0,
     2,
     6
@@ -1250,6 +1594,92 @@
    "alerted_at": "2026-10-17T08:35:56.692405+09:00"
   },
   {
+   "kw": "都知事",
+   "level": "high",
+   "d24": 6,
+   "baseline": 0.8,
+   "ratio": 7.2,
+   "consecutive": 6,
+   "days": [
+    2,
+    0,
+    0,
+    0,
+    0,
+    3,
+    6
+   ],
+   "latest": [
+    "小池百合子都知事が自民党東京都連の参与に就任へ 総務会で人事決定 2017年に離党",
+    "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YVjd4TmdjRVVEaXNQWFFFQWY0TzFyT1lwOGhkaDBOMU9hMXRSZ0h3amlUM1FsT2RUMlRScXJfNUlsbEUyZWhxcU1UUkN2Tl9GaFpNTGRYRQ?oc=5"
+   ],
+   "samples": [
+    {
+     "title": "小池百合子都知事が自民党東京都連の参与に就任へ 総務会で人事決定 2017年に離党",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YVjd4TmdjRVVEaXNQWFFFQWY0TzFyT1lwOGhkaDBOMU9hMXRSZ0h3amlUM1FsT2RUMlRScXJfNUlsbEUyZWhxcU1UUkN2Tl9GaFpNTGRYRQ?oc=5",
+     "source": "TBS NEWS DIG",
+     "published": "2026-12-17T20:56:21+09:00"
+    },
+    {
+     "title": "小池百合子都知事が自民党東京都連の参与に就任へ 総務会で人事決定 2017年に離党 (TBS NEWS DIG Powered by JNN)",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQzJob2szZFFHUW9QeEpqaEFqeWMxeWlCS2c0OTJCMF9aNWJ1NmZPYlJPUlIwYU5ENzBXVXkycWZjVGU3V1FZYnNPdzNUQmp6R2JYbi01LUVJTHBCcEdGVnlYX0IzYzc3QVpRY1BlT0V2ZS1YQi1makQ5YlNyR2xMdFg0WXNNRzNTMEc4aGZB?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-17T20:56:04+09:00"
+    },
+    {
+     "title": "小池百合子都知事が自民党東京都連の参与に就任へ 総務会で人事決定 2017年に離党（TBS NEWS DIG Powered by JNN）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sN2o1UXUtNmVXdnZBTXFnZUx4a1NpUjJ1cW9Mc184MDhaalB5MHBPMkhxaGltcG1mSUY4cGM4YzZPbHU1UXk4OVM0UWpJUm12ZHVxNThtQVR6UXR0bkcxM1JWZGhRaVZGd21ZMXY0Sm5Na09uMTNtZ2pRMW81Ync?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-17T20:56:04+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-12-18T04:31:26.302426+09:00"
+  },
+  {
+   "kw": "責任",
+   "level": "high",
+   "d24": 14,
+   "baseline": 2.0,
+   "ratio": 7.0,
+   "consecutive": 5,
+   "days": [
+    4,
+    0,
+    0,
+    0,
+    3,
+    5,
+    14
+   ],
+   "latest": [
+    "エヌビディア半導体の中国密輸疑惑で米商務長官が証言 輸出規制強化の責任は「財務長官らにある」",
+    "https://news.google.com/rss/articles/CBMiV0FVX3lxTE93OHRiYWM3Tzd5enlTSm5vdXd1U3ZfWG4zMUZwa0o5Y19iUWJ4cDVpMVNUdmxucWlOclh1bVZEMGlMSWlFczlHc2c5QVl5ZThtYnVseTFDVQ?oc=5"
+   ],
+   "samples": [
+    {
+     "title": "エヌビディア半導体の中国密輸疑惑で米商務長官が証言 輸出規制強化の責任は「財務長官らにある」",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE93OHRiYWM3Tzd5enlTSm5vdXd1U3ZfWG4zMUZwa0o5Y19iUWJ4cDVpMVNUdmxucWlOclh1bVZEMGlMSWlFczlHc2c5QVl5ZThtYnVseTFDVQ?oc=5",
+     "source": "TBS NEWS DIG",
+     "published": "2026-12-18T06:10:32+09:00"
+    },
+    {
+     "title": "“私的訓練”報道前に報告3回…小泉大臣「責任逃れるつもりない」 防衛大臣経験者からも批判の声【news23】",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE55YW11cFNzR3B4TTdSSG9iaEYtZkNOaUdJbkpsRC1Nd215M3ZDU2JnZkh4dzlsYl9SNkQ2aDBDaW9LNlc1U045VDFTbkpzMkZkTnVHWWFBbw?oc=5",
+     "source": "TBS NEWS DIG",
+     "published": "2026-12-18T06:00:45+09:00"
+    },
+    {
+     "title": "ラトニック商務長官 公聴会で証言 エヌビディア半導体の密輸疑惑で自らの責任を否定",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Zc2kwUzJEeHUxTkdaQWdkR0hqYnR2YWliRjhyV2o5a2MwaFQ1ZHJ0d05hLXYyWUpHNzZUcU5xM25acG9pa0hNOHM1elRrV3haUmNJQTZYWjRLYnZkbkxZdDF5UnoyUUZNd0Nkdklvb1lMaVE5Y1FOUzl3?oc=5",
+     "source": "テレ朝NEWS",
+     "published": "2026-12-18T05:53:34+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-10-15T02:47:55.885068+09:00"
+  },
+  {
    "kw": "契約",
    "level": "high",
    "d24": 10,
@@ -1291,445 +1721,697 @@
    ],
    "watch": false,
    "alerted_at": "2026-10-29T20:07:00.948784+09:00"
-  },
-  {
-   "kw": "陸自",
-   "level": "high",
-   "d24": 26,
-   "baseline": 4.2,
-   "ratio": 6.2,
-   "consecutive": 9,
-   "days": [
-    5,
-    3,
-    0,
-    4,
-    6,
-    7,
-    26
-   ],
-   "latest": [
-    "「逮捕されるわけない」“私的訓練”陸自OBら5人逮捕 今後の捜査の“焦点”は",
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTE1YcTliazZFVEJmcG1rRWpTODM1SHdpdGtvbnB6WEotbnZBOHJHMU1fdmhDVm1zeThZZ2dJRWJmMXpGN2dyV2pRYndQTWdtc0NXT2tLZ1RCcEtsLWQ3eUZVVkt3ZldjeDhkX252eWlDdnlYRXc?oc=5"
-   ],
-   "samples": [
-    {
-     "title": "「逮捕されるわけない」“私的訓練”陸自OBら5人逮捕 今後の捜査の“焦点”は",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1YcTliazZFVEJmcG1rRWpTODM1SHdpdGtvbnB6WEotbnZBOHJHMU1fdmhDVm1zeThZZ2dJRWJmMXpGN2dyV2pRYndQTWdtc0NXT2tLZ1RCcEtsLWQ3eUZVVkt3ZldjeDhkX252eWlDdnlYRXc?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-18T00:23:00+09:00"
-    },
-    {
-     "title": "遺族「息子は殺された」「加害者はきちんと責任を」 “私的な訓練”陸自隊員ら5人逮捕 駐屯地周辺の住民「私的訓練はやり方が違う」「ショック」「見えないところでまた行われるのでは」「トップは説明を」 (FNNプライムオンライン)",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ1c3WUh2WVc2UXNwVHJxcndJZnhGUWplQkVlRzZub0prVTJpdmdVTWdVMm9KdjBnM0hUaVBMSUNXNmpQYktjd2dkU3dyaGdsTG5lcXZpalZNbzctclVWRkZXdzNuaThhWGVLdlR3NlZTQVpUNHRtMWV5X1p1WmhmbmZlSEdsUFFfalA4MFln?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-17T20:36:25+09:00"
-    },
-    {
-     "title": "「私的訓練」陸自OBや現役隊員ら5人逮捕",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ190b1RVZFVyYmhlU3JYSkc3cFNLSk1JZFVsZ1ZIdFM2bUhpbVJRN3VncWl3cjhWNFluUzJMOEFOT09pU2JabWlxVDB2T3FRT0FBU1BONkJNdWlSUHloNFU0dnZrNGRsNjVkTDM0Q3ptdXdDYW9pSW0xZFNNMkJyS2k3SzcwSzh4dV85cklqejJhQjhlbl9lLXVKMDBDUFR3S2liYzBnOUtKQk5qbTh4Ul93dnJMc3hZTEE?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-17T20:14:00+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-12-09T16:57:56.419084+09:00"
-  },
-  {
-   "kw": "就任",
-   "level": "high",
-   "d24": 8,
-   "baseline": 1.3,
-   "ratio": 6.0,
-   "consecutive": 7,
-   "days": [
-    4,
-    0,
-    0,
-    0,
-    1,
-    3,
-    8
-   ],
-   "latest": [
-    "Da-iCE工藤大輝「僕のことをライバルだと思って叩き潰しに来る人がいてもいい」京都芸術大学の客員教授就任",
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOdzFZQmFSSmp0UUxtN3U3a0NUSHR1REItODlucjJJSFliMTBzYkhYTmFjbTZQUjMxREozR1FLX29weHpFZ3hOZmR0NWYtWjdSU2l5RTF6eXVQdHRtdHF5cUpiUnczVW5DR293Y1c4NDM?oc=5"
-   ],
-   "samples": [
-    {
-     "title": "Da-iCE工藤大輝「僕のことをライバルだと思って叩き潰しに来る人がいてもいい」京都芸術大学の客員教授就任",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOdzFZQmFSSmp0UUxtN3U3a0NUSHR1REItODlucjJJSFliMTBzYkhYTmFjbTZQUjMxREozR1FLX29weHpFZ3hOZmR0NWYtWjdSU2l5RTF6eXVQdHRtdHF5cUpiUnczVW5DR293Y1c4NDM?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-17T21:49:00+09:00"
-    },
-    {
-     "title": "自民都連「参与」に就任の小池知事、選挙への関与は否定 「まちづくりの参与」を強調",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kajBnOHQtdW44bUtyMGMySWVQQ1QyZ0dYMjNGck45am1TaEdYall5SDhKR0I5QkpjWk9tYmd0c3Qwczg5Vl9wcjRySGZPVEtkMXRWX2M0cmhJYkFwalVGeXNGdGE?oc=5",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-17T21:10:33+09:00"
-    },
-    {
-     "title": "自民都連「参与」に就任の小池知事、選挙への関与は否定 「まちづくりの参与」を強調 (TBS NEWS DIG Powered by JNN)",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeHJXYktfU3pHOXFvajRjZW8tcFpXLWtWeWpxNnlKSFoycV9Wb0stYTdPRVlrVnV6cVY5NU5WYUwxNU45NVFuM09MM2JXQnpSUzRDSHpKYmE5RWd2YWdpX0E4cURYRUF4MHI1Z3FJSFo5c3htRU9wMFpON3ZsNUpBMkR1d3drdTVVVGRuX3ln?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-17T21:09:58+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-10-15T23:20:58.411186+09:00"
-  },
-  {
-   "kw": "自衛隊",
-   "level": "high",
-   "d24": 6,
-   "baseline": 1.0,
-   "ratio": 6.0,
-   "consecutive": 6,
-   "days": [
-    0,
-    0,
-    0,
-    1,
-    1,
-    4,
-    6
-   ],
-   "latest": [
-    "陸上自衛隊員の死亡事件、自民党内から政府の対応に批判の声 小林政調会長「厳正に対処を」",
-    "https://news.google.com/rss/articles/CBMiV0FVX3lxTE03RENYbGZtdUhjazNGbVRKczQzVjlUTU5WdlR2SG04bDVjcTgzSVptNVltWU9WcFRfWW9pNUFCOGxtcnRYS3Z2LWVqN3dLeUFPck9PQ3Jmdw?oc=5"
-   ],
-   "samples": [
-    {
-     "title": "陸上自衛隊員の死亡事件、自民党内から政府の対応に批判の声 小林政調会長「厳正に対処を」",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE03RENYbGZtdUhjazNGbVRKczQzVjlUTU5WdlR2SG04bDVjcTgzSVptNVltWU9WcFRfWW9pNUFCOGxtcnRYS3Z2LWVqN3dLeUFPck9PQ3Jmdw?oc=5",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-17T15:06:27+09:00"
-    },
-    {
-     "title": "小泉防衛大臣 来週初回報告の特別防衛監察「公表できるものは随時公表」 捜査に全面的に協力 “私的訓練”自衛隊員死亡",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBPc3U2MUZ4SzRBOS0wYVEySmZ6UUh3NENKWGVCTDhnQi1oX0Y0aG01OVgwSUJJQWFlOERGWmJ5Q2o2MmZkZi1XZ2tMdDZlMU1JS1dJUi1Pdw?oc=5",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-17T12:50:49+09:00"
-    },
-    {
-     "title": "【冒頭全文】自衛隊員ら5人を傷害容疑で逮捕 長野県警が記者会見 “私的訓練”参加の自衛隊員死亡…鞭や竹刀で殴打しスタンガンで感電させるなどしたか",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YZlFIWURKaU83bkU1WkNXS3ZMRHlOQl9hc1pIYXR4Q19IYWM4ZlppdElkS0hIZXFiWElzUGJhNXUzNHROMl9uVFRSNzZHc3RRVHJlWWMzYUdTYjlXd0s5Ug?oc=5",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-17T11:00:00+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-12-17T16:47:09.133052+09:00"
-  },
-  {
-   "kw": "東北",
-   "level": "high",
-   "d24": 6,
-   "baseline": 1.0,
-   "ratio": 6.0,
-   "consecutive": 4,
-   "days": [
-    1,
-    1,
-    0,
-    0,
-    1,
-    3,
-    6
-   ],
-   "latest": [
-    "【東京都心でも雪の予想】20日（日）～21日（月）にかけて関東甲信・北陸・東北で「雪」の可能性…22日までの雪・雨のシミュレーションを掲載",
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5MUG9VUUIyd3NXdzJqOENiMWJBRjRRemtqa0RHaGFFUHNyaXZhSG93eHdyVGpBcXBRWjFyLWRBY2VmOXY3NVBJYkJncVl3X3hwSlBVYUhSNXlQcFhremVDVw?oc=5"
-   ],
-   "samples": [
-    {
-     "title": "【東京都心でも雪の予想】20日（日）～21日（月）にかけて関東甲信・北陸・東北で「雪」の可能性…22日までの雪・雨のシミュレーションを掲載",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5MUG9VUUIyd3NXdzJqOENiMWJBRjRRemtqa0RHaGFFUHNyaXZhSG93eHdyVGpBcXBRWjFyLWRBY2VmOXY3NVBJYkJncVl3X3hwSlBVYUhSNXlQcFhremVDVw?oc=5",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-17T20:29:00+09:00"
-    },
-    {
-     "title": "18日金曜日は関東から九州で晴れ 北日本は荒れた天気に…東北では暴風も 北海道では土曜日にかけてふぶくおそれ【気象予報士解説】",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyXzZ6cU04clU4QUQ4VXdBdXB0SEhQMkNfUlV2WUo5Q2hXLUJnR3A1QVZtVF9HRjhUMkdScS1IclI2bktneHViM1NzZFc4bmtFMWZHa0NFSWs3eC11NUJDOA?oc=5",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-17T18:55:00+09:00"
-    },
-    {
-     "title": "東北地方気象解説情報（暴風・落雷・降ひょう）",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBHN1JuaTdLNjZqWWxYN09vTWVzRzlsd0pBNThyWGp5Y3FOLTlSVkV0VGpKZC0wbktWLXVMSTZURGEwY2FVdE1UcUVGRmRYWVd5em5kVDAyVQ?oc=5",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-17T10:01:00+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-10-16T23:07:39.496671+09:00"
-  },
-  {
-   "kw": "作業",
-   "level": "high",
-   "d24": 6,
-   "baseline": 1.0,
-   "ratio": 6.0,
-   "consecutive": 3,
-   "days": [
-    1,
-    0,
-    0,
-    3,
-    2,
-    0,
-    6
-   ],
-   "latest": [
-    "29階建てタワーマンションでゴンドラ落下 外壁工事中の作業員3人死亡 東京・江戸川区（TBS NEWS DIG Powered by JNN）",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WWEhrV0dtZC1MVFQ4OTVtUTNCbXRxVXNNVldCcTJxdlV0T3d3N0lPZnRUeElXWHpXUXhXRHFvdkpZM2N5QzdWVkI0d3BvZkpEQVQtTlVPOWVrSkRtMWJ6QklMQ014RC1UazB3XzFvcGlJbGF1c0RqeS1oREVJa1E?oc=5"
-   ],
-   "samples": [
-    {
-     "title": "29階建てタワーマンションでゴンドラ落下 外壁工事中の作業員3人死亡 東京・江戸川区（TBS NEWS DIG Powered by JNN）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WWEhrV0dtZC1MVFQ4OTVtUTNCbXRxVXNNVldCcTJxdlV0T3d3N0lPZnRUeElXWHpXUXhXRHFvdkpZM2N5QzdWVkI0d3BvZkpEQVQtTlVPOWVrSkRtMWJ6QklMQ014RC1UazB3XzFvcGlJbGF1c0RqeS1oREVJa1E?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-17T23:55:40+09:00"
-    },
-    {
-     "title": "29階建てタワマンから作業用ゴンドラが落下 3人死亡",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAtSnlEaUVxT0RsaTB3aW5SaXBwcFhVM2taLXVQb3RZYVJNWkVtRUQ3blp0N3h3WFFTUXZHZGQ2elhXOWdTNy1zY043RnBXNzFTMGV3NFRSTURfZ2pnMTZreFJrSU5GZkRtY3Jjb0MteDV3dw?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-17T23:47:00+09:00"
-    },
-    {
-     "title": "作業員ら33人死亡 炭鉱で爆発事故 現在も20人以上閉じ込めか 有毒ガス充満で捜索活動難航 採掘中にメタンガスが爆発の可能性 インド (FNNプライムオンライン（フジテレビ系）)",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObDI0alhCRHBaLTZqMGhkRE0zdHphUV9fTHlEaGM4WW1TaC1rZmF4dnBIUUZ0X0QycHZzRVZ6ajZEMGtNZVoxbEJGempnTVZIaWxqWFZMRV9YeDZ2RFNfQjg0aHpEeHZYRlhsbDlCcVFrdE1TTG8tZ05TR1BDakdVR2RJZTRJRGRGUjU1VkhB?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-17T19:13:20+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-10-18T02:10:45.788523+09:00"
-  },
-  {
-   "kw": "選出",
-   "level": "high",
-   "d24": 5,
-   "baseline": 0.8,
-   "ratio": 6.0,
-   "consecutive": 2,
-   "days": [
-    2,
-    0,
-    0,
-    0,
-    0,
-    3,
-    5
-   ],
-   "latest": [
-    "ハイマックス[4299]：日興アイ・アール「2026 年度 全上場企業ホームページ充実度ランキング」 において「最優秀サイト」（スタンダード市場部門）選出のお知らせ 2026年12月17日(適時開示) ：日経会社情報DIGITAL",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xdDZxMVMwc19ZdEtwNkRfaVVqV2thbGxHWjZ6VV8xTG9KUlZYYWFvcGpPNmhWeTRDUGFETzRZR196R3JhaEQwUmxfTVZyMzBYVnZnRnNVbmdwejhrZHR5eXFSRU1tSW9HbUE?oc=5"
-   ],
-   "samples": [
-    {
-     "title": "ハイマックス[4299]：日興アイ・アール「2026 年度 全上場企業ホームページ充実度ランキング」 において「最優秀サイト」（スタンダード市場部門）選出のお知らせ 2026年12月17日(適時開示) ：日経会社情報DIGITAL",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xdDZxMVMwc19ZdEtwNkRfaVVqV2thbGxHWjZ6VV8xTG9KUlZYYWFvcGpPNmhWeTRDUGFETzRZR196R3JhaEQwUmxfTVZyMzBYVnZnRnNVbmdwejhrZHR5eXFSRU1tSW9HbUE?oc=5",
-     "source": "日本経済新聞",
-     "published": "2026-12-17T16:30:00+09:00"
-    },
-    {
-     "title": "アコム[8572]：「2026年度全上場企業ホームページ充実度ランキング」総合部門において10年連続で「最優秀サイト」に選出 2026年12月17日(適時開示) ：日経会社情報DIGITAL",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBmQ2JsVEJyMVJQYm9tSW1kZ25QYWRPT05IUEhXdkp2WjAzQW56ekNiUDRxNFI0MF92dkdvY2lUeTdxeXJNVFZkQURnNGNVYzRoX0ozUFRlYkF4Qk9hc1Fndm5hODIzQWtXM3c?oc=5",
-     "source": "日本経済新聞",
-     "published": "2026-12-17T15:00:00+09:00"
-    },
-    {
-     "title": "サイオス[3744]：日興アイ・アール「2026年度 全上場企業ホームページ充実度ランキング」で「スタンダード市場部門 最優秀サイト」に選出 2026年12月17日(適時開示) ：日経会社情報DIGITAL",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5EZmlmdkwzSmY2RTFidTlQcWJZMjVSUnd6Yk1XSWRGQkpLZTM3bldHcDdjbEF2S3VfTUgtWmZVazJFalQtSkIyU1V6ckk2QVVYcFBqVjYySGhSS0NMVmh6djNnX2EwMHpaUHc?oc=5",
-     "source": "日本経済新聞",
-     "published": "2026-12-17T12:00:00+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-10-26T14:09:09.940122+09:00"
-  },
-  {
-   "kw": "浪速",
-   "level": "high",
-   "d24": 3,
-   "baseline": 0.5,
-   "ratio": 6.0,
-   "consecutive": 3,
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    3,
-    3
-   ],
-   "latest": [
-    "「追突され停止線から道路の中央まで持っていかれた」巻き込まれた人が語る“衝撃” ワンボックスカーがタクシーに追突 さらに5台巻き込まれ計11人けが ワンボックスカーの運転手は“逃走” 大阪・浪速区",
-    "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9CSm9Zamt4SkxCMXBXMnB6amFJZ2tvT3ZjaTVQMHBDQTRlTHpiamw3TUVpY1VOSzRwM2xubVlyajZkRHlBVmM1bTFvMFpzQQ?oc=5"
-   ],
-   "samples": [
-    {
-     "title": "「追突され停止線から道路の中央まで持っていかれた」巻き込まれた人が語る“衝撃” ワンボックスカーがタクシーに追突 さらに5台巻き込まれ計11人けが ワンボックスカーの運転手は“逃走” 大阪・浪速区",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9CSm9Zamt4SkxCMXBXMnB6amFJZ2tvT3ZjaTVQMHBDQTRlTHpiamw3TUVpY1VOSzRwM2xubVlyajZkRHlBVmM1bTFvMFpzQQ?oc=5",
-     "source": "FNNプライムオンライン",
-     "published": "2026-12-17T12:02:00+09:00"
-    },
-    {
-     "title": "大阪 浪速区 多重事故で11人けが ひき逃げで捜査",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261217de92785",
-     "source": "NHK 主要",
-     "published": "2026-12-17T07:54:58+09:00"
-    },
-    {
-     "title": "「ドンと何かぶつかる音…見ると人が倒れていた」４０代女性が車にはねられ死亡 ワンボックスタイプの車が逃走中 死亡ひき逃げ事件で捜査 大阪・浪速区",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE80YXVhaWNQT2J4RFk5T09LMFV4MDF3M2VFTGcyaUY2N090WFJYVlVqVlRFcTdCTFpoOTJrVmxzZlFtcDFzdGZYbUtpVlI5R2d6dllidUdIdFNKazRVcHBKSFUyOHA?oc=5",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-17T05:00:42+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-12-17T16:47:09.133052+09:00"
-  },
-  {
-   "kw": "STARTO",
-   "level": "high",
-   "d24": 3,
-   "baseline": 0.5,
-   "ratio": 6.0,
-   "consecutive": 4,
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    3,
-    3
-   ],
-   "latest": [
-    "【 河合郁人 】「重大なコンプライアンス違反が確認された」STARTO社が専属契約解除（発表全文）",
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTThjSmsyU0o4eTd5UVpQYXpVUFFCdGo3SnFPd0VCbndFVkhnX2JFVG9jdDZQenNtZFZuMWk0VkJOMUN3SjRjOTNOT0VTQWwtUkdnSl9mWFA3S0V2dHBPa0hhcnVHSDN1aFpueHA3blh2OU51cEhTbk41bEhuenBjZ29LMUhFNDZ2LUxtUEhB?oc=5"
-   ],
-   "samples": [
-    {
-     "title": "【 河合郁人 】「重大なコンプライアンス違反が確認された」STARTO社が専属契約解除（発表全文）",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTThjSmsyU0o4eTd5UVpQYXpVUFFCdGo3SnFPd0VCbndFVkhnX2JFVG9jdDZQenNtZFZuMWk0VkJOMUN3SjRjOTNOT0VTQWwtUkdnSl9mWFA3S0V2dHBPa0hhcnVHSDN1aFpueHA3blh2OU51cEhTbk41bEhuenBjZ29LMUhFNDZ2LUxtUEhB?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-17T12:12:17+09:00"
-    },
-    {
-     "title": "【 河合郁人 】「重大なコンプライアンス違反が確認された」STARTO社が専属契約解除（発表全文） 『ゴゴスマ』出演見送り",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBUanRvaVg4OWFjUGdMUUI1eDR4Zzh1SEdUcHFiamZrR2w2Z1d5YTZ0cG5NdGRGalEwZzJfdFpXRG42UEZIWkx2cEkwTGMwVVZud0J6MXlQRQ?oc=5",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-17T12:11:00+09:00"
-    },
-    {
-     "title": "タレントの河合郁人さんとの専属契約解除、STARTO社が発表 「重大なコンプライアンス違反確認」",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9fMnpnN1JCdTkxTk9CcDZNT3RCWUdYX2s3ZTI2NmttRDZOQVEzaENWSnp5Z1BDWWZYM01wVmhma2xxTUtPRFlOS19HQ19NdV9jRmpEdk12Q3gzNDl2b2U1UHllMWFTSm5CZkVmYVJ2WFE?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-17T08:33:00+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-12-17T23:53:47.296093+09:00"
-  },
-  {
-   "kw": "首都",
-   "level": "high",
-   "d24": 10,
-   "baseline": 1.8,
-   "ratio": 5.5,
-   "consecutive": 3,
-   "days": [
-    3,
-    2,
-    1,
-    2,
-    1,
-    2,
-    10
-   ],
-   "latest": [
-    "11月の首都圏新築マンション平均価格 4か月ぶり上昇",
-    "https://news.web.nhk/newsweb/na/nd-20261217de93314"
-   ],
-   "samples": [
-    {
-     "title": "11月の首都圏新築マンション平均価格 4か月ぶり上昇",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261217de93314",
-     "source": "NHK 経済",
-     "published": "2026-12-17T20:00:00+09:00"
-    },
-    {
-     "title": "首都圏の新築マンション平均価格9835万円 4カ月ぶり上昇 東京23区は1億4385万円で2カ月ぶり上昇",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kNGs2OThIX181Yzg4dGE5NnVQdW1naXlWenJCN0ZUMEhHbFQ1WFNIenNPcWlib3YxaldZWjJqLVFfam44dEh5YjBLMkdqSnhhQTRIVlZpRGNCMlBqajVESGkyb2ZTckVmOHBjcGxITEc2aGNEWklSV3FrT09ZUm8?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-17T18:21:25+09:00"
-    },
-    {
-     "title": "11月の新築マンション平均価格 首都圏は9835万円 金利上昇で購入を手控える動きも",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBLdFR6cU5RY1NkN29BYW5KYno4b1YwSUk0VWxsSmtHMXJ2dFNyQ1ZnZ0pZWVI3ZFoxRW50VTZLalc2RUsyVWRReTk1ME1DazUycDNBcGQ2WQ?oc=5",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-17T16:02:31+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-10-20T19:17:55.872347+09:00"
-  },
-  {
-   "kw": "マンション",
-   "level": "high",
-   "d24": 10,
-   "baseline": 1.8,
-   "ratio": 5.5,
-   "consecutive": 3,
-   "days": [
-    1,
-    3,
-    1,
-    1,
-    1,
-    4,
-    10
-   ],
-   "latest": [
-    "29階建てタワーマンションでゴンドラ落下 外壁工事中の作業員3人死亡 東京・江戸川区（TBS NEWS DIG Powered by JNN）",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WWEhrV0dtZC1MVFQ4OTVtUTNCbXRxVXNNVldCcTJxdlV0T3d3N0lPZnRUeElXWHpXUXhXRHFvdkpZM2N5QzdWVkI0d3BvZkpEQVQtTlVPOWVrSkRtMWJ6QklMQ014RC1UazB3XzFvcGlJbGF1c0RqeS1oREVJa1E?oc=5"
-   ],
-   "samples": [
-    {
-     "title": "29階建てタワーマンションでゴンドラ落下 外壁工事中の作業員3人死亡 東京・江戸川区（TBS NEWS DIG Powered by JNN）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WWEhrV0dtZC1MVFQ4OTVtUTNCbXRxVXNNVldCcTJxdlV0T3d3N0lPZnRUeElXWHpXUXhXRHFvdkpZM2N5QzdWVkI0d3BvZkpEQVQtTlVPOWVrSkRtMWJ6QklMQ014RC1UazB3XzFvcGlJbGF1c0RqeS1oREVJa1E?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-17T23:55:40+09:00"
-    },
-    {
-     "title": "11月の首都圏新築マンション平均価格 4か月ぶり上昇",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261217de93314",
-     "source": "NHK 経済",
-     "published": "2026-12-17T20:00:00+09:00"
-    },
-    {
-     "title": "首都圏の新築マンション平均価格9835万円 4カ月ぶり上昇 東京23区は1億4385万円で2カ月ぶり上昇",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kNGs2OThIX181Yzg4dGE5NnVQdW1naXlWenJCN0ZUMEhHbFQ1WFNIenNPcWlib3YxaldZWjJqLVFfam44dEh5YjBLMkdqSnhhQTRIVlZpRGNCMlBqajVESGkyb2ZTckVmOHBjcGxITEc2aGNEWklSV3FrT09ZUm8?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-17T18:21:25+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-10-20T14:20:50.253482+09:00"
   }
  ],
  "events": [
+  {
+   "id": "c62361f0aeb1050b",
+   "title": "コネクタに浮かぶ“表情”で充電状況がわかる100W対応のUSBケーブル、エレコムが発売",
+   "url": "https://internet.watch.impress.co.jp/docs/news/2165673.html",
+   "source": "INTERNET Watch",
+   "published": "2026-12-18T08:00:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "f33d5ef165a0b4ae",
+   "title": "【未解決事件の会】「手ぶらでは天国の娘のところへいかんけんね」26年越し解決の名古屋事件遺族と初対面した83歳母の執念と、唯一の手がかり“ATM画像の人物”",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9tMmZzUGFURW4zc3BmcVB5TlBndkU2YjJiVXJkWGpPVzlaNUEtVXdwYmJvU05rWi1odHBuOFZmOVhLTTVfWFhXZGloQVQ0NTR0WXlUMklTbjNfNHFxeUFIREQ4UFNuZ3VrYUVKRVRHNHlPQQ?oc=5",
+   "source": "テレ朝NEWS",
+   "published": "2026-12-18T08:00:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "ed7a65286b839cea",
+   "title": "空気中CO2からプラ合成 技術開発",
+   "url": "https://news.yahoo.co.jp/pickup/6606635?source=rss",
+   "source": "Yahoo 主要",
+   "published": "2026-12-18T07:47:35+09:00",
+   "keywords": []
+  },
+  {
+   "id": "2e67ebb77471aa64",
+   "title": "玩具商戦「キダルト」層に存在感",
+   "url": "https://news.yahoo.co.jp/pickup/6606633?source=rss",
+   "source": "Yahoo 経済",
+   "published": "2026-12-18T07:42:12+09:00",
+   "keywords": []
+  },
+  {
+   "id": "c72e03e7285d0792",
+   "title": "関東で寒さ和らぐ 20-21日は雪か",
+   "url": "https://news.yahoo.co.jp/pickup/6606634?source=rss",
+   "source": "Yahoo 国内",
+   "published": "2026-12-18T07:37:38+09:00",
+   "keywords": []
+  },
+  {
+   "id": "e8fe7b40fc158e2b",
+   "title": "NY円、161円47〜57銭",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbndrd2NYWDZnOFd2ejdCT2p6MjktRXlvc1ljcElSbGhMWEt4Z0s0a3drVkFVaEVkOVVBQWdGRng3ZmJWWnd4TTVFaHdFRllQUHd0ZHhvVWZpV29wbF83S21Zd2xCeGs1WDl2NlBlS05mRzJnaW1fZjllS3dRRmhKdFVDbThuUFBSNVEyWW5n0gGTAUFVX3lxTE5DaUpwektuTk9RQ1NlYVB1VUUxZGdNS19hT1FuQWZNZW9PZjhIMkZPanh3RmdtTGVBWGFqTnBmci1QWXltOU1ycTczd1VxNEptbmV1T2JZTTRuY05zd0JlYTY3RGxvZGRtS0tTM043bmNBRzUyTksxV0xSNkxoNnpjWUpTQTNSa3FnTU0wSUdjTGRZSQ?oc=5",
+   "source": "ｄメニューニュース",
+   "published": "2026-12-18T07:30:51+09:00",
+   "keywords": []
+  },
+  {
+   "id": "df5ff358b2125e9d",
+   "title": "高齢者向けテレビ電話サービス「ちかく」、1つのアプリで複数台の端末を管理できる「複数台管理機能」",
+   "url": "https://internet.watch.impress.co.jp/docs/news/2165814.html",
+   "source": "INTERNET Watch",
+   "published": "2026-12-18T07:30:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "68339458686c4b9d",
+   "title": "「なんだこれ！？」“ギニアの怪物”がドン引き→“まさかのゴール”「ウソやんw」「えっ？」決めた本人が唖然…ギラシ、想定外の“超ラッキーシュート”",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1STGN5ZEozMzE5NVpKZjYwZmpZWEY3anBVOTI3LUNFalJjWkNCQWtEWW9OcXh5YXlSakViVUhjX05FMG9OOWRrZUlLZWxDQjhRUW4wTno1V3NoVzNZT1RmMEJfcE5PNUZFNURDS3VQLUM?oc=5",
+   "source": "テレ朝NEWS",
+   "published": "2026-12-18T07:30:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "90ba4781c6355831",
+   "title": "2027年度予算案 140兆円超見込み",
+   "url": "https://news.yahoo.co.jp/pickup/6606631?source=rss",
+   "source": "Yahoo 国内",
+   "published": "2026-12-18T07:20:40+09:00",
+   "keywords": []
+  },
+  {
+   "id": "1949da221252bffb",
+   "title": "沢尻エリカ 地上波で20年ぶり歌唱",
+   "url": "https://news.yahoo.co.jp/pickup/6606630?source=rss",
+   "source": "Yahoo 主要",
+   "published": "2026-12-18T07:19:15+09:00",
+   "keywords": []
+  },
+  {
+   "id": "6f9c91e4aef9d371",
+   "title": "コナミの通販サイト、顧客情報23年分・最大224万件流出か　配送情報やゲームのデジタルコードも",
+   "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004169/",
+   "source": "ITmedia",
+   "published": "2026-12-18T07:15:28+09:00",
+   "keywords": []
+  },
+  {
+   "id": "3cea171e1db9d3f6",
+   "title": "【東京都心でも雪か】20日（日）～21日（月）午前にかけて関東甲信で「雪」の可能性…22日までの雪・雨のシミュレーションを掲載",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1EZUZueVdlendoTkNwZ3JVcGV1cGJ4TmlsbzgtQ3NlbERSWVNxNlRGUWFYdGxZVnRkTmJLTFhiR0h4R3NTWjhzdTNPbVkxQ3Y1S0VtdTJPNA?oc=5",
+   "source": "TBS NEWS DIG",
+   "published": "2026-12-18T07:13:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "30fd88367d439fdb",
+   "title": "Claude、ほぼ全てのPCアプリに声で文章を入力できる「クイック入力」　対面会話の音声翻訳も",
+   "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004168/",
+   "source": "ITmedia",
+   "published": "2026-12-18T07:10:50+09:00",
+   "keywords": []
+  },
+  {
+   "id": "5313f07c7f879bee",
+   "title": "【波浪警報】秋田県・秋田市、能代市、男鹿市などに発表 06:50時点（TBS NEWS DIG Powered by JNN）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uVlN0QzAwR3JyOGItbkJTVzRfQVRja3hvd01VN1c0UDJZbl94bWYzMXlDUHdacUtudFJyOTdJclNyY1NUN2VTMTRQR3V1OEU0UE5aNmVrbjNYbUlYakVxc0FGcjVSQ25VYy1ZdlFMYWV4clp6MzZ0cGVkY0UtbTA?oc=5",
+   "source": "Yahoo!ニュース",
+   "published": "2026-12-18T07:08:52+09:00",
+   "keywords": [
+    "時点"
+   ]
+  },
+  {
+   "id": "5012bb6e59d03439",
+   "title": "【波浪警報】山形県・鶴岡市、酒田市、遊佐町に発表 06:50時点（TBS NEWS DIG Powered by JNN）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBReGNRRzQzNWNPT21BX2QxUkN6OXRJdUphbW5Ma3R2TjNUUktueDBNaXZ0WkthOUE5cE8wVFlXZDFzdWdBRlBlcFM2cWdQelQ1ZkRBVU81M3k1c1dZZTJuclo2aVBiX1RsNmw5bEpfSXMwU2NxbUhuaTNGWWVhR0U?oc=5",
+   "source": "Yahoo!ニュース",
+   "published": "2026-12-18T07:06:18+09:00",
+   "keywords": [
+    "時点"
+   ]
+  },
+  {
+   "id": "e288f2e1425e62e7",
+   "title": "米議会 圧倒的多数で拒否権を覆す",
+   "url": "https://news.yahoo.co.jp/pickup/6606629?source=rss",
+   "source": "Yahoo 主要",
+   "published": "2026-12-18T07:05:35+09:00",
+   "keywords": []
+  },
+  {
+   "id": "5790241f92cdb4aa",
+   "title": "AI時代もユーザーの手元に「簡単、安心、快適」を！　横浜の新拠点で未来を見据える～エレコム　PCデスクから出発した同社が、通信機器でも追求する「手触り」の価値",
+   "url": "https://internet.watch.impress.co.jp/docs/special/30thinterview/2162265.html",
+   "source": "INTERNET Watch",
+   "published": "2026-12-18T07:00:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "58a49b7def140787",
+   "title": "「何もわからないうちに死刑はダメ」被害者妻の言葉に元科捜研が見解 オランダで見た“労働刑”と更生のあり方",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5KcXJpZEUwZkxjQVdUZVJiMmsyeWVmbklKZGxjZ2NsbVRlUTZ3SldPWllWaWRRYkZ1NnE5b1RJNDQ1YmxWVG9tUDBRMXlXZXN2bi14ZFFiaE5FT0VoeEpwQU10ZlFXbThLUEQ3Q01GTXhZUQ?oc=5",
+   "source": "テレ朝NEWS",
+   "published": "2026-12-18T07:00:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "948a309202fc4607",
+   "title": "為替相場 18日（日本時間 7時）",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBTaUdIYVQ5b0dtZnczaEZMM3ZYYTRyZFJIR1pWODFxSk9XQXVjQ0FvcGpwNkM5S1NEd3hjV3hyVU50cU9Tejd6dFJ0bw?oc=5",
+   "source": "47NEWS",
+   "published": "2026-12-18T07:00:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "63d68494ad91b0a6",
+   "title": "【動画】Pickup NEWS（12月18日）",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de93313",
+   "source": "NHK 社会",
+   "published": "2026-12-18T06:58:47+09:00",
+   "keywords": []
+  },
+  {
+   "id": "d91bf2c1dc2d9c81",
+   "title": "ダウ平均株価 1057ドル上昇 半導体などハイテク株に買い",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261218de93445",
+   "source": "NHK 主要",
+   "published": "2026-12-18T06:58:05+09:00",
+   "keywords": []
+  },
+  {
+   "id": "b3ce4084511bea15",
+   "title": "高機能バイクの販売強化 インド、東南アジアで―ヤマハ発社長",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1MeGhsTHd5Z29QTHBKOHVSWWYwNWZpbVZ5N1QtcXNZd1h2cTA4UHNLZ0s3b055MHpHYlk3aHdmY3o0akhUbEdJUWtIaDRid1M1SDhiallMN3pPdi1TX3d6NmJQcw?oc=5",
+   "source": "時事ドットコム",
+   "published": "2026-12-18T06:56:00+09:00",
+   "keywords": [
+    "インド"
+   ]
+  },
+  {
+   "id": "f4c7d193eb658c08",
+   "title": "NY株式　　17日終値　　　　",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSkJNdVZ3R2JLRWx2enpIRVpPYjFzTHpvb0Itb0xjSmZfcVhMOFNpQ2xiUGc5ZkpiVGNoSFlFN0I1NDRoR1RKRzRGaTV5M2ZpcHpROGtWTXFfNFFLVG56cTMydkJ5RkIzeTluNnNNNVdMTkVObXZQQzZrQTA4aXAwQkNFSWN0WnFpMTZfc0Vn0gGTAUFVX3lxTFAyZnFSd29aemhNUG52M2xmdWphZVNBMmVsem1jOTJQNDI5WGJSNi1zREN0WUZadXZ5amtJeDdQTUowNmFvZ3JFclNXdm5zZWQxVkFnSlcwNFJiY0dWblVpRV94ME9rbzFpZmVHMXUxX19DQVZMd0x4T3lKdmZiSzloTEZqbjZxTzdPa2FoWldNYnpHdw?oc=5",
+   "source": "ｄメニューニュース",
+   "published": "2026-12-18T06:54:45+09:00",
+   "keywords": []
+  },
+  {
+   "id": "c81ccaa5101326f0",
+   "title": "消費喚起へ外食企業と協力 減税後、コラボ商品投入―ローソン社長",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0yc0htTWNPWVdDM1BQVFBIWHo5WUdCRVh5S0tWWUNidTFiUERPSnhVN28yX1JyYjNXc1RzbnhWUWM5ZzVtOXNxUV96azk2WmtzNDNESmp1MFR1c2stYTIxWElTSQ?oc=5",
+   "source": "時事ドットコム",
+   "published": "2026-12-18T06:53:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "9346c200aac37326",
+   "title": "玩具商戦、「キダルト」存在感 Ｘマスや年末年始、相次ぎ新商品―メーカー",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VTGpDcjkyVnlDT0dNS3pEdVYtUGwzT3VKdDk3TEI3TFVjRVFXNjFkR2ZkejB6R2xtVmJhcG1vSFMtSEw3eVJhRmpfbVpVN0dzZUZvVW8zeWEySElYYlMxeG1BQQ?oc=5",
+   "source": "時事ドットコム",
+   "published": "2026-12-18T06:51:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "8dddf73a72c48b80",
+   "title": "【波浪警報】秋田県・秋田市、能代市、男鹿市などに発表 06:50時点",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9RYmZXb2paRHlJS1BmLXMwbmwtemRPekRRWWFxV1NEY3c4cXZjQzI4OUd3UENQZl80eTVxX3ZSUGlyOGgyZDdBa1hGdmNtbjFUZGk5NFlhaw?oc=5",
+   "source": "TBS NEWS DIG",
+   "published": "2026-12-18T06:50:00+09:00",
+   "keywords": [
+    "時点"
+   ]
+  },
+  {
+   "id": "87bd1e3c70e3ed81",
+   "title": "町田市でマンション火災 30平方メートル焼失 けが人なし（FNNプライムオンライン（フジテレビ系））",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Cd3FmT3MxUTFuY2xzeVo5YklacWpnako5LXpIalBoYldleC1jNHpaMHY1SmNzWlhzOUQ5dnZCZ2xMYnMzaU9hQ0hMV3VRUEJ1X3dZbFNiRDN2RXh6MWpHZ1NtV0VWMHFscldyMi15Um5Gc3QtOTlPWlhXTmw2VXM?oc=5",
+   "source": "Yahoo!ニュース",
+   "published": "2026-12-18T06:45:49+09:00",
+   "keywords": []
+  },
+  {
+   "id": "4a8b14ace9f15492",
+   "title": "【12月18日 きょうの天気】北日本や北陸は荒天 北海道は猛ふぶきのおそれ 関東から西は晴れて寒さ解消へ 日曜日～月曜日は関東で雪の予想",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE84dVQ2Tk5zNEtNVTJ3VldnbzhKcWpzSnhnS3FHS3JwbHFNMlRfQXhtdXhuYlVENGktcF9uazJHQU1jc3RXTmpPUkp6Nk1qTHhtNVBTdW9UQQ?oc=5",
+   "source": "TBS NEWS DIG",
+   "published": "2026-12-18T06:43:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "7b8dedf743934645",
+   "title": "日韓製車部品、優遇で調整",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13QTZvaUhILW04WUhuYkt6V2FiSVBQcG0wMklydmgxM25XQndoOEpoano1ZFN4aUpET3VLb0FFWUhRWHRhYzloYkpEdGl3dDZad2RWa0xnU1VyVFlrZF9fVVpWVUpXYTk5?oc=5",
+   "source": "カナロコ",
+   "published": "2026-12-18T06:40:20+09:00",
+   "keywords": []
+  },
+  {
+   "id": "05e0be9285eb30fb",
+   "title": "喫茶店で4000万円相当の金持ち逃げ 取引中に1人が「本物かどうか確認する」、もう1人が「トイレ」と離席 男2人が逃走中",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45VTJRaURIZk5aM1RsVXNsOGtzbFFsSUZwZkVNSDR4S0g2QVJLNnJUYUw5WXFGNC10cEJVSTNYSFIzSm1QelZINmtoeWk0dk03WER6Y3dEcFNqZk1YZjhiMGVzUjZZYXRBXzZ3WmRzblptZTA5MzJpNnlBamNvUjQ?oc=5",
+   "source": "Yahoo!ニュース",
+   "published": "2026-12-18T06:37:41+09:00",
+   "keywords": [
+    "喫茶店"
+   ]
+  },
+  {
+   "id": "14f3788738bbabca",
+   "title": "終電前の渋谷駅で白煙 山手線など一時運転見合わせ（FNNプライムオンライン（フジテレビ系））",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxaVROcWhIUnJDM25WMVRPTWlSU250cGdXczRNcVpUY2lXWm4wUUVtd0EwVHdJUzBhUVBtaU5mVVVrNTFEZVViZ0NLQXNfVlBaZGdhMnh2TzJvajdCa1lmdFFuSGxtTXZrRU9XYl9NYXNsdkEzQ1VkakdzeE5Wa1U?oc=5",
+   "source": "Yahoo!ニュース",
+   "published": "2026-12-18T06:35:51+09:00",
+   "keywords": []
+  },
+  {
+   "id": "dca839476654ad59",
+   "title": "エヌビディア問題でアメリカ商務長官が議会上院で証言 中国への半導体密輸疑惑で閣僚対立",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xTVNzNkhnbXktajRyeVRkUWEzNUNPcDJrMDM3V1ZQNlZKUUxlSDJFR3lHUGxVS3ducURyZVM1UmFyMDduQ1VWNGhIZV9GQmZYYU1GRkhZM0lpYjk0ZC02bm5vNmJBUXB5enlrNS1ENHZQQjBNOGxHTmdzQUVlUjQ?oc=5",
+   "source": "Yahoo!ニュース",
+   "published": "2026-12-18T06:33:21+09:00",
+   "keywords": []
+  },
+  {
+   "id": "69c411004cf237f2",
+   "title": "29階建てタワマンからゴンドラ落下3人死亡 業務上過失致死も視野に捜査 東京・江戸川区",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XUzVQUWgydXZLb0oyck1TNS0ydmdIc2g4NXgxYXBjR0NvenBNWWZyalY4eVBGbHN3NFZLX0NhTmVrdDlaMzVINHNxTU1QckY2VjhZcFU2Q2FLYWh2OW9POXRlbmh2TFVQM0NFYVk2TThUa0hKTjhqbFFjaDlneE0?oc=5",
+   "source": "Yahoo!ニュース",
+   "published": "2026-12-18T06:33:08+09:00",
+   "keywords": [
+    "ゴンドラ",
+    "ゴンドラ落下",
+    "江戸川",
+    "落下"
+   ]
+  },
+  {
+   "id": "290b8ea4f2363daa",
+   "title": "NY株大幅続伸、1057ドル高",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNTZVdGtaZWlNVUxhR25fOXphQnA4UEVFNDhjS2NHU1R3c2hoNWdYam1NMXBNTjJicDc0N3dLcC1jblM0dFpaNHUwQlFtdm1VUlMtZ2FERW9hQUdtaWF6akNROE1ERFRBN3NRV0llNEJDN1o2a0owRThKTzY2LXh0ZnB4QkQ2NkRoSFJiYW5R0gGTAUFVX3lxTE5GcW9WNTAtUUVaMGRmZEs0U0dYYVA2NWpIZUNrZTdqdnZCLTdyNERkOVg4am9UQXVUWHVjVHllQXdkZEt2X21xSHNmQXRDMS12N0c5RG1BWGh3MkZDWTEzdmxRNTJLQ3JKeHJhalNyYjZ5MkNaVFgxUXVuMllzVTE4Sk41a1dlRXJxRWRlbE5WTzZIVQ?oc=5",
+   "source": "ｄメニューニュース",
+   "published": "2026-12-18T06:30:43+09:00",
+   "keywords": []
+  },
+  {
+   "id": "0371cbbcb4336fb5",
+   "title": "死亡の3尉「生きて帰る」とメモ",
+   "url": "https://news.yahoo.co.jp/pickup/6606626?source=rss",
+   "source": "Yahoo 国内",
+   "published": "2026-12-18T06:30:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "2117b2d29202cc99",
+   "title": "キヤノン、「プリンターEDR」に脅威情報をMicrosoft Defender・Microsoft Sentinelと連携する機能を提供",
+   "url": "https://internet.watch.impress.co.jp/docs/news/2165712.html",
+   "source": "INTERNET Watch",
+   "published": "2026-12-18T06:30:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "7b6bdaaea499b4d8",
+   "title": "ＮＹ株、１０５７ドル高＝ナスダック４％上昇",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mMlhlOWRoeUZSNWJZdU1GVV9POGRtYUtYQjI4ZnMwM01aWEt2bW1NbHNOMmVtTHRsVThrT3dNcGlDZkFzVnFVZy1jWmZqdWczSnRiOQ?oc=5",
+   "source": "時事通信ニュース",
+   "published": "2026-12-18T06:25:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "95ea91a24df0656f",
+   "title": "中国車禁止法案、米議会通過",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxUXZuRm8yaFZsajJaaXFHZUhKT2p0MF9uaXFtTnpjMVQ4UEdCdE9NaGkwamh2VllhX3ZpOFhqNm14WVZBQ0Zpa181RXE3NTFoV2lfVVowYUFWM3lhZzdHa0hDYl95XzRr?oc=5",
+   "source": "カナロコ",
+   "published": "2026-12-18T06:18:27+09:00",
+   "keywords": []
+  },
+  {
+   "id": "af0d4aa7d78c61a5",
+   "title": "フミヤ長男 藤井アナ歌手デビュー",
+   "url": "https://news.yahoo.co.jp/pickup/6606625?source=rss",
+   "source": "Yahoo 主要",
+   "published": "2026-12-18T06:13:23+09:00",
+   "keywords": []
+  },
+  {
+   "id": "bcc991bfaf71a99a",
+   "title": "エヌビディア半導体の中国密輸疑惑で米商務長官が証言 輸出規制強化の責任は「財務長官らにある」",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE93OHRiYWM3Tzd5enlTSm5vdXd1U3ZfWG4zMUZwa0o5Y19iUWJ4cDVpMVNUdmxucWlOclh1bVZEMGlMSWlFczlHc2c5QVl5ZThtYnVseTFDVQ?oc=5",
+   "source": "TBS NEWS DIG",
+   "published": "2026-12-18T06:10:32+09:00",
+   "keywords": [
+    "責任"
+   ]
+  },
+  {
+   "id": "5cb6c67aa5db670c",
+   "title": "“私的訓練”報道前に報告3回…小泉大臣「責任逃れるつもりない」 防衛大臣経験者からも批判の声【news23】",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE55YW11cFNzR3B4TTdSSG9iaEYtZkNOaUdJbkpsRC1Nd215M3ZDU2JnZkh4dzlsYl9SNkQ2aDBDaW9LNlc1U045VDFTbkpzMkZkTnVHWWFBbw?oc=5",
+   "source": "TBS NEWS DIG",
+   "published": "2026-12-18T06:00:45+09:00",
+   "keywords": [
+    "責任"
+   ]
+  },
+  {
+   "id": "ae7041f22ed44fcd",
+   "title": "“つながる体感5年連続No.1”の秘訣は「2.6GHz帯」と「低遅延」、KDDIが通信品質改善の取り組みを説明　AI制御の仮想化基地局など新施策も",
+   "url": "https://internet.watch.impress.co.jp/docs/news/2165768.html",
+   "source": "INTERNET Watch",
+   "published": "2026-12-18T06:00:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "4b692c7e9515724c",
+   "title": "男性の家事育児力 高知県全国1位！県の切実な事情と取り組みの効果【THE TIME,】",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBqQW00QXNoNGs2MXg3aUV0X0Y5Mzc0cWhUYkxIRjM5cVpFMGh3N00xZm5CNE1ocWZJOTF5SWJieTZNd2VnazliSzVOWHFtajVUMlRhMFd2dw?oc=5",
+   "source": "TBS NEWS DIG",
+   "published": "2026-12-18T06:00:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "c45150d22c7a6ef1",
+   "title": "「どこから蹴るんだよ！」19歳の新星、37メートル超え！衝撃の“超絶ロングループ弾”「ウソだろ」「入るのか」エルフェアスベルクMF、ゴール確率わずか2％の“超高難度ゴラッソ”",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JSmRLUEt1WGhfWXgzWDdnd0tJVlhvX2RQUEN3MTlybkFtYzF3cWdRZGlkcUZoVElGazRVMDVTcEZVMHlNcENmSFpjazJ4VV9iRWs5MVlwVm53TkhUUFdXNUw2ZXJtUER4WkZuRldwUFQ?oc=5",
+   "source": "テレ朝NEWS",
+   "published": "2026-12-18T06:00:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "198f81a341731acb",
+   "title": "ラトニック商務長官 公聴会で証言 エヌビディア半導体の密輸疑惑で自らの責任を否定",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Zc2kwUzJEeHUxTkdaQWdkR0hqYnR2YWliRjhyV2o5a2MwaFQ1ZHJ0d05hLXYyWUpHNzZUcU5xM25acG9pa0hNOHM1elRrV3haUmNJQTZYWjRLYnZkbkxZdDF5UnoyUUZNd0Nkdklvb1lMaVE5Y1FOUzl3?oc=5",
+   "source": "テレ朝NEWS",
+   "published": "2026-12-18T05:53:34+09:00",
+   "keywords": [
+    "責任"
+   ]
+  },
+  {
+   "id": "262df0b847eb36e9",
+   "title": "“私的訓練”現役自衛官ら5人逮捕 荒井陸上幕僚長「極めて重く受け止める」",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9SZ09VQXlrbmYyQ0V3b3A4S1R1d0xHYzBNY3BuQ0FfckNRWUM4UFdEbkR4bkI0Q05pU09JaVR2ZlAxNHRkLUhQY2ZPSVJkaUtuSVRoOC1tcjBSeFFtWmU1V21xS3hKbmhxV3B2SmRKMEhYS0U?oc=5",
+   "source": "テレ朝NEWS",
+   "published": "2026-12-18T05:52:35+09:00",
+   "keywords": [
+    "現役自衛",
+    "自衛"
+   ]
+  },
+  {
+   "id": "eb646b64ea65a144",
+   "title": "“私的訓練”参加の自衛官死亡 容疑者らが車で青森へ運ぶ",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE43NlZjUlRnYXBSTVdxYzJOZnFJUkdRbGx5Mk9LS0RIdzNWVmppdUxfZ282ZXVucnFPWUZVRmNZRzBoenJ4ajNUMWpUM01EOTN2NXo4N2Y0M3dBR0JaMTdnS3pJbTMwLXFHS1dqa2p0R1J6dw?oc=5",
+   "source": "テレ朝NEWS",
+   "published": "2026-12-18T05:51:36+09:00",
+   "keywords": [
+    "自衛"
+   ]
+  },
+  {
+   "id": "0c75070d30fc37ce",
+   "title": "東京・上野の喫茶店で取引中 金4000万円相当盗み男2人逃走",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE16S0NiVUh5WXBjTXFNMkVmT05aUmNCX0d3NlgzUnd6WmE2VjUxNEZNcjJ4Y0FaQ2FqR3h0SVh6N0F0ZEg4Um9rMkMzckpXVlBEWXY3YnRNUlVWSDhCQkNlY3FkelBpNURteGcwbVkta0ZMZw?oc=5",
+   "source": "テレ朝NEWS",
+   "published": "2026-12-18T05:50:37+09:00",
+   "keywords": [
+    "上野",
+    "喫茶店"
+   ]
+  },
+  {
+   "id": "ee6298fe3b36e28b",
+   "title": "「美しすぎる！」長谷川唯、超反応…衝撃の“反時計回りターン”「レベチだな」「イニエスタやん」相手のプレスを無効化する“極上テクニック”",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YZTl5cHRLMDVleXFkRGF6c0xod2E1Z25WWG9iSmFNc1FSX1RPaTFmd0d3SGdOWWJMNURFWmFaX1NyRFdocmFjOFVvcGRfZVdPanFOb00tZlo2dEhwdlRWMjIyejVTYWdDNVNZbXg1dGc?oc=5",
+   "source": "テレ朝NEWS",
+   "published": "2026-12-18T05:45:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "9eff28d51a88d4fa",
+   "title": "トランプ氏、米中「貿易休戦」延長の意向",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxakZkSFc0bVdBUTlNemlOMHFUdnREWTlfdXhiZGhlejJCWUFmMzlIaVRtMFBzMG15MFNhelVIQ24ybnpEMWhUTDRudk5TWHZfXzRhc3dEWmFfWHd5MFE?oc=5",
+   "source": "沖縄タイムス社",
+   "published": "2026-12-18T05:27:57+09:00",
+   "keywords": [
+    "貿易休戦"
+   ]
+  },
+  {
+   "id": "d6f2f5dbf4c17a24",
+   "title": "薬価改定 革新的新薬を高く設定できるよう見直しへ詰めの調整",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de93401",
+   "source": "NHK 社会",
+   "published": "2026-12-18T05:20:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "e6567928c6a72a07",
+   "title": "徳島県の地震情報",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fTUU0YmhpSmtld2tnVEFYR2RKSlpfU1NLY0NRWXpKVXdZdWZpMUV0MU45UTNRbnZGMTlsYlNIRXpqR01qMjNORlNaMnpnV1hfUlltVWVzME5VYzhaS0ltcjNWd20tTDJ1eVE?oc=5",
+   "source": "TBS NEWS DIG",
+   "published": "2026-12-18T05:19:47+09:00",
+   "keywords": []
+  },
+  {
+   "id": "896111ac2543bc1a",
+   "title": "政府 安全保障関連3文書 きょう閣議決定へ",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de93388",
+   "source": "NHK 主要",
+   "published": "2026-12-18T05:15:44+09:00",
+   "keywords": []
+  },
+  {
+   "id": "2ea11fbc319c79a5",
+   "title": "東京と地方の税収格差是正へ きょう税制改正大綱決定",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261218de93423",
+   "source": "NHK 主要",
+   "published": "2026-12-18T05:13:00+09:00",
+   "keywords": [
+    "是正",
+    "税収"
+   ]
+  },
+  {
+   "id": "53dc0666f587ee56",
+   "title": "日銀 金融政策決定会合2日目 利上げを決定か",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261218de93415",
+   "source": "NHK 主要",
+   "published": "2026-12-18T05:11:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "0743d3d7d7004f6c",
+   "title": "【千葉県】12/18の天気予報",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE16NEc3cXJSYkdqMkYyQ3doRkZTVDRPR24zX0xUeDhoaTFrazdDVU8tZkZ3Mmo0Szg4am5wNXEtS1FvdENQVEduWF85VWp1Zw?oc=5",
+   "source": "FNNプライムオンライン",
+   "published": "2026-12-18T05:10:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "a528c0e72a923386",
+   "title": "【福井県】12/18の天気予報",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAzZXZpRldVdlRLejVTYzBoYjNlUnRkZUZ1OUNRV1BDMERXWF9sYXgwRF9LaEMySzd2a1YyRFQ5T01IWUxwQkRMb1djcnFKUQ?oc=5",
+   "source": "FNNプライムオンライン",
+   "published": "2026-12-18T05:10:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "1394b3462a87505f",
+   "title": "【富山県】12/18の天気予報",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAxQlFzTnNHREFKalpIU2wzZmJMTTdmRUpocFhvQWdQeEJpTFc1bndnQlphcElxOEtua3p2SFowRE9RUG5pbmZvVllzNFlBdw?oc=5",
+   "source": "FNNプライムオンライン",
+   "published": "2026-12-18T05:10:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "ebd4e777d884b99e",
+   "title": "【山梨県】12/18の天気予報",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE02bTV1VVNzdUdQd0xQSUNfaEdMWEl3ZlEzTWFKWlRNZmhaNkJxaGFHNXVZYXFxUXhMOVhydkxJQTl0YXFqYy1KclpDckkxZw?oc=5",
+   "source": "FNNプライムオンライン",
+   "published": "2026-12-18T05:10:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "8a5025bab0d5bf8d",
+   "title": "【山口県】12/18の天気予報",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8xWmcxZlBLS2o4U2xGaTFNeVJtUDA1T2F4MXlFV2lkOTREWWtrUDlrN20xejhocHpiT3MxOXlDaWthbjRpVDZQeGV4YWhaZw?oc=5",
+   "source": "FNNプライムオンライン",
+   "published": "2026-12-18T05:10:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "845128f99852fce5",
+   "title": "【愛媛県】12/18の天気予報",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9nZllaZ0ZJWm53UmM3Tm5CNEhYU0xSYWJuNHhzNDV6ZDBVNXVETmJ2TjhnU1F1M3g3RUFCVVlRdFZZVVlLOTVEOU8xU3d0QQ?oc=5",
+   "source": "FNNプライムオンライン",
+   "published": "2026-12-18T05:10:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "40bf1803547b0e6c",
+   "title": "【山形県】12/18の天気予報",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05ZzhtOXJ2UElaY3lab25aaEZ3UHR2TFdaR3VLejlfVllvaGtBVVQ1T2F0cmxCM0UzSVFqWE0wbUFmVDlkMTVNa1dCbERydw?oc=5",
+   "source": "FNNプライムオンライン",
+   "published": "2026-12-18T05:10:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "a8a6d5615b2690e4",
+   "title": "【島根県】12/18の天気予報",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5HM3RoM2NCXzZ6M3dOOUpDUVk1RF9KcWwzS3piV0M5Um1mSzhYcU1Rc01nNThHNmJXbnYzeWYxb2t6Wm0yT25XLVdHbVp3QQ?oc=5",
+   "source": "FNNプライムオンライン",
+   "published": "2026-12-18T05:10:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "5231b84801f022d4",
+   "title": "【大分県】12/18の天気予報",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1walJEX0xHak1lRmg2a2lyb1RXUTFzOVNsQXdNZTFCQ0lVRm03ZlNsR1BkWW5hWklreUcySTdFX0NOaU1sekNIa05fWk5UUQ?oc=5",
+   "source": "FNNプライムオンライン",
+   "published": "2026-12-18T05:10:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "69fea6220f42dfdd",
+   "title": "【栃木県】12/18の天気予報",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBHTWZkZE1fWkFnanppcmRaclFDSHJiLXpVWlYyQ0dKZFNUbUNlSWZnd2JUcEZ0X3pycnRtT285NUVnVXhIaXhPNDdMNFk4dw?oc=5",
+   "source": "FNNプライムオンライン",
+   "published": "2026-12-18T05:10:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "e562aabcbbb0811d",
+   "title": "【新潟県】12/18の天気予報",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAyWU40WnJvWnRoc0lEdjBmU1JGSTAtNmMxbngwdjlDcnFSMkFtdVoxYmlRSTZzWXBEWFZnNUs5ZTd5MWhjQ0hLTHFSTTk0QQ?oc=5",
+   "source": "FNNプライムオンライン",
+   "published": "2026-12-18T05:10:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "c90468436e9b00af",
+   "title": "【奈良県】12/18の天気予報",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE51ODhFZU5YQ0cwbEFZaEwyc0lXUXRwVkE3SWxSal91TlBoNEY3T2I2MjEtbXdpWHhfa3VQc3BSd3pnWUxiOF9jT2pzQmlJZw?oc=5",
+   "source": "FNNプライムオンライン",
+   "published": "2026-12-18T05:10:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "941e0df5a3317511",
+   "title": "少子化・働き方改革で変わる部活動…“地域展開”へ指導者確保が課題に 自治体やクラブ関係者が議論",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EdzRla21YeUI1aEZOazd3ZWlkZXNjSDNaYzhHNDFXOFdjdkJqYy1Bd0tQbWF6NGt0ZWh0cGJYd3REdEVlR1NvOUVyQUh3V2xxSGVOQnRIWGxqQW5yUFVWdU1CZDZsUzdMLUdTcm45anBnNDlaUVIzOUhiOVg4dkU?oc=5",
+   "source": "Yahoo!ニュース",
+   "published": "2026-12-18T05:07:01+09:00",
+   "keywords": []
+  },
+  {
+   "id": "28a0bfe9c8ae9729",
+   "title": "米碩学のリーダーシップ論 ビジネス界や政界の分析から見えるリーダーの条件",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9fMHMyTXB6cVhWRmlnV1FEWGJ1eVdtU19teUZ0ZXpRc2o4ZFo5M0p4ekp4em9MQU5US00zekR1Skp4VlJXUTZQR0drb3ZkUWlId00yNGJpbVlzb3NnS3QzRXF4bXBrNVo1bzRxdk9wWG1jQnFy?oc=5",
+   "source": "日経人財グロース&コンサルティング",
+   "published": "2026-12-18T05:06:40+09:00",
+   "keywords": []
+  },
+  {
+   "id": "e79798770d35e79a",
+   "title": "アメリカ議会 トランプ大統領が拒否権行使の“エプスタイン法案”が成立（TBS NEWS DIG Powered by JNN）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rdkM4SHBIUmJ2Slk3LUVsUERWYVF2dlczLUtFS2NJV2V1al9UUFZEY1RLY3pNLWluSDZHMlBFWjc0ZUNXdERSaFBrVlhEUWtEUjdQdENXT2p0Q3pXVmh3YjcteGJ3eDJQejRnbEViekJ6QkhKZE9ydVRHaklQbE0?oc=5",
+   "source": "Yahoo!ニュース",
+   "published": "2026-12-18T05:03:20+09:00",
+   "keywords": []
+  },
+  {
+   "id": "5a9c177b0dba76f0",
+   "title": "陸自「私的訓練」事件 野党 きょうも国会質疑で追及へ",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261218de93424",
+   "source": "NHK 主要",
+   "published": "2026-12-18T05:02:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "fdfd32c84425e7be",
+   "title": "陸自隊員死亡事件「暴行の認識なく訓練のつもりだった」説明",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261218de93435",
+   "source": "NHK 主要",
+   "published": "2026-12-18T05:01:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "bc616bb7597e97e3",
+   "title": "米国企業、決算報告の注目点は？",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qNkFlNGk5YXh4Vm9nQ1ZPZHBMX0NXcVFOejAzY1I0NmprTUxiUVdzRFR2T29iYUlPVU9UTHUxX29oWUJITG04X0plc25pb2RtdHdHQ3pkOVZkTDJVV3haZElTQUJqSnFUak15dw?oc=5",
+   "source": "日本経済新聞",
+   "published": "2026-12-18T05:00:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "62e34ff3e178ae7d",
+   "title": "ビジネス紛争で頼られる弁護士、石綿学氏が首位 主要企業が評価",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBScTFPLUtkYkZ0RWZpRk9qMm02Qi04WTRHYXYyeXlqanM2aGN2eXJIaldNbzFkZnpOYWg2M1pRWldoX1B3Z01hbm9VVUliNFFKUTNOVkk4T0tYRVVqSl83M1VCT3hvZkRfYWlFRA?oc=5",
+   "source": "日本経済新聞",
+   "published": "2026-12-18T05:00:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "5c3568f48d207ae3",
+   "title": "GMバーラ氏、にじむ苦悩 テック企業転換へ理想と現実",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KVk83OEJweTNKT21JSHN4SUpzdkpsOFNEbnZ0Ykpza21JQXBnUTJCMDhFVVFDMTZCNkNpUVRMTkk2ZHBnRTNUeUlqMDhPTnJyVll1eFFhRFNyTUZfWDFESVhfbHRuTXhoQ2s0cmw3S1JDZUh3NHdDUjA1RE1NMVU?oc=5",
+   "source": "日本経済新聞",
+   "published": "2026-12-18T05:00:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "ffcdf6b9f4c9ca3c",
+   "title": "日立建機CFO「28年3月期に低収益事業から撤退」 ROIC10%以上目指す",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45RDNIY1JyWlhvZUJXYkNBOXJnX3BMdWdBVnpHdGpTb3dMT0NkVnlBYTdTRVRkZGtOSXc2eVZ6QXl5TkNiM2xNNUgyV1M3cXNjOXQtU2pEb0VHU2xuNEpqb0JXbS1NWUtKRXRSNQ?oc=5",
+   "source": "日本経済新聞",
+   "published": "2026-12-18T05:00:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "abc596c8a8e990d5",
+   "title": "ウクライナ追加支援に３５億ドル＝世銀の信用補完通じ―片山財務相",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBSNGZOQmxBbGdHR3R0bGN5Q2ZFOVhLcHBZemRDWW83STBPSGhDMVQ0bFJmc2ZESWUydG9KQXVWZGFUUXdGbFNpLXM4cFVISkl4OU4walBxblAwRXVZRkE?oc=5",
+   "source": "時事通信ニュース",
+   "published": "2026-12-18T04:51:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "1dccd6be433b4c99",
+   "title": "ウクライナ追加支援に３５億ドル 世銀の信用補完通じ―片山財務相",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVEY1bzFweW1fV2RPU19fNE4zVDBraUI0WThIcUFQcVhFVXlnT3AtV0I4TjNTYnFpZ1FwdEJCN1JiRDMyT1JMcFVQWjlzdEtHaHhqTHBxZzNSOVEzX0lIaS1qTGlfSDAtd3E3UDVwRlFnZkxBVUoxWHZpTW5TSlAwUEdR?oc=5",
+   "source": "時事ドットコム",
+   "published": "2026-12-18T04:51:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "921a5ab56a1a68c9",
+   "title": "宮崎県知事選 期日前投票始まる | TBS NEWS DIG",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9FR1RRNDNoSkxueXhka0JUQUFlWXAzTUFGT1dseFZUTlU3TW1hWDZfanhQSUZKSjNUTlNJa2hRYUJBdnZjRjlTRjNscTFkZHlFcHVFTGpici1Ta3V6?oc=5",
+   "source": "TBS NEWS DIG",
+   "published": "2026-12-18T04:42:04+09:00",
+   "keywords": []
+  },
   {
    "id": "b1211fc9434625d6",
    "title": "二酸化炭素を使ってプラスチックをつくる新技術 理研など",
    "url": "https://news.web.nhk/newsweb/na/nd-20261218de93410",
    "source": "NHK 科学文化",
    "published": "2026-12-18T04:27:07+09:00",
+   "keywords": []
+  },
+  {
+   "id": "fb784d99e37b51e7",
+   "title": "街を彩るクリスマスイルミネーション広がる 那覇市 | TBS NEWS DIG",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvMG5fbUtXWjBrYzZVSHh5bVgxYWFhWnFINFY5Z0FlQzlvWkxVN0NhUHZnazFjUWg3bGhFaU5aZ3BhUUFqOENIUUxOZnJTZFo5Vm0wTEpHZHl3UEw5?oc=5",
+   "source": "TBS NEWS DIG",
+   "published": "2026-12-18T04:23:46+09:00",
+   "keywords": []
+  },
+  {
+   "id": "42eaddb034719a16",
+   "title": "「私的な訓練」で男性隊員死亡 数日間にわたる暴行か 傷害致死容疑での立件を視野に逮捕した隊員などから事情聴取",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16dVBzNURUSU1ORk84RWdWcVRvSEVUOHRsYmdadDI3TV8xRUwxNzdDU0VBR3lIaTc5bjVLWTVLTHRuRjhsTDhJSUc2SnpDWEJuR1ZmMjhudExYSjRPbzlwbzdSSnFGVmZscW5uQmVnbXYzMmVJRVBZTFREZGRfY2c?oc=5",
+   "source": "Yahoo!ニュース",
+   "published": "2026-12-18T04:13:56+09:00",
    "keywords": []
   },
   {
@@ -1749,11 +2431,35 @@
    "keywords": []
   },
   {
+   "id": "fe485838b97e284b",
+   "title": "NY株一時1000ドル超高 AI懸念和らぎ買い優勢",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA2Q2J1VTk4SzBXMDlTNUtZMTNHOVpjUUt0emdFemxMMWNpYXN0VVBCVHhRNmhwSVVQUGwxWGN2M0dxSnR3RGU1RmF5bw?oc=5",
+   "source": "47NEWS",
+   "published": "2026-12-18T03:40:30+09:00",
+   "keywords": []
+  },
+  {
    "id": "f20d3bb764f4c2fd",
    "title": "ロシアのプーチン大統領 NATOの「配備」に対抗し戦略核戦力の強化強調「いかなる侵略も撃退する」",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9TTFBvYnE1X214X2l3X0ZoNVp4S1VIOUFzcXhyRkVCcXJpSlplVzNlWFZjRGhaRnBYUkhTdnZUTGh2VUQ4ZnNCQUJrd2R0dw?oc=5",
    "source": "FNNプライムオンライン",
    "published": "2026-12-18T03:26:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "856f2ff146681f8c",
+   "title": "ペルーで大規模土砂崩れ 13人死亡 エルニーニョ現象で全国に非常事態宣言発令中",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBXbGVfQTllel9GUjBJWEFLVGNWcEQ1eFZrbVhRcW56Umt6OTItUHJNcUlLZGxaT2xPdjJibWI3ZWFhRzM2ZGJsYnVYUWFhaTNOVlFROXJYU0J0dmlMN3R2dEk3U0dGV2hUcm15eXpUR096OEE4amdHMFR3?oc=5",
+   "source": "テレ朝NEWS",
+   "published": "2026-12-18T03:22:11+09:00",
+   "keywords": []
+  },
+  {
+   "id": "41729c3f9bf80dbf",
+   "title": "【動画】三菱重工「世界から信頼を」 ロケット打ち上げ移管で決意",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBhMDJVNURaMHBIaG1NQzZ0RVotUGlQa014bVEwNms5SF9jLXBhY3NNRjBmMmhsMEhyNllTb0VXc2dSMVNZak5CSndFaG0wUVE?oc=5",
+   "source": "テレ朝NEWS",
+   "published": "2026-12-18T03:19:27+09:00",
    "keywords": []
   },
   {
@@ -1777,6 +2483,22 @@
    ]
   },
   {
+   "id": "241a896ccab3e665",
+   "title": "【速報】NY株、一時1000ドル超高",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9McnZWOUQtUWpGMjFodTNVV0pmTkM3aVpWdnZrTEtPZk9PQXZMVnBWVWtpa0ZKTFVCSjRJRU8xbTNxMW5nUjBuRzBkYw?oc=5",
+   "source": "47NEWS",
+   "published": "2026-12-18T03:08:04+09:00",
+   "keywords": []
+  },
+  {
+   "id": "8e695dac76ccdc6e",
+   "title": "NY株、一時1000ドル超高",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOakZseFotTUoyN2tEZnBOVGNCcUVOb1p4LUltSzhtcWd3bVRhOFNPRmE5WmdUZ2tLeEVpaHFnaTZUbVhRMHVLd0dJYmprNXFmVHhyb2RVMVhnMFItanUwbm1ZMjdCaEtEMnFNa1pENFV4OENzalYyVWpUWDRVSnNrQ19GdHJrTzI0bE92RDBVdDJ6bGfSAZMBQVVfeXFMTmpGbHhaLU1KMjdrRGZwTlRjQnFFTm9aeC1JbUs4bXFnd21UYThTT0ZhOVpnVGdrS3hFaWhxZ2k2VG1YUTB1S3dHSWJqazVxZlR4cm9kVTFYZzBSLWp1MG5tWTI3QmhLRDJxTWtaRDRVeDhDc2pWMlVqVFg0VUpza0NfRnRya08yNGxPdkQwVXQyemxn?oc=5",
+   "source": "ｄメニューニュース",
+   "published": "2026-12-18T03:08:00+09:00",
+   "keywords": []
+  },
+  {
    "id": "79220ad34b5ab145",
    "title": "「薪ストーブたいていた」2階建て住宅を焼く火事 住人の71歳男性けが 「一時離れて戻ると炎上していた」福岡市南区",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1kTFVMU24xQldkUk43a0NLTzJhLTNBRXRGR3Bzc1doWVNFNUJ5UUdHd1F4UGRReEVhUEp0aFZlak1OeXJHMUE5ZkthT0VTUQ?oc=5",
@@ -1791,7 +2513,19 @@
    "source": "TBS NEWS DIG",
    "published": "2026-12-18T02:56:00+09:00",
    "keywords": [
+    "時点",
     "暴風"
+   ]
+  },
+  {
+   "id": "7e95a18a93fedc74",
+   "title": "EU委員会「TikTok」に3300億円の制裁金 “無限スクロール”など中毒性ある設計が未成年者に有害として",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9xelVnRFU1T0lZWTFYaVYwMm4zSXpxOFlQbENGTHMzQnZOSTYzQ2YwOWNObzh0czlkYXM3b2kxRC0xZ1VUbzduRkVOYkdydkVPRmlPMjVsRQ?oc=5",
+   "source": "TBS NEWS DIG",
+   "published": "2026-12-18T02:50:33+09:00",
+   "keywords": [
+    "TikTok",
+    "制裁"
    ]
   },
   {
@@ -1800,6 +2534,14 @@
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93386",
    "source": "NHK 主要",
    "published": "2026-12-18T02:45:57+09:00",
+   "keywords": []
+  },
+  {
+   "id": "814c0e12367d9076",
+   "title": "コカ・コーラボトラーズジャパンホールディングス[2579]の株価・株主優待など。",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fRnJobTVYUWlKQ2pfQlVVTXJ5Zy00R05Zai1xazV3SURwb1V5TVQzaW9CdGlhZzQ4cV9wczlma1dPbGhkektTei1KRXN2bFd1dGU5Zzdvb3pOUQ?oc=5",
+   "source": "日本経済新聞",
+   "published": "2026-12-18T02:26:24+09:00",
    "keywords": []
   },
   {
@@ -1829,6 +2571,14 @@
    "keywords": []
   },
   {
+   "id": "ad7b3b11a38ef0bc",
+   "title": "米商務長官、フアンＣＥＯを擁護",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vcVhZbXdqYXE4T2x0TC1mLVhfYjlJLS1wbjMxeXVXcmpkMWgtVXBGYVNMMUNYNmk2R05jaVEtbldxSFloanNhRXp3cHdJUDI2ZTlxTEc0MUF0N0N0X2tvcDhGMUJBUUxr?oc=5",
+   "source": "カナロコ",
+   "published": "2026-12-18T01:07:00+09:00",
+   "keywords": []
+  },
+  {
    "id": "a497f3636c77776f",
    "title": "【速報】夜に民家で火事 89歳の男性が病院に運ばれる 風呂場と脱衣所の一部を焼く 山梨",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mVlRZNEdpRlc2R09zeHFQVnJ0dU15emM1c05WRTRycVhMcHYteHc1RERkVHVLTnhPS1RKWDZOa01lenpVZllEOW1fa1lHN25YX284bmtKRFJnMV9XMTc2Sg?oc=5",
@@ -1853,6 +2603,22 @@
    "keywords": []
   },
   {
+   "id": "1efda57cd8225c70",
+   "title": "【速報】「国家安保に弱腰とは言わせない」と米長官",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE85b3FfZjN0dU5palV0eEI2cGJvLWVZcXlSeE5xazU3TUJ3OUs3Tk84YXM2M19kb3ZLaW1WQm1STG5WWXhGdV9oS3JfVQ?oc=5",
+   "source": "47NEWS",
+   "published": "2026-12-18T00:37:06+09:00",
+   "keywords": []
+  },
+  {
+   "id": "1075c190455fe502",
+   "title": "「国家安保に弱腰とは言わせない」と米長官",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVWmtsckpGQi1RNklPUjZvb2Q0OEZMTzhTdlpnU3dCOUFlelJwazFsY2FNWTlwSVM1RDJYdmRXTGJPZzQ1YzNmdUpabUxjbXNNbzRHb3diTUdaWWtkVmdBRnhrdWFPcER0?oc=5",
+   "source": "カナロコ",
+   "published": "2026-12-18T00:37:06+09:00",
+   "keywords": []
+  },
+  {
    "id": "ed33a6ee2634b60c",
    "title": "東京・神田神社で「レシート納め祭」 捨てるレシートが“資産”に",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1QRUtGMEJnOFlIWl9Vd1BRVFdQTnphMDU0Q0RTT1BiWGpjbEhFbWVndl91Y1k4MlFIRXEtNG1vUlNRRGQ4WHVaVHE4N0Y2UQ?oc=5",
@@ -1866,7 +2632,9 @@
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBTHgxREdqdEtLbGUyY2NheUtvbmN2UUJ4VjI5OGYzYkxYZUVLNDlMOEdoREJLcFdEaUtNXzhWWmFYQ05jUE04OE9MNmpfdHNqLU05bkpremp6c0l0VkZicXZqcmJBcjI2V3laRjhaUWRkT3lPZ2t5Y3I3RGlscTQ?oc=5",
    "source": "Yahoo!ニュース",
    "published": "2026-12-18T00:26:21+09:00",
-   "keywords": []
+   "keywords": [
+    "貿易休戦"
+   ]
   },
   {
    "id": "fbd62b6c47cd9f98",
@@ -1882,10 +2650,7 @@
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1YcTliazZFVEJmcG1rRWpTODM1SHdpdGtvbnB6WEotbnZBOHJHMU1fdmhDVm1zeThZZ2dJRWJmMXpGN2dyV2pRYndQTWdtc0NXT2tLZ1RCcEtsLWQ3eUZVVkt3ZldjeDhkX252eWlDdnlYRXc?oc=5",
    "source": "テレ朝NEWS",
    "published": "2026-12-18T00:23:00+09:00",
-   "keywords": [
-    "OB",
-    "陸自"
-   ]
+   "keywords": []
   },
   {
    "id": "16ddb3abd952bb10",
@@ -1904,6 +2669,16 @@
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPUXA0eFZIV0NFSXVweU1takZBM1dGUzdwZWs3QVJaaklXZWctdHNTaG1IcXNFc2RIYkEzaTlobll3REM0MW9kR1A1MFRpRDY4emdpeHl0RVdhVThPd3ZCa3YwRDhlMm1ZSVRRWGtOQ3BBTWVHTXg1QWZMUHNxT0U?oc=5",
    "source": "Yahoo!ニュース",
    "published": "2026-12-18T00:11:06+09:00",
+   "keywords": [
+    "時点"
+   ]
+  },
+  {
+   "id": "cb97fde5706d84a6",
+   "title": "ＮＹ株、続伸して始まる",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JTWoxYk40Wi03ZDVmMXhKRkI1VDZaaWw0LTNzVXIzOXJrZlUwNUVHMU9MaTRfWGx0MWZSMVNBUmd3WFJKczV1LXNOT0VmQ19iN0ltT1VBeG42QnEwQmc?oc=5",
+   "source": "沖縄タイムス社",
+   "published": "2026-12-18T00:05:45+09:00",
    "keywords": []
   },
   {
@@ -1920,6 +2695,32 @@
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4tZEtNQjI3Z2ZZYnlId29UMEFQMUFzZFh4UjhlQ2tUTjZnWEc5UzJSSFp0STRtZmswQWROMHdsUlhOYVgzX05qRm9iZ1UxY3ZKTjhXNkYxaw?oc=5",
    "source": "TBS NEWS DIG",
    "published": "2026-12-18T00:03:00+09:00",
+   "keywords": [
+    "時点"
+   ]
+  },
+  {
+   "id": "db6b75d24b3cddd8",
+   "title": "Suicaのペンギン後継だけじゃない 2026年企業キャラクター新顔続々",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE90M296eUdrS0Q1RE1WOFY2bDJhbHdIU0ZoM3hXb3BWcnNjT0FlZk1sZ2lzeFAyeVYyR1Zfd29EZWtPZWthOGJmdnJHZUpPSk93UzVJRm9RRWgxcTdjSkNLa2EyQ1hfZw?oc=5",
+   "source": "日経クロストレンド",
+   "published": "2026-12-18T00:01:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "79d62d87f61b75fb",
+   "title": "芸備線、バス転換なら利便性向上",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE04bTF4dVN4dGF3TFo4X0VFQlFGLVZfdmRNMy1uZ2hYVmg0dmhLYUpMdEVHOWN6bVlFUEFDR3MtdWtpS1dnQTFhVDJsdGliTXBHc2p5VUhQZUFVX2Q1b29oNGhBT3BTRFIy?oc=5",
+   "source": "カナロコ",
+   "published": "2026-12-18T00:00:03+09:00",
+   "keywords": []
+  },
+  {
+   "id": "0725f34083e8ed3a",
+   "title": "楠木氏が読む～『経営戦略としてのファイナンス』企業価値を高める財務を解説",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1PVlppbGM0WGdnLUVWTkJhLW5ra01XVGctbEU3YWlkbGF4VExfLVFXYWR6RFFjdmZ0VGx5UEhTM3ZvbWZDRkZSRnU2UEluNU1HN3k1ejZsQTRiVG5aX19FRGdtRlc?oc=5",
+   "source": "日経ビジネス電子版",
+   "published": "2026-12-18T00:00:00+09:00",
    "keywords": []
   },
   {
@@ -1928,6 +2729,14 @@
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zWEplTkxlV0dqZmh0bXdDOW5WdENXQ1FQbnJMRFA3VGhJbEVIZDYtMy1WQVBudUNSaUFLdjBXRDcwNDNpanJNNU84UnQwRURReGpwbjJQTndNTGZGTXhvYkVOdjItYXBEV1NOTTBjM3pLOWZ5Q2VMYVJKMmt5NFE?oc=5",
    "source": "Yahoo!ニュース",
    "published": "2026-12-17T23:59:19+09:00",
+   "keywords": []
+  },
+  {
+   "id": "fc54e7a09d9e0b85",
+   "title": "拳銃と実弾盗んだ疑いで逮捕の警察官 銃刀法違反容疑で再逮捕",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE52U3FpbWhVWHZON2dJU0g2a0V5cmxNMVBTMWdNMEdabVRDUmlyVDV2ZHd2VVBKQzdzN0xUSS1McXJxUVZpWFB1a2o3bkhPWUJFcnkzREhmMF85Z0pyNzljamJOTWF0N285bnZsRDItY3hHQQ?oc=5",
+   "source": "テレ朝NEWS",
+   "published": "2026-12-17T23:59:10+09:00",
    "keywords": []
   },
   {
@@ -1954,8 +2763,8 @@
    "published": "2026-12-17T23:55:40+09:00",
    "keywords": [
     "ゴンドラ",
-    "マンション",
-    "作業",
+    "ゴンドラ落下",
+    "江戸川",
     "落下"
    ]
   },
@@ -1981,7 +2790,21 @@
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WbW1ycmJDeTJzYWVVQ3dwUEhYc0lkcXlINmFXVHZiZV9CdF9xMlBoa0c5eU9VaWEydHdPcFR6cTBvcmV6T04wUzhQVldzdm5IUEVtQVdvNHIyZkZOR2ZIUEdqalRaSmQ4bkdpWFRPb2owX0ZVWjdtQmdvUnJZd0U?oc=5",
    "source": "Yahoo!ニュース",
    "published": "2026-12-17T23:50:31+09:00",
-   "keywords": []
+   "keywords": [
+    "上野",
+    "喫茶店"
+   ]
+  },
+  {
+   "id": "f4e4538704d5591d",
+   "title": "【速報】金4000万円相当盗み逃走中 東京・上野の喫茶店で",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXaXpRTDFWVTZWLXpRZVNGWXp3VVhUZV9fbEhMcFoxb1VJTldjSTJDdC0xU3NmMkJrZDVRZWExSGVMRnRqYXZKaWxLVWZKQQ?oc=5",
+   "source": "FNNプライムオンライン",
+   "published": "2026-12-17T23:49:00+09:00",
+   "keywords": [
+    "上野",
+    "喫茶店"
+   ]
   },
   {
    "id": "72c29b7aae2f0a69",
@@ -2007,7 +2830,6 @@
    "published": "2026-12-17T23:47:00+09:00",
    "keywords": [
     "ゴンドラ",
-    "作業",
     "落下"
    ]
   },
@@ -2099,7 +2921,19 @@
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE80T0NOcDF1RXpWdHNVa3dLV2RsbDV0aVhPOFh0M211LW1TSWRGNWNvc2FPeFpWam90VXpOQVJqejlaNDk4VG5BSlpRTQ?oc=5",
    "source": "47NEWS",
    "published": "2026-12-17T23:30:29+09:00",
-   "keywords": []
+   "keywords": [
+    "ウクライナ支援"
+   ]
+  },
+  {
+   "id": "4ee49cb72fdfc6a6",
+   "title": "日本、ウクライナ支援で５６００億円拠出",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9kZGhXVDBiXzNmaDFNakFiSkh4djJ0Tk05cEhuN0ZMa3FrWk5KOTVqZE9zLWhKRkFKM0JFSFJlLXhtQnlEMEg3aFlpMXZySzl3ajNreTZMcWNZUlhiOEE?oc=5",
+   "source": "沖縄タイムス社",
+   "published": "2026-12-17T23:30:29+09:00",
+   "keywords": [
+    "ウクライナ支援"
+   ]
   },
   {
    "id": "66b4247d313f0ddb",
@@ -2115,7 +2949,9 @@
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNFd0UmcwYXBFNVRmSUYzenZ0aGo3MHhZWkZRdUtsd3dFSnlDQ1pnblBobU5oU20xd29NLWZ2emRtQ2hfVGlDcnJIYlc0elBpRFhKQnMyOG5kQ1ctVW1NSDdBNVZ5bDJxTmpVN3g3VkFydDlBUUNTanRMNmxMOXVlZWVuMXRfSFRsY3UzYTBrbzRJbks4R1Q2U1pwQkk5TlRw0gGTAUFVX3lxTFAyQmRDYWUwbGk3MmdNN20wOGRyY2xYSFJzaFBZZzNQems1WERHbWFVUi1KNGNid1U0elY3a19vUXFiSTBPeDBMTDR5d3pQLWktTzlqb3VuUERLdlZ5SGwxbjVPTWdrcGxQbEpkSUR2WmY0T1NDTnlvWm9rZFMtLUNEZXRfalNzdWdmdWVWVzBvTUFVOA?oc=5",
    "source": "ｄメニューニュース",
    "published": "2026-12-17T23:30:00+09:00",
-   "keywords": []
+   "keywords": [
+    "ウクライナ支援"
+   ]
   },
   {
    "id": "607b67a0b82e1e66",
@@ -2132,6 +2968,7 @@
    "source": "Yahoo IT",
    "published": "2026-12-17T23:19:07+09:00",
    "keywords": [
+    "TikTok",
     "制裁"
    ]
   },
@@ -2142,6 +2979,26 @@
    "source": "テレ朝NEWS",
    "published": "2026-12-17T23:18:14+09:00",
    "keywords": []
+  },
+  {
+   "id": "630bb96e266113ef",
+   "title": "Ｇ７財務相、ウクライナ支援を協議",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1pWUhJMmV5RVVEelc4emRFVktBZk9iQngxQnQ3NllDRU1mYU80QTlRNExRMlZacjJUQTRxcXM4Z2VzM0RGNG9Od3lzdG9oblVmR3RQY0JMbUwtRE1MTVE?oc=5",
+   "source": "沖縄タイムス社",
+   "published": "2026-12-17T23:16:56+09:00",
+   "keywords": [
+    "ウクライナ支援"
+   ]
+  },
+  {
+   "id": "17a7e4df237147a6",
+   "title": "【速報】G7財務相、ウクライナ支援を協議",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBVR2Q3bDdQLTcxOENNcWxsR0Exbm1KdUhpYVRKSU5NY3ZOOWVmM0ZMS09nWU9UaEwtYlpSLWt0VEJDemM3SjVRZ1kxYw?oc=5",
+   "source": "47NEWS",
+   "published": "2026-12-17T23:16:56+09:00",
+   "keywords": [
+    "ウクライナ支援"
+   ]
   },
   {
    "id": "a1858ebc8505009e",
@@ -2157,881 +3014,8 @@
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRHFLSDhnbVN6X0swUllxeXNpX0ZrcWx5RHg5ai16SGFDN05Xc2NBYURBR2hCVlluN2V2SlBXUWpWZ1ltUGtBbXY1dWdFYVdESzFGd3cyZ2JoNlpTMEF3SERGNGhJY0FJc2JjbHJjcDRFd1ktaE80Wm1uQlNuTjJvODVma3JqY0wwdVNxc1hn0gGTAUFVX3lxTE9ZZEZNenV2R1diWkNJcUdNRDB2aVFDRmtDWlJzSnNGOEl6QXpyVGppQ1ZONVczdzl2cy0wSHAweklaMXB6eFZNYjlrZEhVQWNsclJSaUk0MUdaR0ZNcTBhNm5nYjBFc0FRUEFpNWxPZVZiTHF1cC1WRzkyRm1MbFFveXRqbmx4V1dfZWtsRzVWU2dvRQ?oc=5",
    "source": "ｄメニューニュース",
    "published": "2026-12-17T23:16:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "c28738459b7be0be",
-   "title": "元テレ朝アナ→トヨタに転職の富川悠太さん 腫瘍の摘出手術を受けたと報告「場所は左下顎骨」腫瘍は良性で「心からホッ」",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PNEJKX2NBdHFLR3h3d21DS1Z2YWRtcVFVUGx4YjVOWEZnZ3JqMjRUT0M5MWx5bXFYNVdxWWUzY1p0cGNPXzhmcnFBXzJTX09vNy1uSjdJTlpndnpzeUZydlZtZGhQRlM2aFloa0lhbjJPdF9qRFlBS05vS2xldmM?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-12-17T23:12:14+09:00",
-   "keywords": []
-  },
-  {
-   "id": "935b5a1ab74e1130",
-   "title": "ＮＹ円、１６１円台前半",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9yVk9QdWh4bm5IRDRaUy1qSzBkaHhkRExzYWxYRkhraFZ6QUVyQkZmNlVfM2ZJQ0hQNFZvclFNc3lvN1I4WlNXS1dReWx0V29ONXFLOV9BOEZ2NS1YNnc?oc=5",
-   "source": "沖縄タイムス社",
-   "published": "2026-12-17T23:11:08+09:00",
-   "keywords": []
-  },
-  {
-   "id": "4db21c1067ece746",
-   "title": "G7財務相がオンライン会合",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdVJhbGxJZ09vaVV0X2tXS3BFc293c1RQaVF2MVZIbVZpNHRwZ0J1ajZMakhRMWtrWnZ3d1U1MWlTRzIxZUdNMWNkVXVjSGhrbmVLSFppei1WbHY4NVFaak5pVHRFVUJEbU9LQ3hWeW41SXE3bS1TN3g1N0ZMZHZKdGtGZkRjUVhwZWZkeHR30gGTAUFVX3lxTFBCUzVBRjlsX3RsaFFtWmxuM0hpUFBHd1Q4el9mbTNxd0NTa2pqcktCTE9YVEItQ1hNQlhxeG9xcVdqdXd6aTNiMHNGT3BRXzU0Z2p4RDJlUnBBSkxLQVVKalQxTEExeFhvWFd5bThlMlEzcVdDVk9Vek5iNkVsNmFtQ1VrNGdBc3ZMYWN3eC1HSTJGTQ?oc=5",
-   "source": "ｄメニューニュース",
-   "published": "2026-12-17T23:11:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "e1b724f02a081578",
-   "title": "65歳～74歳の「前期高齢者」を「現役継続世代」「円熟世代」に？ 名称見直し案が示される 厚生労働省の審議会で",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBra2hIWXQ0WTJRRmRCeE92R1llTmF1T3FMTUpvdFp6X185d1BiWHRpWWkzQTl2T0ZWOHV3TDZtQ090VTd1TmNOSEYxMV95TDZXekEwUjR5VQ?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-17T23:09:23+09:00",
-   "keywords": []
-  },
-  {
-   "id": "6c590d813ce847d6",
-   "title": "甲突川河畔でイチョウ色づく | TBS NEWS DIG",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE42RmdISXJ3TGhQX2tvTjkybUUzWEM3bzY0R1FmWF9HTmVsWHFEMlp4bzZ2bHFIcy00REpfQ0lDX0E4REdESllEbHZ5aTBvUWx1N01fUE9fS2xybFRM?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-17T23:09:16+09:00",
-   "keywords": []
-  },
-  {
-   "id": "a5b80ed1bc5b15f7",
-   "title": "TikTokに制裁金約3300億円 欧州委員会「子どもへの悪影響を放置」",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB3Y05GdDdVTWZJOVhRb0pQN2ptQk5MWVB5aUNUYTlzX1BPT293SjZSWHNaODVxYlBIekc1OU5NUUFCNWdrUG8tRERpYUY4V2xLNkwyWERQanU2TUFMcWtmV3FuaWtldkRldGUyOF9DYm9faXNzUEJKZWhR?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-17T23:00:24+09:00",
    "keywords": [
-    "制裁"
-   ]
-  },
-  {
-   "id": "fc753e20018a91f4",
-   "title": "東京・上野の喫茶店で金の延べ棒4本、4000万円相当盗まれる 盗んだ男らは逃走中 「本物かどうか確認する」 金の取引の最中に犯行か 警視庁は窃盗事件として捜査（TBS NEWS DIG Powered by JNN）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CTW92WklPVHgzR2ZGMGQ3Ym9FZ2g3cVhSZUwxd3FSc0N3QUFMX1RmM0wwNkV3NGJKUDdhbEZldlFmOXBlaGQ4VDV4aDlucjV4YU9rdERqc2dlV2dscUU4el9iRU5mbzk0RExhbWdEQjZkWmhoX29uT1cyQ3N0RWc?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-12-17T22:56:10+09:00",
-   "keywords": []
-  },
-  {
-   "id": "d0954ba8091cdbea",
-   "title": "東京海上、企業のサステナ開示状況を診断 経営戦略との連動分析",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45bnE5ZjFSODdPb3BjTjZwU3c5aGlHRnNVSTlYaUR5d0tONVJoUGFEQ3lnZzdVYmtPSWlHNkxfZFctMUwyRWd1Vi1TYnZjd3Bnby1HaVRiX3lrRWVadUZ3NFY1VTg4SW4wWFQyag?oc=5",
-   "source": "日本経済新聞",
-   "published": "2026-12-17T22:51:39+09:00",
-   "keywords": []
-  },
-  {
-   "id": "851d5975fc522f73",
-   "title": "Oracle、月例更新でのべ305件の修正パッチを提供",
-   "url": "https://www.security-next.com/194378",
-   "source": "Security NEXT",
-   "published": "2026-12-17T22:51:14+09:00",
-   "keywords": []
-  },
-  {
-   "id": "662a193a7dcf5457",
-   "title": "東京 上野 金2キロ「持ち逃げされた」通報 窃盗事件として捜査",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261217de93353",
-   "source": "NHK 主要",
-   "published": "2026-12-17T22:50:34+09:00",
-   "keywords": []
-  },
-  {
-   "id": "1977a920171a829d",
-   "title": "非公選制の貴族院廃止 英首相計画",
-   "url": "https://news.yahoo.co.jp/pickup/6606621?source=rss",
-   "source": "Yahoo 主要",
-   "published": "2026-12-17T22:49:15+09:00",
-   "keywords": []
-  },
-  {
-   "id": "99bfea3c63452a68",
-   "title": "金の延べ棒を持参 市に1.5kg寄付",
-   "url": "https://news.yahoo.co.jp/pickup/6606620?source=rss",
-   "source": "Yahoo 主要",
-   "published": "2026-12-17T22:48:46+09:00",
-   "keywords": []
-  },
-  {
-   "id": "c92413b6bdc4b37f",
-   "title": "EU TikTokに最大規模の制裁金“中毒性ある設計 心身に悪影響”",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261217de93347",
-   "source": "NHK 経済",
-   "published": "2026-12-17T22:47:37+09:00",
-   "keywords": [
-    "制裁"
-   ]
-  },
-  {
-   "id": "f853e8d92c5141c1",
-   "title": "ECBが0.25%利上げ決定 今年3回目",
-   "url": "https://news.yahoo.co.jp/pickup/6606618?source=rss",
-   "source": "Yahoo 経済",
-   "published": "2026-12-17T22:46:01+09:00",
-   "keywords": []
-  },
-  {
-   "id": "0d44e54ad258954d",
-   "title": "「誰かと思いましたよ！」国生さゆり（59）、最新ショットに反響「眼鏡がお似合いです」「めちゃくちゃ可愛い！」",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9yakowYnNDOThhVmRlc3E3ZS1NMUFFbnkwY0FuUTZjc3M1NXpUUm5MZnNlOGFTYWNWaDZlbXBtdVZ4cWUyaXM0TXRNQkZCcUZUb3UteUtQNHZCVTR3Mm84TVEyRFZvTTBOaHVjLTlkMmo?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-17T22:45:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "a5d7573e96e44294",
-   "title": "小泉防衛相「１０月にも報告」",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMS2xQQ0xpM0hfNVBzcHJvSEFvcThodFNQM2lRZ0ViUUtxVzB6c2FFd0l1MVA2VnpJdjNCaE9WcXYzVlZYSjZaQlltQXh0U2JiN2FrcGR3?oc=5",
-   "source": "八王子経済新聞",
-   "published": "2026-12-17T22:40:05+09:00",
-   "keywords": []
-  },
-  {
-   "id": "994be718a7990d14",
-   "title": "ECサイト「Just MyShop」で個人情報流出の可能性 - ジャストシステム",
-   "url": "https://www.security-next.com/194213",
-   "source": "Security NEXT",
-   "published": "2026-12-17T22:31:32+09:00",
-   "keywords": []
-  },
-  {
-   "id": "d608e2527fab9491",
-   "title": "なでしこ浜野＆松窪が「初の同時先発」で“超連携” 絶品スルーパス→ドンピシャクロスの決定機演出で脚光",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SUXhaOUFFN0FuTldfLUE5TkxITng4eVBIU2d1b1FRMFYtWS02VnIyZzFBYWxRMUUtMlVqOE5JSG02d2lnVEJVM2tTcllpTE1KMGU5ekozUWpDbnhQajRicXh4VHVOTzJmYnUzcUEyZVo?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-17T22:30:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "a2bbbb174c29efec",
-   "title": "欧州中銀、０．２５％利上げ＝今年３回目、インフレ抑制目指す",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBFdDV5YzBYWVFMaDlPczNjX2MtQVNJUDVtaDQ4T0VVQy1MT18yQjlpQnFXM3ZKNkJTSlJxTERqVWlSRmp3VDkwZ3FKRHhOVzM2MmZ6YQ?oc=5",
-   "source": "時事通信ニュース",
-   "published": "2026-12-17T22:26:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "874fc822e04d597e",
-   "title": "1月にかけても暖冬傾向変わらず",
-   "url": "https://news.yahoo.co.jp/pickup/6606616?source=rss",
-   "source": "Yahoo 主要",
-   "published": "2026-12-17T22:21:05+09:00",
-   "keywords": []
-  },
-  {
-   "id": "3abec858e1ab67bb",
-   "title": "SBI子会社が情報漏えい 不正アクセス、地銀影響",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE96bmtKemRyVjRjZksxXy1tR0ZVMk15MWFwWlhoTWR1M2NiTmp6d1M1b29PdFNTX0N4TTE2Z2hZak9tSkhJeFJGNExQbw?oc=5",
-   "source": "47NEWS",
-   "published": "2026-12-17T22:17:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "8afd56de3361a5d3",
-   "title": "伊藤大海、メジャーへの夢と日本ハムへの強い思い カブス入団決断の裏に“葛藤と覚悟” アメリカの大海原で第2章へ",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhTDl5b3lDX1pER0hySVpaakhfMVBqUVpUMThRMTdpVEl5dGNUT1hEOFY4bHI5azE1YVdvQnB3c1Y3TGxHVW9MUU5qcm92cHlEZWU0ZFg2WS12VWdvZmE2TVhTVTlBdF82cnRzU3h4VjM?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-17T22:16:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "41cb23d37965aab7",
-   "title": "イモトアヤコ（40）、息子と沖縄旅行を楽しむ2ショットを公開「なんでこんなにカッコいいの」「息子っちイケメン」などの反響",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4QUZtMjNodEktdHRQb3Jibnp2STZCZTI5R01NanFBTVhrdTNaUEhEZnQwUGV4N0U1V2VuN3FzZUxId2QycG14LS1DcU5PMWVfVnVyRUFjdExoUTVGWDl5UC1leUJCSVlOTE1HVGlZaUQ?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-17T22:15:00+09:00",
-   "keywords": [
-    "息子"
-   ]
-  },
-  {
-   "id": "95d6de29eeab36e3",
-   "title": "滋賀・高島で3台絡む事故 4人けが",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE85dlZEUlAxWmNqbnZ4R2VSSkNfcFI1ckN0Tkd2a3NETmVXU1puWnpaU2tOenJraWstNmN6SkQ0Z2M5NXRfaXBaUmJvRk1WQQ?oc=5",
-   "source": "FNNプライムオンライン",
-   "published": "2026-12-17T22:14:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "594df6fa20ababd2",
-   "title": "【暴風警報】北海道・奥尻町に発表 22:10時点（TBS NEWS DIG Powered by JNN）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SMjlnTUcyaG0wZmpqcUZUWUdYX1JGRlN5R3FtQVU1dnJHSXk2UW1nTzl2U3ZFbXl1RHhnaGllZmhyd0ZLcjhKRlNMRXp0QVBqcl9YaHVremRUc0Y2bzE3X2tIc1pscmZJWERsM2JBYktLOXRwNUlKTmFRNklyQVk?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-12-17T22:12:17+09:00",
-   "keywords": [
-    "暴風"
-   ]
-  },
-  {
-   "id": "0663c5e7042ed564",
-   "title": "個人保有の金融資産、過去最高の2522兆円 「現金・預金」6期連続で50％割り込み「貯蓄から投資へ」流れ浮き彫りに",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNGN4ZFZINjdSN191Wm5NdkdrN0wyX1Uxa0U5eGhrTlowRmZrUUVnV1k0eEFYTjBzM1RVR1p6RkJ6N0U5R0M0VG9nbXgyRm1HTXUzbWdQSFZOTWFQNnBHYS1QV3lWNnVxd1A1Z052Tml6ejZseDJ0OEZSXy1WLVQ1U3VGdGVDVF92bVV0VExR?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-12-17T22:05:31+09:00",
-   "keywords": []
-  },
-  {
-   "id": "af427f3437c31c01",
-   "title": "【速報】愛媛県沖で墜落した小型機から救助された乗組員3人の死亡を確認",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1CSGt6czVCWXd1LXZjeU85YWcxZURlVkxlMC0xTGpLX1I2bEdLRmlEdGFqV3ZEa1pPNi1SSVZjVnp1T05xY2VJY0xYRlNxSmhxVngzQlRMUnN2NmpuN3lpZ0QyRUJIYXB1TlllbFF3OThWQQ?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-17T22:04:13+09:00",
-   "keywords": []
-  },
-  {
-   "id": "80bc0c96852c14c9",
-   "title": "富山市女性襲撃事件で中国籍技能実習生を再逮捕 別の知人女性への殺人未遂疑い",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE42aHZIR3JQaExka0hKZVdXdk41ZDd4YUxKUHE5Mkk1ZDRvX0FHY241U29Cd1ROblh3QTJMMV9iREQ0UWFnQm9JaXJoREZraU8zOTlkajMxZGc0UmRqNmVpNzZVbjZGei1nMXpFS1A5RUZCQQ?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-17T22:01:51+09:00",
-   "keywords": []
-  },
-  {
-   "id": "341331b823807536",
-   "title": "ローソン 調理ロボ50店に拡大方針",
-   "url": "https://news.yahoo.co.jp/pickup/6606614?source=rss",
-   "source": "Yahoo IT",
-   "published": "2026-12-17T22:01:24+09:00",
-   "keywords": []
-  },
-  {
-   "id": "f68bc201e0f5091f",
-   "title": "城山ホテル鹿児島 イルミネーション【イルミネーション中継(3)】 | TBS NEWS DIG",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1YYWh0aU1KSnJSdnh1bm90YVdCT3djS2pjNHBPZWhVWHIyYzRUUk1RakJ4SnlVaklkME54dmRxVWRYaHQ1a1M0TWp6aVNWNHVGVjAzYU9ybFljUElQ?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-17T21:59:11+09:00",
-   "keywords": []
-  },
-  {
-   "id": "32117ef7dc3d5207",
-   "title": "【さらば青春の光】250万円の腕時計 東ブクロ“店員の一言”で即決購入＜芸能動画＞",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfT2dLaUdyWGIzVUZrR3A5akdsU0lRbGZDRUdGdkxraExCWnhPUEVFVVotcko5dW9fMm5SZEZPTDZiVGhwS2xNcDNaNHl4N1NJczJSRGw1MUp1ZEdQQ1ppYWZ0aWZUU0RZOG1XT0NDY28?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-17T21:54:43+09:00",
-   "keywords": []
-  },
-  {
-   "id": "8cc41b70e8894965",
-   "title": "今年度税収、初の９０兆円超 新規国債、来年度は４０兆円程度―政府",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2RS1OeWlNX2xrdmRTTzRQZXFFNDQzR3p4N3M0X00xc1BFaTRfc3RXVzZFeGNicW41MjU3NFZ3aG13b1Nod0pCbHlpSlZkblQ5b0tWZFc2SXZyLU15MUVReXZoZw?oc=5",
-   "source": "時事ドットコム",
-   "published": "2026-12-17T21:51:00+09:00",
-   "keywords": [
-    "税収"
-   ]
-  },
-  {
-   "id": "1353e0457d507bbf",
-   "title": "Da-iCE工藤大輝「僕のことをライバルだと思って叩き潰しに来る人がいてもいい」京都芸術大学の客員教授就任",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOdzFZQmFSSmp0UUxtN3U3a0NUSHR1REItODlucjJJSFliMTBzYkhYTmFjbTZQUjMxREozR1FLX29weHpFZ3hOZmR0NWYtWjdSU2l5RTF6eXVQdHRtdHF5cUpiUnczVW5DR293Y1c4NDM?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-17T21:49:00+09:00",
-   "keywords": [
-    "就任"
-   ]
-  },
-  {
-   "id": "8e30ff884caf07f4",
-   "title": "隊員逮捕 陸幕長「重く受け止め」",
-   "url": "https://news.yahoo.co.jp/pickup/6606613?source=rss",
-   "source": "Yahoo 国内",
-   "published": "2026-12-17T21:44:47+09:00",
-   "keywords": []
-  },
-  {
-   "id": "2f49103156e7f582",
-   "title": "SBI子会社が情報漏えい　不正アクセス、地銀に被害",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNc1l1MnNCYjlCeEdRbllRSGFkclZWQ0RfZFI0eDJIcXlOajRDNVlYS21xdVJfX1p5NE1tZlZ0Q1pIMVpNOVVJV0NZQmNTTDdFaTVTWkpYcmNaZ3kweG5fRTFiQlFuM2hleTVpc01ZeW1JV2ZZZXZqSmFxVVV0TjNxSWlFOUw3Y2Y4ZXFCWEJR0gGTAUFVX3lxTE9aRFdHanV3blJfVFUtd1REaXIxclJwMWZLVm5obDg5cklaRjBUaEZkNXVFTml4ajIxQmtXYWZVOHNOMnd5ZXJ4R0ZxN1FvOVBtcGZZOXVWSFpkVmVFNzBzbTM3V2cyUlN2MngtaFFKdWlObk5rNkNlS3VzWWpuSHRDR09IaTJyLW5uaFRJOVVZVU83UQ?oc=5",
-   "source": "ｄメニューニュース",
-   "published": "2026-12-17T21:44:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "0cc754f9c52928de",
-   "title": "福岡県議会“ハワイでゴルフ3回”証言 第三者委に訪問報告なし",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261217de93357",
-   "source": "NHK 主要",
-   "published": "2026-12-17T21:41:44+09:00",
-   "keywords": []
-  },
-  {
-   "id": "4e86db8535e53d42",
-   "title": "化粧品販売「シロ」 クレジットカード番号全桁などが漏えいか",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261217de93360",
-   "source": "NHK 経済",
-   "published": "2026-12-17T21:31:43+09:00",
-   "keywords": []
-  },
-  {
-   "id": "39b5335879791592",
-   "title": "金の延べ棒15本計1.5キロを匿名市民が寄付 3100万円相当「道路や下水道のインフラ維持に役立てて」山口",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9OOHZPbnFYaXZGZHQ5N0xaRHRDLWJQaWRPUTJ3UzNpcUIyWUJLZ3U0R0lCcmRpQW04a3FxVzlQSEEybWhaU2RkQUpJTjhXcFB5LW4yQUxNRQ?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-17T21:30:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "aeafc20b158d1f40",
-   "title": "「ゴール前で食らいついた」谷川萌々子の“210秒先制弾”に現地メディアも興奮！女王バルサ相手に「頭ですぐさま反応」【女子CL】",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MaGNUeGVsR3BHTmROUHpjbjg5bHIyYTJJcEUxYWtYM1BaNU9BTlFybGVFaF9DTjFSMmxFOEtsWE9nRVJRdjRYLThvTFJrNXh1UENvYkVjbTBVOFlXWmtKeUFVSEtJQzJUTlJDYkkyWHQ?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-17T21:30:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "99b1224ff51661cf",
-   "title": "高級ウイスキーなど代金1000万円相当を詐取の疑いで逮捕の女性を不起訴処分 東京地検",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9scVpoVXNlUFRDclJCSzZIR3hOSWMzMEZwdVF2ZVlRaUItQmxCYUt1OU1HdmVQWFdfVGQ1d1EyNDZBdHdrVnpZYXpaM3lRZkpXbEo4U1BMSm93LUNLWnZjUTNMZ1pvMzYwR2twaFEwakwtZw?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-17T21:28:48+09:00",
-   "keywords": []
-  },
-  {
-   "id": "833a0964df709a27",
-   "title": "インフルエンザの患者数が2週連続で増加 前週から112人増の1161人に 「警報」と「注意報」は合わせて5つの保健所管内に発表 青森県",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpU1NBaUhEUjR2TjFpVTNmQm40dHA2ODNkY0hsZURONDMzbEw2U21fX29nOEdVZlpTeW5hWk9VNkdxeGtDeE00bVRvUkNaRkl5M0Q0SFh2TUFLSlBaM2JrbVhFZks?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-17T21:27:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "e759e9a5c8893cdd",
-   "title": "18日に与党税制改正大綱決定を確認 自民 維新 税調幹部が会談",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261217de93338",
-   "source": "NHK 主要",
-   "published": "2026-12-17T21:23:35+09:00",
-   "keywords": []
-  },
-  {
-   "id": "8bf0282d2e322ee5",
-   "title": "SBI子会社、不正アクセスで情報漏えい",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYXJCaThkdUJENVpndTAwMUxvRm92bTNSOC1IRW5MTDFyNlROMG5oYWdTVV9tRjlYMTB5QXFLMzItd2pXOUxvVDlQM3c1UzZsNUlKWmNLOWlFaWs0QWtucHpQVkNFM2tOZFg1UVZ3anJmZWVvUTNySlRScXIzTFcwUnJNWldubUhYQmdWczNB0gGTAUFVX3lxTE9wcFBJV3RreTVoWWdJTE5OclZzbkQ5aUxUM1lSUnRmMmVUbmxKUEhoZUJ2NkljWWZLN1BWOTRaVjBPU0g1ZWNZckVGbXJGUGJZWTF1LTFhT3JSNGw0RHhqV2ZkQ2ktTURYVkxIYlVnYWJoZDZIcXVmbEhLcG5fQnFJNGNfTHdrcTNGTlJqaUNoeEtMOA?oc=5",
-   "source": "ｄメニューニュース",
-   "published": "2026-12-17T21:23:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "2f27917e1916c747",
-   "title": "南砺市で整備中の「プレイアースパーク」開業延期、2028年春へ 中東情勢で資材調達に遅れ",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5HSzROUjhGX1R3V29FQ1htTEdpaEtZLU5ueElKaDVNZzdMb2U2OGt6Tm1xMjIwRGF2c2d5ZkxYcVBwY1h3Qm82cnJwVlZJQQ?oc=5",
-   "source": "FNNプライムオンライン",
-   "published": "2026-12-17T21:20:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "010cb4e71c888620",
-   "title": "「ゲレンデには全く雪がありません」富山市は12月でも初雪なし、県内スキー場が相次ぎ営業延期",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBKcm93S1NUU3lSREM3NTN4aE5zOXotWWJadUxYakNSeFZ5cmJrVGVMMWtBem5VcUhYeXJTUUZpX2hSX3A3S0E0UlVZRXl2QQ?oc=5",
-   "source": "FNNプライムオンライン",
-   "published": "2026-12-17T21:20:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "105b91e30480c102",
-   "title": "ゴンドラ3人死亡 ワイヤ切れたか",
-   "url": "https://news.yahoo.co.jp/pickup/6606611?source=rss",
-   "source": "Yahoo 主要",
-   "published": "2026-12-17T21:19:19+09:00",
-   "keywords": [
-    "ゴンドラ"
-   ]
-  },
-  {
-   "id": "43f7cb2bbda32d64",
-   "title": "日立・東芝 台湾新幹線車両を追加受注 12編成およそ1240億円で契約",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zdWl0WW5haklaV0liajJMNlYzdm1DUTFXQzZVSmo0M3RBdWFLUmdkYjV0WmxJNHA0OVVqdG1HcmxXNUF4cDhzdnQ0Tm5JNDJrajIzcGhDRVQtaDNGemotZld2Ml9zX2tySmlZYUV6WnNQQQ?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-17T21:17:49+09:00",
-   "keywords": [
-    "契約"
-   ]
-  },
-  {
-   "id": "56304228f975f108",
-   "title": "ポイ捨て条例の制定に向け過料の適用方法などを議論 東京都",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1VV1BNMFdLRWlyaWtlTGVuUFB3RExYU0xZMWszM3AxZjNxNnh6cWZRMGRnUjk1eVZ6aUpHR0dGNUl5WVRPZlRYY3Q2MzdGYldSUjdxZzVuZXdOMmE3cFRWX05GUzhmWHNPV2hTek04elVidw?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-17T21:16:32+09:00",
-   "keywords": []
-  },
-  {
-   "id": "f7dd3d642f13239d",
-   "title": "国の税収、初の90兆円超えか 法人税の税収伸びたことなど要因 昨年度は84兆円あまり",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UTHkzV3c0V003cXowbGRYZUNyNU1XX2RPZUdmV1pQMWt3MnRjWlcybXVwTDA3Sm5wS0dQY28wMHJacXlVZ3BFZkRFU183V3FzM0ZNTWlfN3EySmNVVEdEWnEtd1Y0Mkg3MnpJaUYwS3c0Q05UcndWUlhGa3BHVWs?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-12-17T21:15:36+09:00",
-   "keywords": [
-    "税収"
-   ]
-  },
-  {
-   "id": "65450fa8d3553874",
-   "title": "自民都連「参与」に就任の小池知事、選挙への関与は否定 「まちづくりの参与」を強調",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kajBnOHQtdW44bUtyMGMySWVQQ1QyZ0dYMjNGck45am1TaEdYall5SDhKR0I5QkpjWk9tYmd0c3Qwczg5Vl9wcjRySGZPVEtkMXRWX2M0cmhJYkFwalVGeXNGdGE?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-17T21:10:33+09:00",
-   "keywords": [
-    "小池知事",
-    "就任"
-   ]
-  },
-  {
-   "id": "a0d097ae182480a8",
-   "title": "自民都連「参与」に就任の小池知事、選挙への関与は否定 「まちづくりの参与」を強調 (TBS NEWS DIG Powered by JNN)",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeHJXYktfU3pHOXFvajRjZW8tcFpXLWtWeWpxNnlKSFoycV9Wb0stYTdPRVlrVnV6cVY5NU5WYUwxNU45NVFuM09MM2JXQnpSUzRDSHpKYmE5RWd2YWdpX0E4cURYRUF4MHI1Z3FJSFo5c3htRU9wMFpON3ZsNUpBMkR1d3drdTVVVGRuX3ln?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-12-17T21:09:58+09:00",
-   "keywords": [
-    "小池知事",
-    "就任"
-   ]
-  },
-  {
-   "id": "ed15e5e85f8d92a0",
-   "title": "宮崎神宮で新嘗祭 | TBS NEWS DIG",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xQ3prVjV3al8yZ1FfaFRhNjBaY0x0MlkwNkFvajdpQTdlZTBMTGxkc2JVenZJQ3Q2aHJHcllOTnI5M2xBeEJ5Xzl5LUc3NkNLQk9fM2N4S1VjcW5P?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-17T21:08:55+09:00",
-   "keywords": []
-  },
-  {
-   "id": "1da92a5d293e346e",
-   "title": "データセンター共生指針を27年半ばに公表",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSzNtdWVCUG1mbG15bFlZWk1WQXlqY242U2RqVVZ5QXN6MFkwOEVkRlJBc2ltQnlUUmIwaHZjblN6dEsyNXhSaHJHUXRsbWxUSVlnZTJHZ0lmek12b2dxZkVQNjZPZXQtZGRoOW42b2dZUUNtelRPSGh1Rm5vdzlxQUd4UUIydlpadlg5OGNxT0NLOE3SAZMBQVVfeXFMTkszbXVlQlBtZmxteWxZWVpNVkF5amNuNlNkalVWeUFzejBZMDhFZEZSQXNpbUJ5VFJiMGh2Y25TenRLMjV4UmhyR1F0bG1sVElZZ2UyR2dJZnpNdm9ncWZFUDY2T2V0LWRkaDluNm9nWVFDbXpUT0hodUZub3c5cUFHeFFCMnZaWnZYOThjcU9DSzhN?oc=5",
-   "source": "ｄメニューニュース",
-   "published": "2026-12-17T21:07:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "6e79bab7f6615b58",
-   "title": "成田空港利用者に防犯など呼びかけ 警備犬もパトロールに参加 千葉県警（FNNプライムオンライン（フジテレビ系））",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hS2xtRGtNWmpTaVJpaE5xMjdzS1ZkeWYyM2xsX3Y0aC1oNlRXRkNXTV9WMDdxRlJUcFQ1cWpSWTFSWi1Fb0NmbnJ1SjctcENfV044UkFRRVNjQ0d4U0pHMFhGNmJSOTV5VG9Ma3kxSDRSTkRTdHZ6WHJ0MGY0a1U?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-12-17T21:03:23+09:00",
-   "keywords": [
-    "県警"
-   ]
-  },
-  {
-   "id": "6cf677b0d9652ad6",
-   "title": "成田空港利用者に防犯など呼びかけ 警備犬もパトロールに参加 千葉県警",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBVZTctY0xmbGVKQVUxVUlWbUV2d3hmYW1uaUxIODVRaThVUFM0S0R1MXVZWGxmUVllQWhwTlpoNXJub09Cb3lqOTFMNXhZdw?oc=5",
-   "source": "FNNプライムオンライン",
-   "published": "2026-12-17T21:03:00+09:00",
-   "keywords": [
-    "県警"
-   ]
-  },
-  {
-   "id": "c7d17c89421c8051",
-   "title": "【北広島市】来年度予算を一部削減_「Fビレッジ」関連事業の負担増に物価高騰の影響→JR新駅建設への支出を巡っては市議会でも意見が分かれる_市民からは「子育てなどもっと手厚く」〈北海道〉（FNNプライムオンライン）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uS2dyS3gxZU95T2ZXNHk1OHE1RDh4VXY3QWhkTWM2eW9idzhINnJ6NHdQWEs0Ny1Ta3J1TUw3RjhqUFFOUUFEZUoyX2NHdFA5TWRKWFBLS2t3bEprXzN3VzY3M2l1Wl9jR0ZJMndUUjhzVHJzbHFHbnpYdEp1TFE?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-12-17T21:01:21+09:00",
-   "keywords": []
-  },
-  {
-   "id": "c800edf0db862969",
-   "title": "【独自】27年度予算案140兆円超 最大更新、税収90兆円以上",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1WWmI1dUpveFBSRk4tUU1KM293SF9xa29GTjBabWtGalRKYVhCV1VLczBwY2hyX3pXMElRR2tDclZmQ1pkTTY5VUdnYw?oc=5",
-   "source": "47NEWS",
-   "published": "2026-12-17T21:00:39+09:00",
-   "keywords": [
-    "税収"
-   ]
-  },
-  {
-   "id": "466729009686b8ff",
-   "title": "【北広島市】来年度予算を一部削減＿「Fビレッジ」関連事業の負担増に物価高騰の影響→JR新駅建設への支出を巡っては市議会でも意見が分かれる＿市民からは「子育てなどもっと手厚く」〈北海道〉",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0yX3VtWEFOcHAwV2d6elFjdGVjTmY5VXVCSjd2Mlh4aGU2UTVfTmdpYlpZN1p5RHQxWmI5U2tkTG5ZcXBkWjlaRzlxMXNMQQ?oc=5",
-   "source": "FNNプライムオンライン",
-   "published": "2026-12-17T21:00:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "a6b62733b23bdd08",
-   "title": "中国商務省 米中の「貿易休戦」延長する方針 期間は明らかにせず",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE80dXdEbnI0blhFU3RuS2ZFOXlHUFJkeUNRSllZNE9Ib1NhcVJJYXoyUm9qVFZoQUZkSWJfaF9lUE5aVjNGMi1fRnJKbjlSbDd5bVlaTUxOcWl3eWtiVGVTc0R5U19DanlyR25jZ0ZCSTVjNW5TUE5xT2d3?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-17T20:58:33+09:00",
-   "keywords": []
-  },
-  {
-   "id": "df2f818cd9303c19",
-   "title": "小池百合子都知事が自民党東京都連の参与に就任へ 総務会で人事決定 2017年に離党（TBS NEWS DIG Powered by JNN）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sN2o1UXUtNmVXdnZBTXFnZUx4a1NpUjJ1cW9Mc184MDhaalB5MHBPMkhxaGltcG1mSUY4cGM4YzZPbHU1UXk4OVM0UWpJUm12ZHVxNThtQVR6UXR0bkcxM1JWZGhRaVZGd21ZMXY0Sm5Na09uMTNtZ2pRMW81Ync?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-12-17T20:56:04+09:00",
-   "keywords": [
-    "就任",
-    "都知事"
-   ]
-  },
-  {
-   "id": "9396d8aa20163ff5",
-   "title": "小池百合子都知事が自民党東京都連の参与に就任へ 総務会で人事決定 2017年に離党 (TBS NEWS DIG Powered by JNN)",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQzJob2szZFFHUW9QeEpqaEFqeWMxeWlCS2c0OTJCMF9aNWJ1NmZPYlJPUlIwYU5ENzBXVXkycWZjVGU3V1FZYnNPdzNUQmp6R2JYbi01LUVJTHBCcEdGVnlYX0IzYzc3QVpRY1BlT0V2ZS1YQi1makQ5YlNyR2xMdFg0WXNNRzNTMEc4aGZB?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-12-17T20:56:04+09:00",
-   "keywords": [
-    "就任",
-    "都知事"
-   ]
-  },
-  {
-   "id": "9ca47877db8b294c",
-   "title": "委託先が個人情報を再委託先へ提供 - 協会けんぽ",
-   "url": "https://www.security-next.com/194349",
-   "source": "Security NEXT",
-   "published": "2026-12-17T20:55:13+09:00",
-   "keywords": []
-  },
-  {
-   "id": "1258f14edc598bb1",
-   "title": "◎新幹線追加購入で調印式",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4wTUhoYjJhenpsajhTQ1R2MS1ZTHJ2X3dBckdkSjN4ODZLanRvbzdUQlNaN01JeHZPeV9BWVJjRk1pU01UMFFpMTBBTDhIMEhpWDNhTw?oc=5",
-   "source": "時事通信ニュース",
-   "published": "2026-12-17T20:54:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "dc801ce082044d42",
-   "title": "小泉防衛大臣「責任を逃れるつもりはない」「出処進退は自分で判断」 現役自衛官ら5人逮捕「極めて深刻、最大の危機感」",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeEJmQTBfc3JrVmhxS3EyMDJISjZIZi1OM3MtVzY4TmF1Tng0REYxY0lWT210endFeWJuaE5sR0VSNVNibm9OWlVqY1BCQWVpOVZjWkp4OF83ZGZ1RXlYWHFMME8wa2JPbUNZa2tKemZubTdPeFNKUDNzdTREU3VHR05TaHJFRFFibGZXQndR?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-12-17T20:51:24+09:00",
-   "keywords": [
-    "危機",
-    "小泉防衛大臣",
-    "現役自衛",
-    "自衛"
-   ]
-  },
-  {
-   "id": "03ce97f52e2383ed",
-   "title": "「女性が水路に落ちて意識がない」住宅街の水路で85歳女性の死亡確認 事故・事件両面で捜査 佐賀市",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBJenplSjJBY2xKd0xJZ2FROGZndmNrcm1FSmlsZEVweHpyYXd0NWJCNi1UQXdXUXdzZnVMTjlGcEhWUWw2VHA3SW9pQkJuZzd0SnhnZ0l6Zw?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-17T20:44:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "a8ffc4c28e2cc566",
-   "title": "木村来士が活動再開を発表！「全身全霊で頑張ります」10月に体調不良でミュージカルを降板",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OVmpFdkZoY28zRUdnOC1PeHRFZno2S2lSQXBHelFBR0EtcHZweU5KSmpmMGlvcWYwdjFZRWoyRldqYzFpVUdPU0xMX2pqZkRCUlYxcUNVNHV5YTh6NmpzWURzVnlEQW0ycmN6bnotSzI?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-17T20:40:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "785cdfa84ebf78ca",
-   "title": "遺族「息子は殺された」「加害者はきちんと責任を」 “私的な訓練”陸自隊員ら5人逮捕 駐屯地周辺の住民「私的訓練はやり方が違う」「ショック」「見えないところでまた行われるのでは」「トップは説明を」 (FNNプライムオンライン)",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ1c3WUh2WVc2UXNwVHJxcndJZnhGUWplQkVlRzZub0prVTJpdmdVTWdVMm9KdjBnM0hUaVBMSUNXNmpQYktjd2dkU3dyaGdsTG5lcXZpalZNbzctclVWRkZXdzNuaThhWGVLdlR3NlZTQVpUNHRtMWV5X1p1WmhmbmZlSEdsUFFfalA4MFln?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-12-17T20:36:25+09:00",
-   "keywords": [
-    "息子",
-    "陸自",
-    "陸自隊員"
-   ]
-  },
-  {
-   "id": "a9892af207e3cb15",
-   "title": "河合の契約解除 自治体にも影響",
-   "url": "https://news.yahoo.co.jp/pickup/6606608?source=rss",
-   "source": "Yahoo 主要",
-   "published": "2026-12-17T20:34:55+09:00",
-   "keywords": [
-    "契約",
-    "河合"
-   ]
-  },
-  {
-   "id": "f1b14b9cf1887063",
-   "title": "「BE：FIRST」LEO、7年前は映画館でアルバイトも「音楽の先でまた夢がかなった」",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE51b09hcmN1M20tdnJZcXBxWWFfdVZJV2JYZWpiYTEySS1IVV9IVy1QbU9uak1RMUtxeFl6MWdGNXNiWXZ0RXBpeVk5NzR5RXdoTndrT3lhSTlfcUhlZWhqS1JEaENVdVVXR0gtVzdlN1U?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-17T20:34:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "6d3cbcc70c824fb4",
-   "title": "「超特急」タカシ、自慢の美声で「歌を歌うだけでみんなを一網打尽にできる存在に」",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55WExnSGw0X1drdkUxalFQeHgxWVlPTWRxenFaaXZfTnExSjhOdVAybzNCQUppS0tQamY0YXpzN1B3RkhBLW1tRVpWWkFhMDdtVlVGME55VEVvY2R1eENvMVZKRHc3a1RrZFBFaXVUYUo?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-17T20:31:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "1dd33f27ae27e2f5",
-   "title": "重要物資の通商回復求める 来年３月の財界訪中で―経団連会長",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBFQTlRUXM4SndQRVdmWmh2SVJ2NkZacGJlVHZNaVNsUHFKdU1JNE45Um1BTzJ2N3JkdkJDUW5HMjRSTF9zdkExT2p5T2JOU2xUVEQ1ZGVVTnBJcFByakJrUnRmdw?oc=5",
-   "source": "時事ドットコム",
-   "published": "2026-12-17T20:31:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "35920a74abfa6399",
-   "title": "原潜、要請あれば「きちんと対応」 下請法違反は謝罪―三菱重工社長",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9XcE5zZVd6ZVBDbl9vTFdmU0o3bWxfV0FZWjd1Yk5oc1EyOW9yUGlRbzRJelZCWEpYT093blpnVDFtWnpQSU91am1Ra2JvN3lBc2dzNjNpTWNKb2tfWl9QWTQ3NA?oc=5",
-   "source": "時事ドットコム",
-   "published": "2026-12-17T20:31:00+09:00",
-   "keywords": [
-    "要請"
-   ]
-  },
-  {
-   "id": "7d5c41a58f72e1f1",
-   "title": "プーチン大統領、今井記者に触れずJTを“におわせ”…解放のカギ握る「身柄交換」と日本政府の対応とは",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE55WGhBY094amJldlZQeEtWODFJSDlOUEZBREhERkduNk5ZekdsWjQtSXM5Z2NKZkRkajhmdEFkb3hsSlBaQVNVeGM0UzJCZnZOUnF5NXNQRlpsSGxKdUNKWW5nb19ibThudlJ4VFZMNWdTRGpYZXVGUlJR?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-17T20:30:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "58872987df35e055",
-   "title": "【東京都心でも雪の予想】20日（日）～21日（月）にかけて関東甲信・北陸・東北で「雪」の可能性…22日までの雪・雨のシミュレーションを掲載",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5MUG9VUUIyd3NXdzJqOENiMWJBRjRRemtqa0RHaGFFUHNyaXZhSG93eHdyVGpBcXBRWjFyLWRBY2VmOXY3NVBJYkJncVl3X3hwSlBVYUhSNXlQcFhremVDVw?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-17T20:29:00+09:00",
-   "keywords": [
-    "東北"
-   ]
-  },
-  {
-   "id": "72f3f57701914460",
-   "title": "小6息子の首絞めて殺害した罪 父親が初公判で起訴内容を認める 「殺害のうえ自殺決意」など検察側が指摘 千葉地裁",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96bVNYd1ByQ3B0cWR5N3VlVFJlcFlHSUYwNGc3c0tteW94QW1UV1Z3bjduZWRFbjdVVEpBMFNTTGs4UXMwWHktWWpRS21CU2RLMWlYRDRQakxXNld6Y3FpV0NSczAtdWYyNHdOamVqRlZLWlRxelV6U3ZxYXloeHM?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-12-17T20:28:21+09:00",
-   "keywords": [
-    "息子",
-    "起訴内容"
-   ]
-  },
-  {
-   "id": "567985cfccde6916",
-   "title": "あすは貴重な日差し 朝は冷え込む | TBS NEWS DIG",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMWHNoU2dsRmlUVE5iS0E4WmZ6YUFoLUFpUzZXSExCMUEtWnBhTmphRVNzeFlqVEx1ZGdkNHoxUHBVZU9XWnlXWngxVWRzZjU1YnhrZzUxcEdnd0lM?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-17T20:24:32+09:00",
-   "keywords": []
-  },
-  {
-   "id": "2b49c9aee45ba924",
-   "title": "三菱UFJ法人向けデジタル金融サービス発表 「金利ある世界」法人分野でも預金獲得競争",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wSEwydzBLTTFPeHE1WmdKa2VuTC1yWmhjYzZXV2FZZzQyS04tTDZ0cmMwLVhpTFhiclBPcGRNc0RRSEtZRzA0NEpDeTFib1o2YXBnYzVLalpwX1kwakFDZjdkR085S3NXWUtSRDJWTG5DQQ?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-17T20:23:34+09:00",
-   "keywords": [
-    "金利"
-   ]
-  },
-  {
-   "id": "e0643aac91366802",
-   "title": "65～74歳の新名称案 円熟世代など",
-   "url": "https://news.yahoo.co.jp/pickup/6606606?source=rss",
-   "source": "Yahoo 国内",
-   "published": "2026-12-17T20:21:12+09:00",
-   "keywords": []
-  },
-  {
-   "id": "5ba47e18678a1703",
-   "title": "横行する「窃盗ツーリズム」 なぜ？日本狙う理由は…",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBzZU8tbExibGlTRTVLS0w0LW13aVEtWWtIQTA2aXplSEgtZnVKdnpxTEs2cEVEU18zSEJRMmJkZ3hsdEpIWWxGd190S2UyMDE0Mzk2c2h3Wk5JdmdCNlpwQi1oY0J6a25nR2tnakQtclhXUQ?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-17T20:21:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "eff5ef8c07e2f09c",
-   "title": "霜降り明星せいや、大橋和也を絶賛！「泣く前の大橋くんの顔に注目してほしい」",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NMzUwaHp2RlFRVlEtODBKNmtnVHpKT3Nvc01EcHlGTUdHamJ1V3pjcEFrOUpZcTU5dVROUThmbVpmVlZXeS1YN2cxZnBxVVlHTUpNUDZnMjZsTm9feGlXQkJnU2JQV2w0LXVKaDZLdHE?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-17T20:21:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "647c56eb67285870",
-   "title": "【画像まとめ】横行する「窃盗ツーリズム」 なぜ？日本狙う理由は…",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNUFCeHpQZHh5a1pDemlMOFo0QzExMWtRS3pRWGZmcXRSVV9OYWFyMDAtbnUxb0wtZTdfZ0x4YmhWcjNrZk9ydE1OTldkbVA1MDZKNlNkTnVpdnJCLU12c2Q4MmoxeUNITldqLTUxOE8zZDgwdF81RnJkMVAzOFlRcE1HY2VvdktKZjFoQWtjLUhXdHE2ZEE2LWp3bTg3S3JyMF8yUE1LZExRVV9IQTNDNlFydmJ2NUxoSGc?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-17T20:21:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "2ba625035409d1bd",
-   "title": "霧島市城山公園【イルミネーション中継(4)】 | TBS NEWS DIG",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rQW9tVDZOOWRSNlBBOVlrQUt6ajY5Nkg0dlNNUEJKbWhZaEw3NHFvQTRoOFhDMjJlZXNkczA1b2NIYldWUHZ3Z3FPaU1VUmliMG9hYWNvOWdwcUhk?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-17T20:18:13+09:00",
-   "keywords": []
-  },
-  {
-   "id": "4882450f994bb2f6",
-   "title": "【暴風警報】新潟県・佐渡市に発表 20:15時点（TBS NEWS DIG Powered by JNN）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16YjJXNkVnMHJ1azAxSnc0SzU3NmNRZUlsT3h0QVA5VHd3Z1JGZklTRWk1dW1JX1JRdXV2cFJQU2xYVUtfYWxfSW1vdEttXzkzNHhVaVB4dWZ0R0FCbi1QZ2llLXpLUG0zbUVoRUQ2V1BVX05FcXRFTGtERnloSTg?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-12-17T20:17:12+09:00",
-   "keywords": [
-    "暴風"
-   ]
-  },
-  {
-   "id": "2e6322b298ca8c49",
-   "title": "中国で反スパイ法違反として韓国人技術者に懲役8年判決",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261217de93330",
-   "source": "NHK 社会",
-   "published": "2026-12-17T20:17:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "c8caa7c85f609c21",
-   "title": "「私的訓練」陸自OBや現役隊員ら5人逮捕",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ190b1RVZFVyYmhlU3JYSkc3cFNLSk1JZFVsZ1ZIdFM2bUhpbVJRN3VncWl3cjhWNFluUzJMOEFOT09pU2JabWlxVDB2T3FRT0FBU1BONkJNdWlSUHloNFU0dnZrNGRsNjVkTDM0Q3ptdXdDYW9pSW0xZFNNMkJyS2k3SzcwSzh4dV85cklqejJhQjhlbl9lLXVKMDBDUFR3S2liYzBnOUtKQk5qbTh4Ul93dnJMc3hZTEE?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-17T20:14:00+09:00",
-   "keywords": [
-    "OB",
-    "陸自"
-   ]
-  },
-  {
-   "id": "5f804438c4c89925",
-   "title": "小池知事が総理に直談判 地方へ再配分案“受け入れ”へ",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1lYkFvZ3JMVmpzTWlXa21jZUo1Z01Lb293SWFCQmQxS2JLN0lNa3BKVVdpeGRuNFZMVXY0V1lzTU9EbmRpOC1aUHFYb2pDcjlNZFpMdHJ0MlV3TUw2VmRRaWZoX2twWk9BZm1zeFJVd2k0OEE?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-17T20:11:49+09:00",
-   "keywords": [
-    "小池知事",
-    "配分"
-   ]
-  },
-  {
-   "id": "e3636cc84a6791ba",
-   "title": "パラオ大統領が来週来日へ 高市首相と首脳会談",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261217de93311",
-   "source": "NHK 政治",
-   "published": "2026-12-17T20:10:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "227b588431715e96",
-   "title": "プルデンシャル生命 不適切な金銭受領が62億円に",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261217de93316",
-   "source": "NHK 経済",
-   "published": "2026-12-17T20:09:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "42eeee2e119174c6",
-   "title": "お笑いコンビ「ラパルフェ」中学校にサプライズ登場 「VIVANTのギャグが面白かった」 生徒たちとふれあい 山梨",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04YUx5Z0FFX0txak54QnZMZ29hYy0yWVlRM3hLendJZHNuYk82M0VqR3dFbkVYVWFOMEtrLVdmQ0lOS2ZCWU1fSFpCbTdmRWVHbTl0RHIyWk1YUEVueFdxeA?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-17T20:05:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "0c8bc14adf46f446",
-   "title": "【速報】東京・上野で金4000万円相当が盗まれる 男2人が逃走中 捜査関係者",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5TTU9tU1I4S1RVWXh4Q3l1U1Z6UHB0R2M1amEtSFZtdHF2dTRlUGk4c1E1R2JxenZXci1SbDFLREItTFlScTQ5R3BpcmZSclZiZHZqS25McHhVcF9mUkdyVGF3QzQtMVFTaXYyN1VNcTZSUQ?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-17T20:04:30+09:00",
-   "keywords": []
-  },
-  {
-   "id": "aa072f4f1ce15ec0",
-   "title": "高機能バイクの販売強化",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaEwyaHRvRHQ1RFN1WFY3SThMODZaYUp4MnVlQzF4OUkzcTVVNTNLNF9zMmZsTGxvdE9CT054NGVhMk1hVW5BWHJBWExnd3ZLMWNwY1lycUNITGx3VXIzWjA2b0RGemxBLWIyREVKSUhUMGFtTjBxN2U5TV9FUDc2b1JNZ9IBiAFBVV95cUxOZWRMbFliR1JWcjFIRzZNUm9UcVQ2dUJ5OW9lcW56NEFEemZ3d0ZDQ1Y0ZVFHWkZHS1lrdDdmVG1JV1RTWHJkd1ZPZjA1dGkxYzRPSFFjVWFPX21ZUEs4dlpYcFZGS251S25zSTBTLXFKVW1fWHVrZ3JuUWc1SzFrZHUtZE43SEtn?oc=5",
-   "source": "ｄメニューニュース",
-   "published": "2026-12-17T20:04:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "8e3bfb23dc13a5c1",
-   "title": "EU、TikTokに巨額制裁金 規制違反3300億円",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBJYUxOSnFDeFM0a1I1N2pvMVhHSEM3QTNTU0d3WHpFeWxxQjJwUmRwT2w1c29lX1k3YXFUUm5uSzhxdWdoQXMyZ254Zw?oc=5",
-   "source": "47NEWS",
-   "published": "2026-12-17T20:00:49+09:00",
-   "keywords": [
-    "制裁"
-   ]
-  },
-  {
-   "id": "4265298d2de20ee7",
-   "title": "ＥＵ、ＴｉｋＴｏｋに３３００億円制裁金",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CX0p0Uld4TGd1OVpsN1ZKdk5mWWVHVXl4VXJ0UHFjd3QzLV9hNG45V2s2MlhKaUdBVVBieFhxMnJqMllzOWVBMkRoZmhKVWk3eEh1MGc1VGNsSzdIM2tiUnpxR2lqRzRO?oc=5",
-   "source": "カナロコ",
-   "published": "2026-12-17T20:00:03+09:00",
-   "keywords": [
-    "制裁"
-   ]
-  },
-  {
-   "id": "cdfcef1cb96d6bdb",
-   "title": "11月の首都圏新築マンション平均価格 4か月ぶり上昇",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261217de93314",
-   "source": "NHK 経済",
-   "published": "2026-12-17T20:00:00+09:00",
-   "keywords": [
-    "マンション",
-    "首都"
-   ]
-  },
-  {
-   "id": "cef1fad083bda633",
-   "title": "【愛媛】冬の訪れ告げる「肱川あらし」今季初観測",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4ySlFfYTVHQURvWVVJMmFYVmhIODhaMFBkcXI5eHh4LVlROWJhRjVoZ1VQdlRkU2VLc3hOSVBPTkExREJjUmR2OTZ2TjJqby1RNmNPR2RMRVhwOFpJOS04bUh4WTBQQ1R6TVE?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-17T20:00:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "9d33bebc50f28d86",
-   "title": "【2027年さっぽろ雪まつり】「スター・ウォーズ」大雪像が再登場へ！雪まつりの5つの大雪像のデザインが発表、アメリカの雄大な自然や国宝・松本城などの大雪像も会場に登場予定〈北海道〉",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5yVE1aam51bjBfTkI5MWlsSDAyREhKdTRHTEpIbUZoV0tDMXNITUd1V2ZEczJKdm5iR1gtWFpJTzRBVUtlZEljVlJIcHhTZw?oc=5",
-   "source": "FNNプライムオンライン",
-   "published": "2026-12-17T20:00:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "0a2a4c076f375fd2",
-   "title": "18日(金)は天気回復 貴重な日差しに 愛媛",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnbVgyVFVUWWcyTGU5dWV2WFN1cl9IUWtrM0ZRbkN4TTZtdE9QbVhEbFBVaTktc2RoVHBnWEJrMTZJZGpjbVdpOU51N3c1elVfRllYV21qakY3N0RWQXVKcjV1TVc?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-17T19:58:22+09:00",
-   "keywords": []
-  },
-  {
-   "id": "90471ba6a9566f05",
-   "title": "東京証券取引所 取引時間拡大ニーズ検討で会議体設置へ",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261217de93312",
-   "source": "NHK 経済",
-   "published": "2026-12-17T19:57:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "2a0661dc35ad7b00",
-   "title": "防犯カメラに不審な車と3人組 伊東市の貴金属店で盗難事件 5分余りの犯行か 警察が捜査進める",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5sbDQ3ekw1bG55MXpndUFkWGJzOGZueGxZNjJxN2RlN1lJUVNkT3VGMl9ONXV4UlIwZmVPUmpQTzk2eGdKQXNpQ2ZwTXFaUQ?oc=5",
-   "source": "FNNプライムオンライン",
-   "published": "2026-12-17T19:55:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "4ac8959e6160d85b",
-   "title": "元A.B.C-Z河合郁人さん（39）との契約解除 所属事務所が発表「重大なコンプライアンス違反」確認 詳細は非公表",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTGlMQWVwWDNHVnpLckRTWk5ZQnNYejUyUVNZOHNFQU5wcnJkZThPY2w0b2tjd2pIejliNzV1UjNlOFdSai1GakwwSGZReVN5OVI2OVFxQzRWc1lIUzFiR3VJM0RlMHV2ZU9GeWlNOEQ2SU1TREY2QUNfeVhwZC1NMDBXT1ZTYmhMMTFfN1FB?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-12-17T19:51:40+09:00",
-   "keywords": [
-    "契約",
-    "河合"
+    "ウクライナ支援"
    ]
   }
  ]
