@@ -1,7 +1,179 @@
 {
- "generated": "2026-12-26T20:57:28.448221+09:00",
- "new_events": 201,
+ "generated": "2026-12-27T02:31:56.183312+09:00",
+ "new_events": 113,
  "keywords": [
+  {
+   "kw": "混雑",
+   "level": "high",
+   "d24": 9,
+   "baseline": 0.0,
+   "ratio": 18.0,
+   "consecutive": 3,
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    9
+   ],
+   "latest": [
+    "東海道新幹線のピーク見込みは下り29日 上り3日…最大9連休の正月休みスタート 名古屋駅は故郷や観光地へ向かう客で混雑",
+    "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDMWQ4OF9rWEIxLVdIOEdDSXpvVVVtNndGbG9USG9NVTM2MmxvT1BuR0U5dU1HVHJOWGo2MmZ1R2w5ZEZaejJuREZad2tlQQ?oc=5"
+   ],
+   "samples": [
+    {
+     "title": "東海道新幹線のピーク見込みは下り29日 上り3日…最大9連休の正月休みスタート 名古屋駅は故郷や観光地へ向かう客で混雑",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDMWQ4OF9rWEIxLVdIOEdDSXpvVVVtNndGbG9USG9NVTM2MmxvT1BuR0U5dU1HVHJOWGo2MmZ1R2w5ZEZaejJuREZad2tlQQ?oc=5",
+     "source": "FNNプライムオンライン",
+     "published": "2026-12-26T18:32:36+09:00"
+    },
+    {
+     "title": "“帰省ラッシュ”の北海道 大雪で空の便や鉄道も乱れ…新千歳空港で国内線75便欠航 JRは特急含む488本運休＿観光客や帰省客で駅・空港が混雑〈北海道〉",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1TQm55d1dJZldCQWdLbFd2WVRSZ1dkNkVBN3h6eGNYdHlIVXE2eW1SbTZMQVljMkNGbU1GYlFGRFowODVrLUNKcjRrb2Vadw?oc=5",
+     "source": "FNNプライムオンライン",
+     "published": "2026-12-26T18:00:00+09:00"
+    },
+    {
+     "title": "年末の帰省ラッシュ、本格化 東京駅のホーム混雑",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBhVUxjdDU5T1ZnazMwYkxhaGU0T05VQ3AzRXItSGR6Zy1ES0Z6cVRkMkwxVnZaQ3hOTlBMREEtRmxoYktMeG1Qb0JvRQ?oc=5",
+     "source": "47NEWS",
+     "published": "2026-12-26T15:16:34+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-12-26T20:57:28.448221+09:00"
+  },
+  {
+   "kw": "帰省ラッシュ",
+   "level": "high",
+   "d24": 9,
+   "baseline": 0.3,
+   "ratio": 18.0,
+   "consecutive": 3,
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    9
+   ],
+   "latest": [
+    "今季最強寒波で帰省ラッシュに甚大影響 空港で混乱、“動けない車”続出",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE5nQWtJNkw1R3BXRzdLd21zRG1PUDBkYUNPU0YyOUc1U1JJZWhZY0swVFRGQ0ZpZm5acE1yWjkzZHV2bExudXZrb05zQjJpazRfNUdxT1hhVkNnNnNMXzZnVDRRWXR3YmxRQnhwUVNMMGk5dw?oc=5"
+   ],
+   "samples": [
+    {
+     "title": "今季最強寒波で帰省ラッシュに甚大影響 空港で混乱、“動けない車”続出",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5nQWtJNkw1R3BXRzdLd21zRG1PUDBkYUNPU0YyOUc1U1JJZWhZY0swVFRGQ0ZpZm5acE1yWjkzZHV2bExudXZrb05zQjJpazRfNUdxT1hhVkNnNnNMXzZnVDRRWXR3YmxRQnhwUVNMMGk5dw?oc=5",
+     "source": "テレ朝NEWS",
+     "published": "2026-12-27T00:52:00+09:00"
+    },
+    {
+     "title": "ＪＲ盛岡駅 帰省ラッシュ始まる ピークは12月30日 岩手県盛岡市",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1LSmpKSTh3LXVTa2ZReUwzeWVBYTRELTBlcnNWY3FoMDNBYTJhaHJ3MV9jQm0tUUhaZEFKVGlvRmRxMnFaZXF5bjNGUTZtdw?oc=5",
+     "source": "FNNプライムオンライン",
+     "published": "2026-12-26T18:15:00+09:00"
+    },
+    {
+     "title": "“帰省ラッシュ”の北海道 大雪で空の便や鉄道も乱れ…新千歳空港で国内線75便欠航 JRは特急含む488本運休＿観光客や帰省客で駅・空港が混雑〈北海道〉",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1TQm55d1dJZldCQWdLbFd2WVRSZ1dkNkVBN3h6eGNYdHlIVXE2eW1SbTZMQVljMkNGbU1GYlFGRFowODVrLUNKcjRrb2Vadw?oc=5",
+     "source": "FNNプライムオンライン",
+     "published": "2026-12-26T18:00:00+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-12-26T14:38:33.801298+09:00"
+  },
+  {
+   "kw": "欠航",
+   "level": "high",
+   "d24": 16,
+   "baseline": 1.0,
+   "ratio": 16.0,
+   "consecutive": 4,
+   "days": [
+    4,
+    1,
+    0,
+    0,
+    0,
+    1,
+    16
+   ],
+   "latest": [
+    "大雪の影響 新千歳空港では便が欠航の利用客らが一夜過ごす",
+    "https://news.web.nhk/newsweb/na/nd-20261227de98348"
+   ],
+   "samples": [
+    {
+     "title": "大雪の影響 新千歳空港では便が欠航の利用客らが一夜過ごす",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261227de98348",
+     "source": "NHK 社会",
+     "published": "2026-12-27T02:30:09+09:00"
+    },
+    {
+     "title": "大雪 高速道路一部で通行止め 空の便にも影響 欠航相次ぐ",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9lWmFlOE5iZ3d4M2doM3MxTlhFT1RUVGR1NjJMaFdmT0pJX2oyUWhVbWN6ZHBWTmd0emVOQXhHcFNvbklYSXVWVXdDaTRCeGk1NzdOQ2ZkS2tLVlB1TFBBNHlNRXZodG5QZjFwTmdfMG1RUQ?oc=5",
+     "source": "テレ朝NEWS",
+     "published": "2026-12-26T23:15:21+09:00"
+    },
+    {
+     "title": "【大雪影響】空の便は26日JAL・ANAで計204便が欠航 27日も一部で欠航 圏央道の一部区間で「予防的通行止め」実施 午後9時現在",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5nekZZOThEQ2s0aXdEb2VIZ2FfTndQTUJnbVFHNDVHeTRHemZMM2U4TkN3SS1QaWJ0bEctdHRNb0xMQ08wNTExLURxaFU0YUFGcnNFQkFBWQ?oc=5",
+     "source": "TBS NEWS DIG",
+     "published": "2026-12-26T22:30:44+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-10-23T12:33:49.580865+09:00"
+  },
+  {
+   "kw": "大雪影響",
+   "level": "high",
+   "d24": 8,
+   "baseline": 0.3,
+   "ratio": 16.0,
+   "consecutive": 4,
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    8
+   ],
+   "latest": [
+    "【大雪影響】空の便は26日JAL・ANAで計204便が欠航 27日も一部で欠航 圏央道の一部区間で「予防的通行止め」実施 午後9時現在",
+    "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5nekZZOThEQ2s0aXdEb2VIZ2FfTndQTUJnbVFHNDVHeTRHemZMM2U4TkN3SS1QaWJ0bEctdHRNb0xMQ08wNTExLURxaFU0YUFGcnNFQkFBWQ?oc=5"
+   ],
+   "samples": [
+    {
+     "title": "【大雪影響】空の便は26日JAL・ANAで計204便が欠航 27日も一部で欠航 圏央道の一部区間で「予防的通行止め」実施 午後9時現在",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5nekZZOThEQ2s0aXdEb2VIZ2FfTndQTUJnbVFHNDVHeTRHemZMM2U4TkN3SS1QaWJ0bEctdHRNb0xMQ08wNTExLURxaFU0YUFGcnNFQkFBWQ?oc=5",
+     "source": "TBS NEWS DIG",
+     "published": "2026-12-26T22:30:44+09:00"
+    },
+    {
+     "title": "【大雪影響】空の便は26日JAL・ANAで計204便が欠航 27日も一部で欠航（TBS NEWS DIG Powered by JNN）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02TVc3QmtEY3p2STVFSWtiaGZfd1dRWFVQcUV2ZkRCS1dHMUJiU05fMFRCNk92WThGY2xSdlJHR3ZNWHNZeEgtc2NuZ0thZ3NuMFN2TUQ4ZDlIaWF4Rk5sWGlScTRsZGFzc2RmSndqUVM2YkNNODVMc0xILVc1LWs?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-26T22:29:43+09:00"
+    },
+    {
+     "title": "【大雪影響】空の便は26日JAL・ANAで計117便が欠航 圏央道の一部区間で「予防的通行止め」可能性 午後3時現在",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TTXJHWW9HSjVKQmtONmRTcHpEYzAxRjB3YjRDQ1hZRnU5UGpkdzRXVFZrcDY5UHFiblVOTUk5Ny1SYjJQQV9Bb3hOZURVYkgxeXFpMjU2TEFaemk0VTRjTVNsaUdvR1ZBNlptRmRfRy1qd0xtbl9Rd09iMjdrc1E?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-26T15:47:27+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-12-26T14:38:33.801298+09:00"
+  },
   {
    "kw": "ラピダス",
    "level": "high",
@@ -46,209 +218,37 @@
    "alerted_at": "2026-10-20T14:20:50.253482+09:00"
   },
   {
-   "kw": "帰省ラッシュ",
+   "kw": "JAL",
    "level": "high",
    "d24": 7,
-   "baseline": 0.0,
+   "baseline": 0.5,
    "ratio": 14.0,
-   "consecutive": 2,
+   "consecutive": 4,
    "days": [
     0,
+    1,
     0,
     0,
     0,
-    0,
-    0,
+    2,
     7
    ],
    "latest": [
-    "帰省ラッシュ始まる 宮崎空港は混雑 | TBS NEWS DIG",
-    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JNnNGdzA5T3J3WHkxeEJEZU12aGdEYkJHUFJTTzVHYlVZOHdtQmtmeHVEQlhhcmU5U1psRzF1ZnRSM0pIZmZOd3ZYMlowLW8yOG9wZEh6UnEyMGtR?oc=5"
+    "【大雪影響】空の便は26日JAL・ANAで計204便が欠航 27日も一部で欠航 圏央道の一部区間で「予防的通行止め」実施 午後9時現在",
+    "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5nekZZOThEQ2s0aXdEb2VIZ2FfTndQTUJnbVFHNDVHeTRHemZMM2U4TkN3SS1QaWJ0bEctdHRNb0xMQ08wNTExLURxaFU0YUFGcnNFQkFBWQ?oc=5"
    ],
    "samples": [
     {
-     "title": "帰省ラッシュ始まる 宮崎空港は混雑 | TBS NEWS DIG",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JNnNGdzA5T3J3WHkxeEJEZU12aGdEYkJHUFJTTzVHYlVZOHdtQmtmeHVEQlhhcmU5U1psRzF1ZnRSM0pIZmZOd3ZYMlowLW8yOG9wZEh6UnEyMGtR?oc=5",
+     "title": "【大雪影響】空の便は26日JAL・ANAで計204便が欠航 27日も一部で欠航 圏央道の一部区間で「予防的通行止め」実施 午後9時現在",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5nekZZOThEQ2s0aXdEb2VIZ2FfTndQTUJnbVFHNDVHeTRHemZMM2U4TkN3SS1QaWJ0bEctdHRNb0xMQ08wNTExLURxaFU0YUFGcnNFQkFBWQ?oc=5",
      "source": "TBS NEWS DIG",
-     "published": "2026-12-26T12:30:26+09:00"
+     "published": "2026-12-26T22:30:44+09:00"
     },
     {
-     "title": "帰省ラッシュ始まる 宮崎空港は混雑",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UeWkwd3VNZGEzZ1pCVU9rc0dyUklTZWY5WmlvV21zeGczX0UwY0JGUG1aUVJ3Vk12WGo0cnJpZUZTU1A5QUJwTzNPeEZoYmtCdUsyUDBvSkhLdnBmUUljcFo2WjI?oc=5",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-26T12:18:00+09:00"
-    },
-    {
-     "title": "年末年始の帰省ラッシュ始まる 東京駅は多くの人で混雑 成田空港では出国ピーク きょう約5万7000人が海外へ",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NTDdDRk4teXd2SUhFaklTbVU5emVZRVc0UDU4Q193RDBWeXpxMkt5SllOaTFkbFk3UVM1b0QyU1BmaENROHFYcHZ6YnpjTkZ5S1Awa1BZaENscnVOTmprRFFpcmY5STdQdktvSDltczE2MnRIbWdfLVZDcWpYakE?oc=5",
+     "title": "【大雪影響】空の便は26日JAL・ANAで計204便が欠航 27日も一部で欠航（TBS NEWS DIG Powered by JNN）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02TVc3QmtEY3p2STVFSWtiaGZfd1dRWFVQcUV2ZkRCS1dHMUJiU05fMFRCNk92WThGY2xSdlJHR3ZNWHNZeEgtc2NuZ0thZ3NuMFN2TUQ4ZDlIaWF4Rk5sWGlScTRsZGFzc2RmSndqUVM2YkNNODVMc0xILVc1LWs?oc=5",
      "source": "Yahoo!ニュース",
-     "published": "2026-12-26T12:06:23+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-12-26T14:38:33.801298+09:00"
-  },
-  {
-   "kw": "波浪警報",
-   "level": "high",
-   "d24": 11,
-   "baseline": 0.8,
-   "ratio": 13.2,
-   "consecutive": 5,
-   "days": [
-    5,
-    0,
-    0,
-    0,
-    0,
-    0,
-    11
-   ],
-   "latest": [
-    "【波浪警報】北海道・羅臼町に発表 13:49時点 (TBS NEWS DIG Powered by JNN)",
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNWRHMkF2cU10dS13OWg3Tk1JMmJIU19DeXkzTl9mWUJzWDFPVmlBRmFQZFVqRWk2UTJqcHJDb1hROGY2WVpZYURfLUVsY0RqYWpCQ0wyTWlvOElxT0FBSG9MSlJYZm5UdjVuc3BYSnN6eE9FcUZhVlNreWxfNlFqVDJJRWtidUV4WTFSbWhn?oc=5"
-   ],
-   "samples": [
-    {
-     "title": "【波浪警報】北海道・羅臼町に発表 13:49時点 (TBS NEWS DIG Powered by JNN)",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNWRHMkF2cU10dS13OWg3Tk1JMmJIU19DeXkzTl9mWUJzWDFPVmlBRmFQZFVqRWk2UTJqcHJDb1hROGY2WVpZYURfLUVsY0RqYWpCQ0wyTWlvOElxT0FBSG9MSlJYZm5UdjVuc3BYSnN6eE9FcUZhVlNreWxfNlFqVDJJRWtidUV4WTFSbWhn?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-26T13:51:16+09:00"
-    },
-    {
-     "title": "【波浪警報】北海道・羅臼町に発表 13:49時点",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9TblQ4ZXJ5Y2E3TGs4UVRyQ1RJYllJZDUzQTR0M2VGTmJfNUhncUlmY1pBWGRpaUs0Mlh0bFcwS1VKQl9kM0ZBWjg0dzU5SkZ4UWtHSkJydw?oc=5",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-26T13:49:00+09:00"
-    },
-    {
-     "title": "【波浪警報】新潟県・新潟市、柏崎市、上越市に発表 04:56時点",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5tX0ZlMkJJVGVHdHB1RWs1NUh2Z01DRWtUdVVXaE1EUnNuQU9kcEVad3Nqd2RySDVfZmhXZkUzN3dVa3dUajFJM211V0R3bjBVaDVnMGtFUQ?oc=5",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-26T04:56:00+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-10-28T10:37:20.054753+09:00"
-  },
-  {
-   "kw": "大雪影響",
-   "level": "high",
-   "d24": 6,
-   "baseline": 0.3,
-   "ratio": 12.0,
-   "consecutive": 3,
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    2,
-    6
-   ],
-   "latest": [
-    "【大雪影響】空の便は26日JAL・ANAで計117便が欠航 圏央道の一部区間で「予防的通行止め」可能性 午後3時現在",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TTXJHWW9HSjVKQmtONmRTcHpEYzAxRjB3YjRDQ1hZRnU5UGpkdzRXVFZrcDY5UHFiblVOTUk5Ny1SYjJQQV9Bb3hOZURVYkgxeXFpMjU2TEFaemk0VTRjTVNsaUdvR1ZBNlptRmRfRy1qd0xtbl9Rd09iMjdrc1E?oc=5"
-   ],
-   "samples": [
-    {
-     "title": "【大雪影響】空の便は26日JAL・ANAで計117便が欠航 圏央道の一部区間で「予防的通行止め」可能性 午後3時現在",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TTXJHWW9HSjVKQmtONmRTcHpEYzAxRjB3YjRDQ1hZRnU5UGpkdzRXVFZrcDY5UHFiblVOTUk5Ny1SYjJQQV9Bb3hOZURVYkgxeXFpMjU2TEFaemk0VTRjTVNsaUdvR1ZBNlptRmRfRy1qd0xtbl9Rd09iMjdrc1E?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-26T15:47:27+09:00"
-    },
-    {
-     "title": "JALとANAの計89便欠航 大雪影響",
-     "url": "https://news.yahoo.co.jp/pickup/6607661?source=rss",
-     "source": "Yahoo 経済",
-     "published": "2026-12-26T13:23:22+09:00"
-    },
-    {
-     "title": "大雪影響 北海道発着便中心に欠航 米子自動車道や一部国道で通行止め",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NS2hEQWVGcUo0cmtfUExOT1AzWnZMbXl6a1prLW03aUlkNHl6Vnp1UUR5bUkwRTNRdHdfZGV0UUYxUWVMYXExRjcwZGdmc2c4Tm5PUjBKOXFkOGR3YTVaUmVMUlZjLVJhZm40ZnZSMjFpZw?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-26T09:20:59+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-12-26T14:38:33.801298+09:00"
-  },
-  {
-   "kw": "混雑",
-   "level": "high",
-   "d24": 6,
-   "baseline": 0.0,
-   "ratio": 12.0,
-   "consecutive": 2,
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    6
-   ],
-   "latest": [
-    "帰省ラッシュ本格化 駅や空港混雑",
-    "https://news.yahoo.co.jp/pickup/6607659?source=rss"
-   ],
-   "samples": [
-    {
-     "title": "帰省ラッシュ本格化 駅や空港混雑",
-     "url": "https://news.yahoo.co.jp/pickup/6607659?source=rss",
-     "source": "Yahoo 国内",
-     "published": "2026-12-26T12:32:27+09:00"
-    },
-    {
-     "title": "帰省ラッシュ始まる 宮崎空港は混雑 | TBS NEWS DIG",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JNnNGdzA5T3J3WHkxeEJEZU12aGdEYkJHUFJTTzVHYlVZOHdtQmtmeHVEQlhhcmU5U1psRzF1ZnRSM0pIZmZOd3ZYMlowLW8yOG9wZEh6UnEyMGtR?oc=5",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-26T12:30:26+09:00"
-    },
-    {
-     "title": "帰省ラッシュ始まる 宮崎空港は混雑",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UeWkwd3VNZGEzZ1pCVU9rc0dyUklTZWY5WmlvV21zeGczX0UwY0JGUG1aUVJ3Vk12WGo0cnJpZUZTU1A5QUJwTzNPeEZoYmtCdUsyUDBvSkhLdnBmUUljcFo2WjI?oc=5",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-26T12:18:00+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-12-26T20:57:28.448221+09:00"
-  },
-  {
-   "kw": "欠航",
-   "level": "high",
-   "d24": 11,
-   "baseline": 1.0,
-   "ratio": 11.0,
-   "consecutive": 3,
-   "days": [
-    4,
-    1,
-    0,
-    0,
-    0,
-    1,
-    11
-   ],
-   "latest": [
-    "大雪で日航と全日空計１１７便が欠航",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1GaW5HNVliZWtKS0RWa1NEdWNvUVFFbzU4ZWlZWXBja2ZBNGZPZTF4MlNzbWhCYnBwVXRRUDBtM20xVzdhdFlCZklSc3FXRjg2Z0NNdjZpc0JKVUVUNEE?oc=5"
-   ],
-   "samples": [
-    {
-     "title": "大雪で日航と全日空計１１７便が欠航",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1GaW5HNVliZWtKS0RWa1NEdWNvUVFFbzU4ZWlZWXBja2ZBNGZPZTF4MlNzbWhCYnBwVXRRUDBtM20xVzdhdFlCZklSc3FXRjg2Z0NNdjZpc0JKVUVUNEE?oc=5",
-     "source": "沖縄タイムス社",
-     "published": "2026-12-26T19:16:17+09:00"
-    },
-    {
-     "title": "【雪 交通影響】空の便117便欠航 圏央道一部通行止め",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261226de98176",
-     "source": "NHK 主要",
-     "published": "2026-12-26T17:22:00+09:00"
+     "published": "2026-12-26T22:29:43+09:00"
     },
     {
      "title": "【大雪影響】空の便は26日JAL・ANAで計117便が欠航 圏央道の一部区間で「予防的通行止め」可能性 午後3時現在",
@@ -258,100 +258,14 @@
     }
    ],
    "watch": false,
-   "alerted_at": "2026-10-23T12:33:49.580865+09:00"
-  },
-  {
-   "kw": "時点(TBS",
-   "level": "high",
-   "d24": 18,
-   "baseline": 2.0,
-   "ratio": 9.0,
-   "consecutive": 5,
-   "days": [
-    10,
-    0,
-    0,
-    0,
-    0,
-    2,
-    18
-   ],
-   "latest": [
-    "【大雪警報】島根県・海士町、西ノ島町、知夫村に発表 12:26時点（TBS NEWS DIG Powered by JNN）",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPYU5hRDJ6OWk3dU1oSHcyampRX19sY1lLYXZzWkJuNGphWHIzcnJYeXh2ckpITi02WmU3cHRxeUdTZTJCUHZQUmVMdkFrbXhzWU85YU9ITTZRcU8yTUFBVUxQanp5aTRqRzRJcDZNNjRTMHI4SU9rT0ZaQXhBekU?oc=5"
-   ],
-   "samples": [
-    {
-     "title": "【大雪警報】島根県・海士町、西ノ島町、知夫村に発表 12:26時点（TBS NEWS DIG Powered by JNN）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPYU5hRDJ6OWk3dU1oSHcyampRX19sY1lLYXZzWkJuNGphWHIzcnJYeXh2ckpITi02WmU3cHRxeUdTZTJCUHZQUmVMdkFrbXhzWU85YU9ITTZRcU8yTUFBVUxQanp5aTRqRzRJcDZNNjRTMHI4SU9rT0ZaQXhBekU?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-26T12:27:17+09:00"
-    },
-    {
-     "title": "【大雪警報】島根県・隠岐の島町に発表 10:25時点（TBS NEWS DIG Powered by JNN）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IZTNVcGNJOWtJS0VKQXp6MkR4U3h0Q2FjQ3hVRWUzbmNyNno0VG9ERElwTERCelFkUVRVN0NPdG1tc3E3UmdsUjF6eGEyOWdJZEdjcW1QWk44bndKTmhXMWhfZ2pzdXZVM0ttdEVVVW10QnRhTW1JYkFMdXZQTlU?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-26T10:26:13+09:00"
-    },
-    {
-     "title": "【大雪警報】広島県・三次市、庄原市に発表 10:13時点（TBS NEWS DIG Powered by JNN）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rM3pjdjlMZ2VTZVVWQW00amxsMGpSX0FTcUtLa1B3U3FtY0JfaHBrYzRuMVNpZ21HLW91ZjBKVlRwT1luc1pxb1NST2FYS0QyeF9iem5RV24xYjI0MlYybmJXVWpGUFBKXzNMZHRWTTNBWXBsRTVkeHVWVy02TVk?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-26T10:15:34+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-10-22T05:03:42.007055+09:00"
-  },
-  {
-   "kw": "備え",
-   "level": "high",
-   "d24": 12,
-   "baseline": 1.3,
-   "ratio": 9.0,
-   "consecutive": 2,
-   "days": [
-    4,
-    1,
-    0,
-    0,
-    0,
-    3,
-    12
-   ],
-   "latest": [
-    "「雪で信号が見えない」長崎で目撃された現象 「省エネ・長寿命」LEDの盲点【大雪への備え】",
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE44QktPQkY1em9feTBQOEwxZzlnY0swdGk5SEo5YnZKMVprbzRnTFlzSWgtMmt6OXVrdUJPV2VsZzFWNjhzN2ZHbi1DQ3dKYklsbzNTWDNtOU5fVUstaHhGSGlBLXQ?oc=5"
-   ],
-   "samples": [
-    {
-     "title": "「雪で信号が見えない」長崎で目撃された現象 「省エネ・長寿命」LEDの盲点【大雪への備え】",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE44QktPQkY1em9feTBQOEwxZzlnY0swdGk5SEo5YnZKMVprbzRnTFlzSWgtMmt6OXVrdUJPV2VsZzFWNjhzN2ZHbi1DQ3dKYklsbzNTWDNtOU5fVUstaHhGSGlBLXQ?oc=5",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-26T18:21:00+09:00"
-    },
-    {
-     "title": "楽しみながら“備え”学ぶ 体験型防災イベント",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xUlFpQmJ1MTB4LU1rWDl0cEpzeHZsekZxX2dkQk16RmlqUmRfbHlwZTJvcC1LTHloZmNMZFJWdXlxZ3JIa0pQMlY5azU5NHZnRnkxMXByVlBHSVBiSVN5eWNQSF8?oc=5",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-26T16:44:00+09:00"
-    },
-    {
-     "title": "ちょっと多めのパンやラーメン購入が「備蓄」に 日常生活の工夫で災害への備えを 防災庁発足で考える“自助”",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9EMlFoNnkxYnZST3YxSE5YVF9MdDRybi0zcXRzR1U2dnloVjdURUw5X1NXazZ4MEdxSjB2Ql9KZ1p5MFgxY3FuQU9ONmE2UQ?oc=5",
-     "source": "FNNプライムオンライン",
-     "published": "2026-12-26T11:00:00+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-12-19T17:28:02.967169+09:00"
+   "alerted_at": "2026-12-10T08:17:27.491272+09:00"
   },
   {
    "kw": "大雪警報",
    "level": "high",
-   "d24": 20,
-   "baseline": 2.3,
-   "ratio": 8.6,
+   "d24": 18,
+   "baseline": 2.7,
+   "ratio": 6.8,
    "consecutive": 4,
    "days": [
     14,
@@ -359,8 +273,8 @@
     0,
     0,
     0,
-    0,
-    20
+    2,
+    18
    ],
    "latest": [
     "今季“最強”寒波 大雪警報も 鳥取で一時「短時間大雪速報」",
@@ -390,198 +304,32 @@
    "alerted_at": "2026-12-20T19:43:09.823378+09:00"
   },
   {
-   "kw": "召集",
+   "kw": "全線",
    "level": "high",
-   "d24": 4,
-   "baseline": 0.3,
-   "ratio": 8.0,
+   "d24": 11,
+   "baseline": 1.7,
+   "ratio": 6.6,
    "consecutive": 3,
    "days": [
     0,
-    0,
-    0,
-    0,
-    0,
-    2,
-    4
-   ],
-   "latest": [
-    "通常国会 1月21日召集で調整",
-    "https://news.yahoo.co.jp/pickup/6607626?source=rss"
-   ],
-   "samples": [
-    {
-     "title": "通常国会 1月21日召集で調整",
-     "url": "https://news.yahoo.co.jp/pickup/6607626?source=rss",
-     "source": "Yahoo 国内",
-     "published": "2026-12-26T07:44:02+09:00"
-    },
-    {
-     "title": "通常国会 1月21日に召集で調整 (TBS NEWS DIG Powered by JNN)",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORmRxSnRETHdCeG9RS0c5U3h4ckN4SHQ2SGVzVmVGenhHckRtNEdsRmdSMTZzS1pCRHctX1VHUVFmczZsck90SThMWDZvXzI5UmVveU1RZjlUR2N2MjYtUm9BZ1h5U0JtRG9wQnpDd2JmOFFUbWdhMlVDVjRzT0dxZ3BEVWhudVI2bDRkOWN3?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-26T01:53:37+09:00"
-    },
-    {
-     "title": "通常国会 1月21日に召集で調整（TBS NEWS DIG Powered by JNN）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNUEdWTVFmTjNSX3dfQmp6Vzh3N1dOc2ViR1VGNzh1d283T2Y4dmtWMDQ2QjRlY1BqX1Z0MDZQZFpRYnIyVkVGa1RiUTZuZHh6RGZONURxeHRiSWFSTUhUWXh5OExEdEJFYkR2QmhHQVBxeHVVQTFpdExROGF1N00?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-26T00:46:45+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-12-26T08:59:50.255336+09:00"
-  },
-  {
-   "kw": "時点",
-   "level": "high",
-   "d24": 32,
-   "baseline": 5.0,
-   "ratio": 6.4,
-   "consecutive": 6,
-   "days": [
-    24,
-    0,
-    0,
-    0,
-    0,
-    6,
-    32
-   ],
-   "latest": [
-    "【波浪警報】北海道・羅臼町に発表 13:49時点 (TBS NEWS DIG Powered by JNN)",
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNWRHMkF2cU10dS13OWg3Tk1JMmJIU19DeXkzTl9mWUJzWDFPVmlBRmFQZFVqRWk2UTJqcHJDb1hROGY2WVpZYURfLUVsY0RqYWpCQ0wyTWlvOElxT0FBSG9MSlJYZm5UdjVuc3BYSnN6eE9FcUZhVlNreWxfNlFqVDJJRWtidUV4WTFSbWhn?oc=5"
-   ],
-   "samples": [
-    {
-     "title": "【波浪警報】北海道・羅臼町に発表 13:49時点 (TBS NEWS DIG Powered by JNN)",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNWRHMkF2cU10dS13OWg3Tk1JMmJIU19DeXkzTl9mWUJzWDFPVmlBRmFQZFVqRWk2UTJqcHJDb1hROGY2WVpZYURfLUVsY0RqYWpCQ0wyTWlvOElxT0FBSG9MSlJYZm5UdjVuc3BYSnN6eE9FcUZhVlNreWxfNlFqVDJJRWtidUV4WTFSbWhn?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-26T13:51:16+09:00"
-    },
-    {
-     "title": "【波浪警報】北海道・羅臼町に発表 13:49時点",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9TblQ4ZXJ5Y2E3TGs4UVRyQ1RJYllJZDUzQTR0M2VGTmJfNUhncUlmY1pBWGRpaUs0Mlh0bFcwS1VKQl9kM0ZBWjg0dzU5SkZ4UWtHSkJydw?oc=5",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-26T13:49:00+09:00"
-    },
-    {
-     "title": "【大雪警報】島根県・海士町、西ノ島町、知夫村に発表 12:26時点（TBS NEWS DIG Powered by JNN）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPYU5hRDJ6OWk3dU1oSHcyampRX19sY1lLYXZzWkJuNGphWHIzcnJYeXh2ckpITi02WmU3cHRxeUdTZTJCUHZQUmVMdkFrbXhzWU85YU9ITTZRcU8yTUFBVUxQanp5aTRqRzRJcDZNNjRTMHI4SU9rT0ZaQXhBekU?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-26T12:27:17+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-10-14T21:52:59.861526+09:00"
-  },
-  {
-   "kw": "帰省",
-   "level": "high",
-   "d24": 14,
-   "baseline": 2.3,
-   "ratio": 6.0,
-   "consecutive": 6,
-   "days": [
-    1,
-    1,
-    0,
-    1,
-    5,
-    6,
-    14
-   ],
-   "latest": [
-    "帰省ラッシュ本格化 駅や空港混雑",
-    "https://news.yahoo.co.jp/pickup/6607659?source=rss"
-   ],
-   "samples": [
-    {
-     "title": "帰省ラッシュ本格化 駅や空港混雑",
-     "url": "https://news.yahoo.co.jp/pickup/6607659?source=rss",
-     "source": "Yahoo 国内",
-     "published": "2026-12-26T12:32:27+09:00"
-    },
-    {
-     "title": "年末年始の帰省客を直撃 最強寒気 27日にかけ“警報級大雪”に警戒 鉄道運休・空の便欠航相次ぐ… 多い所で山地70cm・平地30cm予想",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TZkpXUE5SZlVLZ1p2Q1h0QnUyRUF1cnVSVS1GbzNoaml3U0hTUkNjZnVJZHpNVkliRXU2TXhoZzZ1TElCM0prVlgyNFU3OW5EM3RqNTVKMA?oc=5",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-26T12:30:45+09:00"
-    },
-    {
-     "title": "帰省ラッシュ始まる 宮崎空港は混雑 | TBS NEWS DIG",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JNnNGdzA5T3J3WHkxeEJEZU12aGdEYkJHUFJTTzVHYlVZOHdtQmtmeHVEQlhhcmU5U1psRzF1ZnRSM0pIZmZOd3ZYMlowLW8yOG9wZEh6UnEyMGtR?oc=5",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-26T12:30:26+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-12-25T23:39:51.760485+09:00"
-  },
-  {
-   "kw": "ラッシュ",
-   "level": "high",
-   "d24": 12,
-   "baseline": 2.3,
-   "ratio": 5.1,
-   "consecutive": 5,
-   "days": [
+    3,
     0,
     5,
     2,
-    3,
-    1,
-    3,
-    12
+    0,
+    11
    ],
    "latest": [
-    "川口春奈＆板倉滉、福原遥＆久保建英の“ダブルデート説”と妻たちの海外帯同は？ 小嶋陽菜「出産も同時発表」の衝撃…2026年下半期結婚ラッシュの裏側",
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE5Ha3h5M0lqT2pDVnc5WmIzT1gzOVFvYS1LcWRFSzVuSTRJOGh6MGNmTGNhWkJhc3JXSWozM1FrQldHei1zQkcySFY4bm9hWkZhVUFWYXlrcjlUZFhZUWphVDJNSGZHUEhkT3ZIc3dOS1FsQQ?oc=5"
+    "京成押上線 全線で運転再開 脱線事故から3日ぶりに",
+    "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0wWjRRZEVYUW9wUTEwb2hoV1RNaHlqZnVKMEEtTC05am44XzkyY0xEbndKZlV4SzhhdEdhNkVUNmI0WnlEb1c2ZFVVc0VXUQ?oc=5"
    ],
    "samples": [
     {
-     "title": "川口春奈＆板倉滉、福原遥＆久保建英の“ダブルデート説”と妻たちの海外帯同は？ 小嶋陽菜「出産も同時発表」の衝撃…2026年下半期結婚ラッシュの裏側",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Ha3h5M0lqT2pDVnc5WmIzT1gzOVFvYS1LcWRFSzVuSTRJOGh6MGNmTGNhWkJhc3JXSWozM1FrQldHei1zQkcySFY4bm9hWkZhVUFWYXlrcjlUZFhZUWphVDJNSGZHUEhkT3ZIc3dOS1FsQQ?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-26T18:00:00+09:00"
+     "title": "京成押上線 全線で運転再開 脱線事故から3日ぶりに",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0wWjRRZEVYUW9wUTEwb2hoV1RNaHlqZnVKMEEtTC05am44XzkyY0xEbndKZlV4SzhhdEdhNkVUNmI0WnlEb1c2ZFVVc0VXUQ?oc=5",
+     "source": "FNNプライムオンライン",
+     "published": "2026-12-27T01:08:00+09:00"
     },
-    {
-     "title": "揺れるいのちの党 離党届ラッシュ",
-     "url": "https://news.yahoo.co.jp/pickup/6607679?source=rss",
-     "source": "Yahoo 国内",
-     "published": "2026-12-26T16:10:05+09:00"
-    },
-    {
-     "title": "帰省ラッシュ本格化 駅や空港混雑",
-     "url": "https://news.yahoo.co.jp/pickup/6607659?source=rss",
-     "source": "Yahoo 国内",
-     "published": "2026-12-26T12:32:27+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-11-30T19:16:37.687315+09:00"
-  },
-  {
-   "kw": "全線",
-   "level": "high",
-   "d24": 8,
-   "baseline": 1.7,
-   "ratio": 4.8,
-   "consecutive": 2,
-   "days": [
-    0,
-    3,
-    0,
-    5,
-    1,
-    1,
-    8
-   ],
-   "latest": [
-    "京成押上線が全線運転再開 脱線事故から3日",
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE5PdkNSb1g1SDFOSVg5Z1YxUlRNZ0cwVy02SlFoOVkzcTdzdngzaDRzU1lvcmVwWUlaQ2NPYjdTMEZLb19jMFQ5cU5XT05sQnlKVmlldTlvV1JrX0YxWVI4ekF6ZkFaOExxLTdWTWdUa0ZGQQ?oc=5"
-   ],
-   "samples": [
     {
      "title": "京成押上線が全線運転再開 脱線事故から3日",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5PdkNSb1g1SDFOSVg5Z1YxUlRNZ0cwVy02SlFoOVkzcTdzdngzaDRzU1lvcmVwWUlaQ2NPYjdTMEZLb19jMFQ5cU5XT05sQnlKVmlldTlvV1JrX0YxWVI4ekF6ZkFaOExxLTdWTWdUa0ZGQQ?oc=5",
@@ -589,35 +337,330 @@
      "published": "2026-12-26T17:36:06+09:00"
     },
     {
-     "title": "京成押上線、全線で運転再開",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB3R1FhbVlJX3Y0ME5Zb0s1WGdfOVRZMlA1QWRURjVycW9ZYnBtNHl1QlI1ZV9qalpad3l6N2JNVjR3TU9tUF9YMlcwcENwREhaUWJnQzZ1MHU0Z2hYRmRCX25yRWlKOTJsQ0J4ekRocjQ3NzVoWXdMaGV3b9IBgAFBVV95cUxQVjZhSGkzb1JNcUdQSmdWYnR3NGNINmhDOW1POWZEM1VGZjd5NzNPZUt4Sk1nZ0otTVNQY0JaajFLNUdRaVF6ZG5HN0lSYzY2aFI0RmluczBzT3A3Ri1BVjFRbkZTUThFdlhPVVdEUnhBbUp1TmgxS3JnNXdPR0U4Mg?oc=5",
-     "source": "ｄメニューニュース",
-     "published": "2026-12-26T15:17:00+09:00"
-    },
-    {
-     "title": "脱線事故の京成押上線、全線で運転再開",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5tLVhDamxsZGYxdnpxTkhFYUxtNFBDcFdxMk9fQlJFZDBVeU1NTks4OFp6U21uOGZDdEwtMmdTemY3cVVwa3hoTGYtb25OWlZjTVRGVnVoVmp5a3lSWkE?oc=5",
-     "source": "沖縄タイムス社",
-     "published": "2026-12-26T15:10:44+09:00"
+     "title": "脱線事故から4日目…京成押上線が全線再開 乗客5人重軽傷 車両をチェーンソーで切断し撤去 本数減らし運行",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBGLThlZFNxSkFaLVZXUG1IWUhyOWNRVUJ2YjFNbXRWV2FxOHk0bElBYllNZjUyWVRzekZ1T0lZVm03c2RTSUpXMzdTNkxYRXFjY19lSVctNA?oc=5",
+     "source": "TBS NEWS DIG",
+     "published": "2026-12-26T17:20:46+09:00"
     }
    ],
    "watch": false,
    "alerted_at": "2026-10-14T08:08:17.917751+09:00"
   },
   {
-   "kw": "フィンランド",
+   "kw": "帰省",
    "level": "high",
-   "d24": 6,
+   "d24": 16,
+   "baseline": 2.8,
+   "ratio": 5.6,
+   "consecutive": 7,
+   "days": [
+    1,
+    1,
+    1,
+    0,
+    5,
+    9,
+    16
+   ],
+   "latest": [
+    "今季最強寒波で帰省ラッシュに甚大影響 空港で混乱、“動けない車”続出",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE5nQWtJNkw1R3BXRzdLd21zRG1PUDBkYUNPU0YyOUc1U1JJZWhZY0swVFRGQ0ZpZm5acE1yWjkzZHV2bExudXZrb05zQjJpazRfNUdxT1hhVkNnNnNMXzZnVDRRWXR3YmxRQnhwUVNMMGk5dw?oc=5"
+   ],
+   "samples": [
+    {
+     "title": "今季最強寒波で帰省ラッシュに甚大影響 空港で混乱、“動けない車”続出",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5nQWtJNkw1R3BXRzdLd21zRG1PUDBkYUNPU0YyOUc1U1JJZWhZY0swVFRGQ0ZpZm5acE1yWjkzZHV2bExudXZrb05zQjJpazRfNUdxT1hhVkNnNnNMXzZnVDRRWXR3YmxRQnhwUVNMMGk5dw?oc=5",
+     "source": "テレ朝NEWS",
+     "published": "2026-12-27T00:52:00+09:00"
+    },
+    {
+     "title": "今季最強寒気で日本海側は大雪警戒 鳥取で「短時間大雪に関する情報」 高速道路など通行止めも 帰省など移動に注意",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5CejdiU05oSTZBRE1XcjlMU255c3VQWENoWUR1MkdIT2s1ZjEtc1VVTTdXWFVZNUUxcEdWdWNWYXVWZnpiOFEyWFhVQmhiUQ?oc=5",
+     "source": "FNNプライムオンライン",
+     "published": "2026-12-26T18:35:00+09:00"
+    },
+    {
+     "title": "ＪＲ盛岡駅 帰省ラッシュ始まる ピークは12月30日 岩手県盛岡市",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1LSmpKSTh3LXVTa2ZReUwzeWVBYTRELTBlcnNWY3FoMDNBYTJhaHJ3MV9jQm0tUUhaZEFKVGlvRmRxMnFaZXF5bjNGUTZtdw?oc=5",
+     "source": "FNNプライムオンライン",
+     "published": "2026-12-26T18:15:00+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-12-25T23:39:51.760485+09:00"
+  },
+  {
+   "kw": "クリスマス停戦",
+   "level": "high",
+   "d24": 7,
    "baseline": 1.3,
-   "ratio": 4.5,
+   "ratio": 5.2,
    "consecutive": 3,
    "days": [
     0,
     0,
+    1,
+    3,
+    2,
+    2,
+    7
+   ],
+   "latest": [
+    "クリスマス停戦明けのキーウに弾道ミサイル着弾 14人死傷、住宅や学校にも被害",
+    "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xc3JxSDAycVl1VjRtbTdGdS1YcTY5ZFpPU0M5ekdVcFpORzFfazkzSkFjWnNWQlhPdEttbUlYM3FIOE1iN21paVZyNG9odw?oc=5"
+   ],
+   "samples": [
+    {
+     "title": "クリスマス停戦明けのキーウに弾道ミサイル着弾 14人死傷、住宅や学校にも被害",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xc3JxSDAycVl1VjRtbTdGdS1YcTY5ZFpPU0M5ekdVcFpORzFfazkzSkFjWnNWQlhPdEttbUlYM3FIOE1iN21paVZyNG9odw?oc=5",
+     "source": "FNNプライムオンライン",
+     "published": "2026-12-26T19:39:00+09:00"
+    },
+    {
+     "title": "ロシアが攻撃 1人死亡13人負傷 “クリスマス停戦”終了直後",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZbkJYMnpnTUswekJFTkl1VEF5ckpOTXdIZ2Vwb1A4cVg5NENsOGRETTlaU2k0Y1otVm44OW9VUGtDaXpUVDNubVdBa3VaODlDYnVXTE9zOTlxWUVENWlETG1JR3M0SVZSTUZsM0N3am83Rm5qMlhQaGZ3?oc=5",
+     "source": "テレ朝NEWS",
+     "published": "2026-12-26T17:56:38+09:00"
+    },
+    {
+     "title": "「クリスマス停戦」終了 直後にキーウに攻撃か",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fcUhqaUQtc2cybzB3VHE1SUpVMlVUMWRHc0VhSm1BVExUSS1kSzN6QVlqMDNxZ1MtdmVGcV9waDdDX0Z1VG9ycEZLbHRUR3lVdjczWXZZc2pDdmYwTV8zaGpfazdTaHhlWHl6ZzZrWjkxcmVHX2hTUGl3?oc=5",
+     "source": "テレ朝NEWS",
+     "published": "2026-12-26T12:34:13+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-12-26T20:57:28.448221+09:00"
+  },
+  {
+   "kw": "ANA",
+   "level": "high",
+   "d24": 7,
+   "baseline": 1.3,
+   "ratio": 5.2,
+   "consecutive": 4,
+   "days": [
+    0,
+    2,
+    0,
+    0,
+    4,
+    2,
+    7
+   ],
+   "latest": [
+    "【大雪影響】空の便は26日JAL・ANAで計204便が欠航 27日も一部で欠航 圏央道の一部区間で「予防的通行止め」実施 午後9時現在",
+    "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5nekZZOThEQ2s0aXdEb2VIZ2FfTndQTUJnbVFHNDVHeTRHemZMM2U4TkN3SS1QaWJ0bEctdHRNb0xMQ08wNTExLURxaFU0YUFGcnNFQkFBWQ?oc=5"
+   ],
+   "samples": [
+    {
+     "title": "【大雪影響】空の便は26日JAL・ANAで計204便が欠航 27日も一部で欠航 圏央道の一部区間で「予防的通行止め」実施 午後9時現在",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5nekZZOThEQ2s0aXdEb2VIZ2FfTndQTUJnbVFHNDVHeTRHemZMM2U4TkN3SS1QaWJ0bEctdHRNb0xMQ08wNTExLURxaFU0YUFGcnNFQkFBWQ?oc=5",
+     "source": "TBS NEWS DIG",
+     "published": "2026-12-26T22:30:44+09:00"
+    },
+    {
+     "title": "【大雪影響】空の便は26日JAL・ANAで計204便が欠航 27日も一部で欠航（TBS NEWS DIG Powered by JNN）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02TVc3QmtEY3p2STVFSWtiaGZfd1dRWFVQcUV2ZkRCS1dHMUJiU05fMFRCNk92WThGY2xSdlJHR3ZNWHNZeEgtc2NuZ0thZ3NuMFN2TUQ4ZDlIaWF4Rk5sWGlScTRsZGFzc2RmSndqUVM2YkNNODVMc0xILVc1LWs?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-26T22:29:43+09:00"
+    },
+    {
+     "title": "【大雪影響】空の便は26日JAL・ANAで計117便が欠航 圏央道の一部区間で「予防的通行止め」可能性 午後3時現在",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TTXJHWW9HSjVKQmtONmRTcHpEYzAxRjB3YjRDQ1hZRnU5UGpkdzRXVFZrcDY5UHFiblVOTUk5Ny1SYjJQQV9Bb3hOZURVYkgxeXFpMjU2TEFaemk0VTRjTVNsaUdvR1ZBNlptRmRfRy1qd0xtbl9Rd09iMjdrc1E?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-26T15:47:27+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-10-23T08:53:32.864240+09:00"
+  },
+  {
+   "kw": "ラッシュ",
+   "level": "high",
+   "d24": 14,
+   "baseline": 2.8,
+   "ratio": 4.9,
+   "consecutive": 6,
+   "days": [
+    1,
+    5,
+    1,
+    3,
+    1,
+    6,
+    14
+   ],
+   "latest": [
+    "今季最強寒波で帰省ラッシュに甚大影響 空港で混乱、“動けない車”続出",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE5nQWtJNkw1R3BXRzdLd21zRG1PUDBkYUNPU0YyOUc1U1JJZWhZY0swVFRGQ0ZpZm5acE1yWjkzZHV2bExudXZrb05zQjJpazRfNUdxT1hhVkNnNnNMXzZnVDRRWXR3YmxRQnhwUVNMMGk5dw?oc=5"
+   ],
+   "samples": [
+    {
+     "title": "今季最強寒波で帰省ラッシュに甚大影響 空港で混乱、“動けない車”続出",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5nQWtJNkw1R3BXRzdLd21zRG1PUDBkYUNPU0YyOUc1U1JJZWhZY0swVFRGQ0ZpZm5acE1yWjkzZHV2bExudXZrb05zQjJpazRfNUdxT1hhVkNnNnNMXzZnVDRRWXR3YmxRQnhwUVNMMGk5dw?oc=5",
+     "source": "テレ朝NEWS",
+     "published": "2026-12-27T00:52:00+09:00"
+    },
+    {
+     "title": "福岡空港で年末年始のラッシュ始まる ふるさとや行楽地へ",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBYRzhtanhlQXg1TjBhZzJYNDl6MDluSElsd2lrWC1ON09JTWRHdkFMRkR5U1BvMTJ2dkJKWjd2cHdzV0U5R2FBbjVSc3lMdw?oc=5",
+     "source": "FNNプライムオンライン",
+     "published": "2026-12-26T18:30:00+09:00"
+    },
+    {
+     "title": "ＪＲ盛岡駅 帰省ラッシュ始まる ピークは12月30日 岩手県盛岡市",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1LSmpKSTh3LXVTa2ZReUwzeWVBYTRELTBlcnNWY3FoMDNBYTJhaHJ3MV9jQm0tUUhaZEFKVGlvRmRxMnFaZXF5bjNGUTZtdw?oc=5",
+     "source": "FNNプライムオンライン",
+     "published": "2026-12-26T18:15:00+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-11-30T19:16:37.687315+09:00"
+  },
+  {
+   "kw": "ピーク",
+   "level": "high",
+   "d24": 8,
+   "baseline": 1.7,
+   "ratio": 4.8,
+   "consecutive": 3,
+   "days": [
+    3,
+    3,
+    0,
     0,
     1,
-    7,
+    3,
+    8
+   ],
+   "latest": [
+    "東海道新幹線のピーク見込みは下り29日 上り3日…最大9連休の正月休みスタート 名古屋駅は故郷や観光地へ向かう客で混雑",
+    "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDMWQ4OF9rWEIxLVdIOEdDSXpvVVVtNndGbG9USG9NVTM2MmxvT1BuR0U5dU1HVHJOWGo2MmZ1R2w5ZEZaejJuREZad2tlQQ?oc=5"
+   ],
+   "samples": [
+    {
+     "title": "東海道新幹線のピーク見込みは下り29日 上り3日…最大9連休の正月休みスタート 名古屋駅は故郷や観光地へ向かう客で混雑",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDMWQ4OF9rWEIxLVdIOEdDSXpvVVVtNndGbG9USG9NVTM2MmxvT1BuR0U5dU1HVHJOWGo2MmZ1R2w5ZEZaejJuREZad2tlQQ?oc=5",
+     "source": "FNNプライムオンライン",
+     "published": "2026-12-26T18:32:36+09:00"
+    },
+    {
+     "title": "年末年始 交通情報“ピーク”は？ 1月3日の“上り”は…",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DRlMyOF9pRG9xZ1ZxNDh2MVRQZ1lDeDBEWEFVOE9SbTBBYTZ1NXk3NEZkRDk3OG8yd0IzdWwzUDBWZEFlb182blpPVkhKODVQX2I2bmRCOFlLNFp3Y3g1YVNteXRpWG4xRl9LRmw2cjZjQQ?oc=5",
+     "source": "テレ朝NEWS",
+     "published": "2026-12-26T18:28:21+09:00"
+    },
+    {
+     "title": "ＪＲ盛岡駅 帰省ラッシュ始まる ピークは12月30日 岩手県盛岡市",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1LSmpKSTh3LXVTa2ZReUwzeWVBYTRELTBlcnNWY3FoMDNBYTJhaHJ3MV9jQm0tUUhaZEFKVGlvRmRxMnFaZXF5bjNGUTZtdw?oc=5",
+     "source": "FNNプライムオンライン",
+     "published": "2026-12-26T18:15:00+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-11-05T08:15:33.328491+09:00"
+  },
+  {
+   "kw": "時点(TBS",
+   "level": "high",
+   "d24": 13,
+   "baseline": 3.0,
+   "ratio": 4.3,
+   "consecutive": 1,
+   "days": [
+    10,
     0,
+    0,
+    0,
+    0,
+    8,
+    13
+   ],
+   "latest": [
+    "【波浪警報】福井県・福井市、敦賀市、小浜市などに発表 21:06時点（TBS NEWS DIG Powered by JNN）",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE40TGZRekJBb2JPQ0JQT0pPSG1PazkyY3ZpSkZkN3EycmNWRVFRLTVxMVh4OE1URTJLTENYWmdOUWx6dVFEM3VoTUJEakhtUURvcjdoWS11QlNjU1c4eS13NUJxOTR0V01GdnVMWlJfb0h2eTJEWEd2LXRLMXlWdms?oc=5"
+   ],
+   "samples": [
+    {
+     "title": "【波浪警報】福井県・福井市、敦賀市、小浜市などに発表 21:06時点（TBS NEWS DIG Powered by JNN）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40TGZRekJBb2JPQ0JQT0pPSG1PazkyY3ZpSkZkN3EycmNWRVFRLTVxMVh4OE1URTJLTENYWmdOUWx6dVFEM3VoTUJEakhtUURvcjdoWS11QlNjU1c4eS13NUJxOTR0V01GdnVMWlJfb0h2eTJEWEd2LXRLMXlWdms?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-26T21:08:14+09:00"
+    },
+    {
+     "title": "【大雪警報】島根県・海士町、西ノ島町、知夫村に発表 12:26時点（TBS NEWS DIG Powered by JNN）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPYU5hRDJ6OWk3dU1oSHcyampRX19sY1lLYXZzWkJuNGphWHIzcnJYeXh2ckpITi02WmU3cHRxeUdTZTJCUHZQUmVMdkFrbXhzWU85YU9ITTZRcU8yTUFBVUxQanp5aTRqRzRJcDZNNjRTMHI4SU9rT0ZaQXhBekU?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-26T12:27:17+09:00"
+    },
+    {
+     "title": "【大雪警報】島根県・隠岐の島町に発表 10:25時点（TBS NEWS DIG Powered by JNN）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IZTNVcGNJOWtJS0VKQXp6MkR4U3h0Q2FjQ3hVRWUzbmNyNno0VG9ERElwTERCelFkUVRVN0NPdG1tc3E3UmdsUjF6eGEyOWdJZEdjcW1QWk44bndKTmhXMWhfZ2pzdXZVM0ttdEVVVW10QnRhTW1JYkFMdXZQTlU?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-26T10:26:13+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-10-22T05:03:42.007055+09:00"
+  },
+  {
+   "kw": "時点",
+   "level": "high",
+   "d24": 26,
+   "baseline": 6.5,
+   "ratio": 4.0,
+   "consecutive": 7,
+   "days": [
+    24,
+    0,
+    0,
+    0,
+    0,
+    15,
+    26
+   ],
+   "latest": [
+    "【波浪警報】福井県・福井市、敦賀市、小浜市などに発表 21:06時点 (TBS NEWS DIG Powered by JNN)",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYnZhWkFMbHBtYkZPck12eFI4OC1RME9rdDVHNlZobmJKanQyYjUzOXc5d0s2WG03WDBLLWxFX0VFTzBMMkhhRzFibU9weDFLQTNFMV9NWTRiWWNuWXJ3QktFb3lxQzl4ZEFXNEgxRkhpSVQ4SlphV0tkNUJUX1NTY1JOOFRhUFFyaFYzS05R?oc=5"
+   ],
+   "samples": [
+    {
+     "title": "【波浪警報】福井県・福井市、敦賀市、小浜市などに発表 21:06時点 (TBS NEWS DIG Powered by JNN)",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYnZhWkFMbHBtYkZPck12eFI4OC1RME9rdDVHNlZobmJKanQyYjUzOXc5d0s2WG03WDBLLWxFX0VFTzBMMkhhRzFibU9weDFLQTNFMV9NWTRiWWNuWXJ3QktFb3lxQzl4ZEFXNEgxRkhpSVQ4SlphV0tkNUJUX1NTY1JOOFRhUFFyaFYzS05R?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-26T21:08:14+09:00"
+    },
+    {
+     "title": "【波浪警報】福井県・福井市、敦賀市、小浜市などに発表 21:06時点（TBS NEWS DIG Powered by JNN）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40TGZRekJBb2JPQ0JQT0pPSG1PazkyY3ZpSkZkN3EycmNWRVFRLTVxMVh4OE1URTJLTENYWmdOUWx6dVFEM3VoTUJEakhtUURvcjdoWS11QlNjU1c4eS13NUJxOTR0V01GdnVMWlJfb0h2eTJEWEd2LXRLMXlWdms?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-26T21:08:14+09:00"
+    },
+    {
+     "title": "【波浪警報】北海道・紋別市、湧別町、興部町などに発表 15:16時点",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9hVEZzbEhqVTlmbWNyZWs4RzV3aXlMeDZUSjN5TElBSkZMcW5SeEdfYWloZGV5Q0kzeVVhYWxzWWVya2xGLTJuR0U4dkdxZFd6MWpWX2FmNA?oc=5",
+     "source": "TBS NEWS DIG",
+     "published": "2026-12-26T15:16:00+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-10-14T21:52:59.861526+09:00"
+  },
+  {
+   "kw": "フィンランド",
+   "level": "high",
+   "d24": 6,
+   "baseline": 1.5,
+   "ratio": 4.0,
+   "consecutive": 1,
+   "days": [
+    0,
+    0,
+    0,
+    4,
+    4,
+    1,
     6
    ],
    "latest": [
@@ -632,106 +675,20 @@
      "published": "2026-12-26T12:33:12+09:00"
     },
     {
+     "title": "ロシア軍機が領空侵犯か フィンランド、飛行体撃墜も（共同通信）",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE51d1psS2ZCRktkR0tyX19KOWJNX3ZwZFNfR2M1eklpUFpMdDlVcmF5c0NtbUExR1NDTHA1T3JEWmtJR0FkeTdwZHdTTm9iS1k?oc=5",
+     "source": "熊本日日新聞社",
+     "published": "2026-12-26T09:42:00+09:00"
+    },
+    {
      "title": "フィンランドでロシア軍機による領空侵犯の疑い 巡航ミサイルとみられる物体の撃墜から2日",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOY09WYjRPTDgxMkFBT1pnSUQyaGJyRVJqOWNoWE8wT0dlWGNHYzlQbXExMXgwTmQwRFJ2MG1DMHE0T3RDb3VtbTFJRkNCUEI5QnZsSXlVSVdOSlV4TDVqU2hYOTltLWRSTXFpcDJVMndyeHIwSUgycGVEelVWY3c1VHg2VGJLRU1QU3oxVlFn?oc=5",
      "source": "Yahoo!ニュース",
      "published": "2026-12-26T09:36:22+09:00"
-    },
-    {
-     "title": "ロシア軍機フィンランド領空侵犯か 2日前には「巡航ミサイル」が侵入で撃墜",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ZZHo0OG9EWk5DNEJWX3cxVzZXU3c0bXZpMjk3X05SUThRZUZEVGdvRzhsZjJLcFEyTGN5cWZaZ2ZrbGNkb1N4Zm1lMTlTV2czTV8tTG9hY29Nb1c5MzRLeEpoWGg2anRMZzJqcUh0VUFZMEh4X1ZEdkR3?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-26T08:56:49+09:00"
     }
    ],
    "watch": false,
    "alerted_at": "2026-11-27T08:00:28.608206+09:00"
-  },
-  {
-   "kw": "クリスマス停戦",
-   "level": "high",
-   "d24": 6,
-   "baseline": 1.3,
-   "ratio": 4.5,
-   "consecutive": 2,
-   "days": [
-    0,
-    0,
-    0,
-    4,
-    2,
-    2,
-    6
-   ],
-   "latest": [
-    "ロシアが攻撃 1人死亡13人負傷 “クリスマス停戦”終了直後",
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZbkJYMnpnTUswekJFTkl1VEF5ckpOTXdIZ2Vwb1A4cVg5NENsOGRETTlaU2k0Y1otVm44OW9VUGtDaXpUVDNubVdBa3VaODlDYnVXTE9zOTlxWUVENWlETG1JR3M0SVZSTUZsM0N3am83Rm5qMlhQaGZ3?oc=5"
-   ],
-   "samples": [
-    {
-     "title": "ロシアが攻撃 1人死亡13人負傷 “クリスマス停戦”終了直後",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZbkJYMnpnTUswekJFTkl1VEF5ckpOTXdIZ2Vwb1A4cVg5NENsOGRETTlaU2k0Y1otVm44OW9VUGtDaXpUVDNubVdBa3VaODlDYnVXTE9zOTlxWUVENWlETG1JR3M0SVZSTUZsM0N3am83Rm5qMlhQaGZ3?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-26T17:56:38+09:00"
-    },
-    {
-     "title": "「クリスマス停戦」終了 直後にキーウに攻撃か",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fcUhqaUQtc2cybzB3VHE1SUpVMlVUMWRHc0VhSm1BVExUSS1kSzN6QVlqMDNxZ1MtdmVGcV9waDdDX0Z1VG9ycEZLbHRUR3lVdjczWXZZc2pDdmYwTV8zaGpfazdTaHhlWHl6ZzZrWjkxcmVHX2hTUGl3?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-26T12:34:13+09:00"
-    },
-    {
-     "title": "“クリスマス停戦”が終了 ロシア・ウクライナ 約1時間後に「キーウが弾道ミサイル攻撃受けている」と市長投稿 年末年始の次回停戦に影響懸念（TBS NEWS DIG Powered by JNN）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JM3ZsdHdXcFRrT0dDWGlrcGZpcHZKeDMxeXdUTkZNQV9GbnVNYUNnUDhWNE1nMVQ2SEQzYlVzcnVJYndKeWRGbnA1VVM4LVZIVGVhcUxCT3JrWVNiM0ZURk1xcnREV1RfZEdWMFBOQlVmUlNsWDZES0k4b2Z4c3c?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-26T12:24:11+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-12-26T20:57:28.448221+09:00"
-  },
-  {
-   "kw": "終了",
-   "level": "high",
-   "d24": 24,
-   "baseline": 5.8,
-   "ratio": 4.1,
-   "consecutive": 10,
-   "days": [
-    0,
-    3,
-    3,
-    3,
-    10,
-    16,
-    24
-   ],
-   "latest": [
-    "ロシアが攻撃 1人死亡13人負傷 “クリスマス停戦”終了直後",
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZbkJYMnpnTUswekJFTkl1VEF5ckpOTXdIZ2Vwb1A4cVg5NENsOGRETTlaU2k0Y1otVm44OW9VUGtDaXpUVDNubVdBa3VaODlDYnVXTE9zOTlxWUVENWlETG1JR3M0SVZSTUZsM0N3am83Rm5qMlhQaGZ3?oc=5"
-   ],
-   "samples": [
-    {
-     "title": "ロシアが攻撃 1人死亡13人負傷 “クリスマス停戦”終了直後",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZbkJYMnpnTUswekJFTkl1VEF5ckpOTXdIZ2Vwb1A4cVg5NENsOGRETTlaU2k0Y1otVm44OW9VUGtDaXpUVDNubVdBa3VaODlDYnVXTE9zOTlxWUVENWlETG1JR3M0SVZSTUZsM0N3am83Rm5qMlhQaGZ3?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-26T17:56:38+09:00"
-    },
-    {
-     "title": "クリスマス一時停戦終了で攻撃とロ国防省",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTGtyZWhSaW40bUFHZTVYeHBjQmVTYm83Mk8tcUhHb0RreUN5dGtla0RKTF9QcHh3X1Q1YnhNS3d0VTVCZG5Pb1gwSllZRVpJLW9abExsVTRzRGQ2cnNCTURheDBTaGpxRG1TanJUNm9mWUJtbFFvSkx5MjhDaGFHU3lBWWpJMHB3Q3fSAY8BQVVfeXFMTml2dWlkcDY2MEwweFNWdHh1a3pGbXZFWG9BT0phVGZBR3Z5SkJ0c2xmeTV0SFNSdndyTEFQa1ZIMXhZVjFFUDFZN3NzRjlqUGJIRnUzLXRXeTR5UkpIdG5lNjQ4WGREVE10NmU4QkxSOU9KR1VWd3A1MGljNXlIRTA4NUxfM2p1bU9HQmd1VE0?oc=5",
-     "source": "ｄメニューニュース",
-     "published": "2026-12-26T14:43:00+09:00"
-    },
-    {
-     "title": "老舗総合印刷会社 事業終了へ 1921年創業・仙台",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBQZlg2OTJwU2F6RUQ2Z3U0SHVwMkVuRHpybVBWTkpLdFVYcmZ4aXlTcFpUaUdKUWd5RGNxaTgycnZ3WXlEbEc1ek1mVjJseV95QllveUU2UQ?oc=5",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-26T14:01:00+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-10-14T21:52:59.861526+09:00"
   },
   {
    "kw": "暴風雪警報",
@@ -779,24 +736,30 @@
   {
    "kw": "ミサイル",
    "level": "high",
-   "d24": 8,
-   "baseline": 2.2,
-   "ratio": 3.7,
-   "consecutive": 4,
+   "d24": 9,
+   "baseline": 2.3,
+   "ratio": 3.9,
+   "consecutive": 5,
    "days": [
     0,
     2,
-    4,
-    5,
-    2,
+    8,
+    3,
     0,
-    8
+    1,
+    9
    ],
    "latest": [
-    "インドネシア移転報道を否定 トルコのロシア製ミサイル",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5wbU1ZSl80djZJSFFsdDRjSFpZMWMxWVFNNEU1MEVrWHJsNDVCaHNsdk9oMndtWTNfeTNkU2ZyWnhyQjFrSjJBWnJsVmhrRllqSlJsZVhUSHVLT2dzOXc?oc=5"
+    "クリスマス停戦明けのキーウに弾道ミサイル着弾 14人死傷、住宅や学校にも被害",
+    "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xc3JxSDAycVl1VjRtbTdGdS1YcTY5ZFpPU0M5ekdVcFpORzFfazkzSkFjWnNWQlhPdEttbUlYM3FIOE1iN21paVZyNG9odw?oc=5"
    ],
    "samples": [
+    {
+     "title": "クリスマス停戦明けのキーウに弾道ミサイル着弾 14人死傷、住宅や学校にも被害",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xc3JxSDAycVl1VjRtbTdGdS1YcTY5ZFpPU0M5ekdVcFpORzFfazkzSkFjWnNWQlhPdEttbUlYM3FIOE1iN21paVZyNG9odw?oc=5",
+     "source": "FNNプライムオンライン",
+     "published": "2026-12-26T19:39:00+09:00"
+    },
     {
      "title": "インドネシア移転報道を否定 トルコのロシア製ミサイル",
      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5wbU1ZSl80djZJSFFsdDRjSFpZMWMxWVFNNEU1MEVrWHJsNDVCaHNsdk9oMndtWTNfeTNkU2ZyWnhyQjFrSjJBWnJsVmhrRllqSlJsZVhUSHVLT2dzOXc?oc=5",
@@ -804,274 +767,268 @@
      "published": "2026-12-26T18:48:43+09:00"
     },
     {
-     "title": "“クリスマス停戦”が終了 ロシア・ウクライナ 約1時間後に「キーウが弾道ミサイル攻撃受けている」と市長投稿 年末年始の次回停戦に影響懸念（TBS NEWS DIG Powered by JNN）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JM3ZsdHdXcFRrT0dDWGlrcGZpcHZKeDMxeXdUTkZNQV9GbnVNYUNnUDhWNE1nMVQ2SEQzYlVzcnVJYndKeWRGbnA1VVM4LVZIVGVhcUxCT3JrWVNiM0ZURk1xcnREV1RfZEdWMFBOQlVmUlNsWDZES0k4b2Z4c3c?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-26T12:24:11+09:00"
-    },
-    {
-     "title": "ウクライナに弾道ミサイル攻撃 ロシアとの「クリスマス停戦」終了から1時間後 年末年始など次の停戦前に戦闘激化か",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50RWkzRlZEUF9PcS16enpPVk5xNVVBRGRYNVNEbmVQOGFicFE1aUlDSThhb1NrYnF1QkJHb3ZDdmJGTmVjRTgtUzdaZnBsRTY5c0J5X0o0SDBJWXlvMFY3ZmhEQnlaWkxGbFNoQ21yNENzNXRKSXc5Rk8xcS13dW8?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-26T12:13:21+09:00"
+     "title": "ウクライナ首都に複数の弾道ミサイル攻撃",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9UaGJpdXNfM0NSblpaN200b2pVTWNUYmRLZ2lobXVUblhHbWZsVmFiLTU4ZXlXaTdOaVNXeG5Fcmtobzl1emNCTnIwTWl0a2NTYVNmTXlBV3dIS3ZFMEE?oc=5",
+     "source": "沖縄タイムス社",
+     "published": "2026-12-26T14:09:09+09:00"
     }
    ],
    "watch": false,
    "alerted_at": "2026-10-29T13:34:59.140008+09:00"
   },
   {
-   "kw": "ホンダ",
+   "kw": "波浪警報",
    "level": "high",
-   "d24": 6,
-   "baseline": 1.7,
-   "ratio": 3.6,
-   "consecutive": 9,
+   "d24": 7,
+   "baseline": 2.0,
+   "ratio": 3.5,
+   "consecutive": 6,
    "days": [
-    0,
-    0,
-    0,
-    0,
-    4,
-    6,
-    6
-   ],
-   "latest": [
-    "ホンダが経営再建中の日産に少額出資を検討 比率は数％か 日産もホンダ側の合弁会社への出資検討",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLdm1TR2xpSnlzYUwxZlhxZ3NDUGNrMFd2NHJYMEdVZHp6SnhtOEhjRExqQk1GV1dtVGc4S1ZGR21QQUZYR21rTGMwWFVaeGh4bWUtY3NEMEdvVGJkd0FiTEFHcEd0N1lRUEktVU1zRkpSSUxQYmloOGlIMUdnRFU?oc=5"
-   ],
-   "samples": [
-    {
-     "title": "ホンダが経営再建中の日産に少額出資を検討 比率は数％か 日産もホンダ側の合弁会社への出資検討",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLdm1TR2xpSnlzYUwxZlhxZ3NDUGNrMFd2NHJYMEdVZHp6SnhtOEhjRExqQk1GV1dtVGc4S1ZGR21QQUZYR21rTGMwWFVaeGh4bWUtY3NEMEdvVGJkd0FiTEFHcEd0N1lRUEktVU1zRkpSSUxQYmloOGlIMUdnRFU?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-26T05:46:14+09:00"
-    },
-    {
-     "title": "ホンダ 日産とEV用電池で連携を検討 株式取得も交渉したい考え",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261226de97918",
-     "source": "NHK 主要",
-     "published": "2026-12-26T01:10:03+09:00"
-    },
-    {
-     "title": "日産自動車、2社へ出資を要請 ホンダ数％検討、トヨタは慎重",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5OOE5VQlhyUzU1Z0VvanpRRVJkR1dxY2RFR0laejd0bkRqR3pfR3pxNElia1NFLTB6eHNlTmlTTW16eS1BSmFNZlBNdw?oc=5",
-     "source": "47NEWS",
-     "published": "2026-12-25T22:19:00+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-10-23T02:33:03.242296+09:00"
-  },
-  {
-   "kw": "ピーク",
-   "level": "high",
-   "d24": 6,
-   "baseline": 1.7,
-   "ratio": 3.6,
-   "consecutive": 2,
-   "days": [
-    2,
-    4,
-    0,
-    0,
-    1,
-    3,
-    6
-   ],
-   "latest": [
-    "年末年始 交通情報“ピーク”は？ 1月3日の“上り”は…",
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE5DRlMyOF9pRG9xZ1ZxNDh2MVRQZ1lDeDBEWEFVOE9SbTBBYTZ1NXk3NEZkRDk3OG8yd0IzdWwzUDBWZEFlb182blpPVkhKODVQX2I2bmRCOFlLNFp3Y3g1YVNteXRpWG4xRl9LRmw2cjZjQQ?oc=5"
-   ],
-   "samples": [
-    {
-     "title": "年末年始 交通情報“ピーク”は？ 1月3日の“上り”は…",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DRlMyOF9pRG9xZ1ZxNDh2MVRQZ1lDeDBEWEFVOE9SbTBBYTZ1NXk3NEZkRDk3OG8yd0IzdWwzUDBWZEFlb182blpPVkhKODVQX2I2bmRCOFlLNFp3Y3g1YVNteXRpWG4xRl9LRmw2cjZjQQ?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-26T18:28:21+09:00"
-    },
-    {
-     "title": "年末年始最大9連休始まる 国際線きょう出国ピーク",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBySjA0cjVDOXVCeHhEYk1aSzJfZXVmMVB0VzdzTlp1eFFWNW8zaklpcnU1ZFhsWW50ZzhNemI3Y1lITFdNSlRtbVdfMmhtRjItY2MzY3NOUW82SzNwaGJBUVk0aHR5R0dSRGFLcFVaLUJWZw?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-26T12:34:19+09:00"
-    },
-    {
-     "title": "年末年始の帰省・出国ラッシュ 空の便は国内線下り“ピーク”に 大雪により20便欠航… 高速道路は圏央道などで「予防的通行止め」も（TBS NEWS DIG Powered by JNN）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1bnEweW9UR1ZtRURhX0tNcTlOalhJZXdjRnU1M2ZhOTZDb29UcG95cWNiNVZ0N2pBWTlyLXFKQ2R3OGZtc0lfS2lzNFBkLXBrX09nOGVveW9BYUctell4c3FnUjhhcTZoYk5xU254cERGeWNtTUlhX2lMZThldnM?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-26T12:08:09+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-11-05T08:15:33.328491+09:00"
-  },
-  {
-   "kw": "初期報告",
-   "level": "high",
-   "d24": 3,
-   "baseline": 1.0,
-   "ratio": 3.0,
-   "consecutive": 1,
-   "days": [
-    0,
-    0,
-    1,
-    0,
-    0,
     5,
-    3
+    0,
+    0,
+    0,
+    0,
+    7,
+    7
    ],
    "latest": [
-    "「訓練」を「イベント」に修正したことで「軽い印象与えた」 特別防衛監察の初期報告",
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTE5QOXF0Uks0UXp1R29wSC1zZTRQVmpmUGtwOWhXaGNJbG5Ob3VlR1lRMkg3OUhhQzNOWmE1SW56TEQ0WUp6bEhnMlVKX2w3MXFJUFBzMTltdzFkNTZUR0pjdzVZdEdZNldEWExjNklTdG45RG8?oc=5"
+    "【波浪警報】福井県・福井市、敦賀市、小浜市などに発表 21:06時点 (TBS NEWS DIG Powered by JNN)",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYnZhWkFMbHBtYkZPck12eFI4OC1RME9rdDVHNlZobmJKanQyYjUzOXc5d0s2WG03WDBLLWxFX0VFTzBMMkhhRzFibU9weDFLQTNFMV9NWTRiWWNuWXJ3QktFb3lxQzl4ZEFXNEgxRkhpSVQ4SlphV0tkNUJUX1NTY1JOOFRhUFFyaFYzS05R?oc=5"
    ],
    "samples": [
     {
-     "title": "「訓練」を「イベント」に修正したことで「軽い印象与えた」 特別防衛監察の初期報告",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5QOXF0Uks0UXp1R29wSC1zZTRQVmpmUGtwOWhXaGNJbG5Ob3VlR1lRMkg3OUhhQzNOWmE1SW56TEQ0WUp6bEhnMlVKX2w3MXFJUFBzMTltdzFkNTZUR0pjdzVZdEdZNldEWExjNklTdG45RG8?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-26T11:14:51+09:00"
-    },
-    {
-     "title": "「積極的に情報得なかった」と指摘 小泉防衛大臣が「初期報告」を公表（FNNプライムオンライン（フジテレビ系））",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pWmEzOEctdUlkYjhzQ2tMYzNlNGJSNVpLVTl6cm1NeXNhZGxNR21kcnRrS3RsclFnZmpvenJzYXZxRk93ejBpam54Vk1iZzNIVHl0VTRRQnluaUNsQVRCcVNIZi1ja1pFMXpvRXhOcXNMMFI2NFUzQmpKbjE2WGM?oc=5",
+     "title": "【波浪警報】福井県・福井市、敦賀市、小浜市などに発表 21:06時点 (TBS NEWS DIG Powered by JNN)",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYnZhWkFMbHBtYkZPck12eFI4OC1RME9rdDVHNlZobmJKanQyYjUzOXc5d0s2WG03WDBLLWxFX0VFTzBMMkhhRzFibU9weDFLQTNFMV9NWTRiWWNuWXJ3QktFb3lxQzl4ZEFXNEgxRkhpSVQ4SlphV0tkNUJUX1NTY1JOOFRhUFFyaFYzS05R?oc=5",
      "source": "Yahoo!ニュース",
-     "published": "2026-12-26T00:47:10+09:00"
+     "published": "2026-12-26T21:08:14+09:00"
     },
     {
-     "title": "死亡した３等陸尉の元同僚らが独自調査 陸自トップは小泉防衛大臣に調査結果を報告せず 防衛監察本部が「私的訓練」隊員死亡事件で「初期報告」発表",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5nSUJDaXVwMGtSZzdsa2N0WnNkQlg2aHoydHA5X1JLUGZkVWxEcEt1TFVlSzJ4RFBLMHdYN0N6VWJENWFQRlNHMUJlZkgxZw?oc=5",
-     "source": "FNNプライムオンライン",
-     "published": "2026-12-25T23:40:00+09:00"
+     "title": "【波浪警報】福井県・福井市、敦賀市、小浜市などに発表 21:06時点（TBS NEWS DIG Powered by JNN）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40TGZRekJBb2JPQ0JQT0pPSG1PazkyY3ZpSkZkN3EycmNWRVFRLTVxMVh4OE1URTJLTENYWmdOUWx6dVFEM3VoTUJEakhtUURvcjdoWS11QlNjU1c4eS13NUJxOTR0V01GdnVMWlJfb0h2eTJEWEd2LXRLMXlWdms?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-26T21:08:14+09:00"
+    },
+    {
+     "title": "【波浪警報】北海道・紋別市、湧別町、興部町などに発表 15:16時点",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9hVEZzbEhqVTlmbWNyZWs4RzV3aXlMeDZUSjN5TElBSkZMcW5SeEdfYWloZGV5Q0kzeVVhYWxzWWVya2xGLTJuR0U4dkdxZFd6MWpWX2FmNA?oc=5",
+     "source": "TBS NEWS DIG",
+     "published": "2026-12-26T15:16:00+09:00"
     }
    ],
    "watch": false,
-   "alerted_at": "2026-12-26T14:38:33.801298+09:00"
+   "alerted_at": "2026-10-28T10:37:20.054753+09:00"
+  },
+  {
+   "kw": "運転再開",
+   "level": "high",
+   "d24": 12,
+   "baseline": 3.5,
+   "ratio": 3.4,
+   "consecutive": 4,
+   "days": [
+    3,
+    4,
+    0,
+    1,
+    7,
+    6,
+    12
+   ],
+   "latest": [
+    "京成押上線 全線で運転再開 脱線事故から3日ぶりに",
+    "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0wWjRRZEVYUW9wUTEwb2hoV1RNaHlqZnVKMEEtTC05am44XzkyY0xEbndKZlV4SzhhdEdhNkVUNmI0WnlEb1c2ZFVVc0VXUQ?oc=5"
+   ],
+   "samples": [
+    {
+     "title": "京成押上線 全線で運転再開 脱線事故から3日ぶりに",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0wWjRRZEVYUW9wUTEwb2hoV1RNaHlqZnVKMEEtTC05am44XzkyY0xEbndKZlV4SzhhdEdhNkVUNmI0WnlEb1c2ZFVVc0VXUQ?oc=5",
+     "source": "FNNプライムオンライン",
+     "published": "2026-12-27T01:08:00+09:00"
+    },
+    {
+     "title": "京成押上線が全線で運転再開 脱線車両を撤去し安全確認 事故から3日ぶり 利用者「よく使うので安心した」",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tZ2ZBQ29PMEVYem9FQUU3UEg3bnFBYjROTHFKZVdncmtjalU3SjJBUFUxbXVSUlRHMFRMSlFoZ2tHWW1hOEtvdFpaTHR6VHh2VndWOGZQUlpWMDV0Z01BSWttYUVpWjVnTlpvaWVQTGRnbG84TnpPbjI0Wk4tS0E?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-26T17:20:37+09:00"
+    },
+    {
+     "title": "京成押上線、全線で運転再開",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB3R1FhbVlJX3Y0ME5Zb0s1WGdfOVRZMlA1QWRURjVycW9ZYnBtNHl1QlI1ZV9qalpad3l6N2JNVjR3TU9tUF9YMlcwcENwREhaUWJnQzZ1MHU0Z2hYRmRCX25yRWlKOTJsQ0J4ekRocjQ3NzVoWXdMaGV3b9IBgAFBVV95cUxQVjZhSGkzb1JNcUdQSmdWYnR3NGNINmhDOW1POWZEM1VGZjd5NzNPZUt4Sk1nZ0otTVNQY0JaajFLNUdRaVF6ZG5HN0lSYzY2aFI0RmluczBzT3A3Ri1BVjFRbkZTUThFdlhPVVdEUnhBbUp1TmgxS3JnNXdPR0U4Mg?oc=5",
+     "source": "ｄメニューニュース",
+     "published": "2026-12-26T15:17:00+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-10-14T03:31:38.083820+09:00"
   },
   {
    "kw": "大雪",
    "level": "high",
-   "d24": 54,
-   "baseline": 23.2,
-   "ratio": 2.3,
-   "consecutive": 18,
+   "d24": 62,
+   "baseline": 24.0,
+   "ratio": 2.6,
+   "consecutive": 19,
    "days": [
-    57,
-    11,
+    59,
+    9,
     8,
-    13,
-    21,
-    29,
-    54
+    11,
+    24,
+    33,
+    62
    ],
    "latest": [
-    "日本海側中心に大雪",
-    "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5xZkJVX0dpcTNEWDBUbE9ZOHVVbGZfX0lyUkNLbi1oZm1fLUZMX2FCZTYwNXloaG4wbXpQN2lHTU9CaEkxRGY3a1dxbFBFRnFPRVNXdm1LUQ?oc=5"
+    "大雪の影響 新千歳空港では便が欠航の利用客らが一夜過ごす",
+    "https://news.web.nhk/newsweb/na/nd-20261227de98348"
    ],
    "samples": [
     {
-     "title": "日本海側中心に大雪",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5xZkJVX0dpcTNEWDBUbE9ZOHVVbGZfX0lyUkNLbi1oZm1fLUZMX2FCZTYwNXloaG4wbXpQN2lHTU9CaEkxRGY3a1dxbFBFRnFPRVNXdm1LUQ?oc=5",
-     "source": "福島経済新聞",
-     "published": "2026-12-26T20:46:07+09:00"
+     "title": "大雪の影響 新千歳空港では便が欠航の利用客らが一夜過ごす",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261227de98348",
+     "source": "NHK 社会",
+     "published": "2026-12-27T02:30:09+09:00"
     },
     {
-     "title": "大雪で日航と全日空計１１７便が欠航",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1GaW5HNVliZWtKS0RWa1NEdWNvUVFFbzU4ZWlZWXBja2ZBNGZPZTF4MlNzbWhCYnBwVXRRUDBtM20xVzdhdFlCZklSc3FXRjg2Z0NNdjZpc0JKVUVUNEE?oc=5",
-     "source": "沖縄タイムス社",
-     "published": "2026-12-26T19:16:17+09:00"
+     "title": "【大雪 車の注意点】「厚さ数cmの圧雪路面でスタックおそれ」",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261226de98299",
+     "source": "NHK 主要",
+     "published": "2026-12-27T02:17:32+09:00"
     },
     {
-     "title": "【年末の天気】27日も日本海側は大雪 北陸・岐阜で交通障害に警戒 東京は最低1℃と厳寒に 大晦日～元日は広範囲で天気崩れる見込み（TBS NEWS DIG Powered by JNN）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PN1htRWpyQzMxOXdYS1Vudm5iMmp6YmFFWFYyT3k2SzVXdVhnZXBzX3ZfWmFsNWhBT0E3bU8tWllmU1AtdU5NUUZMLWVvNnE2UThVWllQR182VXpVYUhXVjJsT0RNUVdiRzBrMmRpMkd1QVZHaVR6SmJpdEVNUk0?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-26T18:27:58+09:00"
+     "title": "山陰は平野部でも雪が降り各地で積雪 明け方にかけて警報級の大雪に警戒 強い寒気、各地で「真冬の寒さ」に",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA3cElVUS13cHdEdUtCMzlmSHVQTm5XcnIxYVpUQmtZb0p6aHc0WXlBeGVIdmV5cnhLLVlOdmszcEhtZnFFSnk2a3lucWpIV3UyLXdNZzNhVQ?oc=5",
+     "source": "TBS NEWS DIG",
+     "published": "2026-12-27T02:01:22+09:00"
     }
    ],
    "watch": false,
    "alerted_at": "2026-11-08T03:10:33.288329+09:00"
   },
   {
-   "kw": "by",
+   "kw": "警戒",
    "level": "high",
-   "d24": 51,
-   "baseline": 23.0,
-   "ratio": 2.2,
-   "consecutive": 18,
+   "d24": 14,
+   "baseline": 6.7,
+   "ratio": 2.1,
+   "consecutive": 12,
    "days": [
-    35,
-    21,
-    23,
-    21,
-    20,
+    5,
+    7,
+    1,
+    5,
+    4,
     18,
-    51
+    14
    ],
    "latest": [
-    "「問題意識を共有する輪広げて」ロシアで拘束 北海道新聞記者の解放求める集会（TBS NEWS DIG Powered by JNN）",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnUnI0R1JVQmxpRzZISncyLW9ZZk1rQ2JiX3BWQUtLQ0lQY1NuXzE2NlF6RHpRNFROSjVfUGotQk9uRzZPWjJINkt1djQ4cE9ETGhQYzdTUWpNcXBCaThhZFlmcEM1TVZpV1VNMEc2WVBFd3o5ZFI2Q1BQRGNuMTA?oc=5"
+    "山陰は平野部でも雪が降り各地で積雪 明け方にかけて警報級の大雪に警戒 強い寒気、各地で「真冬の寒さ」に",
+    "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA3cElVUS13cHdEdUtCMzlmSHVQTm5XcnIxYVpUQmtZb0p6aHc0WXlBeGVIdmV5cnhLLVlOdmszcEhtZnFFSnk2a3lucWpIV3UyLXdNZzNhVQ?oc=5"
    ],
    "samples": [
     {
-     "title": "「問題意識を共有する輪広げて」ロシアで拘束 北海道新聞記者の解放求める集会（TBS NEWS DIG Powered by JNN）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnUnI0R1JVQmxpRzZISncyLW9ZZk1rQ2JiX3BWQUtLQ0lQY1NuXzE2NlF6RHpRNFROSjVfUGotQk9uRzZPWjJINkt1djQ4cE9ETGhQYzdTUWpNcXBCaThhZFlmcEM1TVZpV1VNMEc2WVBFd3o5ZFI2Q1BQRGNuMTA?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-26T20:08:17+09:00"
+     "title": "山陰は平野部でも雪が降り各地で積雪 明け方にかけて警報級の大雪に警戒 強い寒気、各地で「真冬の寒さ」に",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA3cElVUS13cHdEdUtCMzlmSHVQTm5XcnIxYVpUQmtZb0p6aHc0WXlBeGVIdmV5cnhLLVlOdmszcEhtZnFFSnk2a3lucWpIV3UyLXdNZzNhVQ?oc=5",
+     "source": "TBS NEWS DIG",
+     "published": "2026-12-27T02:01:22+09:00"
     },
     {
-     "title": "金銭授受疑惑に海外視察2.8億円 福岡県議会 独自取材で判明した百条委での「不正確な答弁」とは?議員の“カバン持ち”のリストにはチキンラーメンまで【報道特集】（TBS NEWS DIG Powered by JNN）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LcEJEakpPLXlrSmtOVGdwMlFjMWxJc01iYVhKT3dvSHZZRGRwWGJjZzFFdkhpSS13VWZSQkgyUi1FdmRVWjU3ZDBlaWJpRFhnSFlqa2xOaTB4VXN3VmFYOWV0bnhWQ1BXS2d4dDNEeFJDYzJlYW1IVDF4czhiOTg?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-26T19:49:13+09:00"
+     "title": "強い冬型、交通障害警戒",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5zTUpTMGlIb2hiVHREdXUwdWhERHFfX29qSmhkVGdaZVpNNTMwTlg4QVRMN19qemV4TllkaDAtUzdLVm1sdUVSYi0tWjdKenFiaW9ZNUo4OA?oc=5",
+     "source": "山口宇部経済新聞",
+     "published": "2026-12-26T19:18:05+09:00"
     },
     {
-     "title": "【年末の天気】27日も日本海側は大雪 北陸・岐阜で交通障害に警戒 東京は最低1℃と厳寒に 大晦日～元日は広範囲で天気崩れる見込み（TBS NEWS DIG Powered by JNN）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PN1htRWpyQzMxOXdYS1Vudm5iMmp6YmFFWFYyT3k2SzVXdVhnZXBzX3ZfWmFsNWhBT0E3bU8tWllmU1AtdU5NUUZMLWVvNnE2UThVWllQR182VXpVYUhXVjJsT0RNUVdiRzBrMmRpMkd1QVZHaVR6SmJpdEVNUk0?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-26T18:27:58+09:00"
+     "title": "今季最強寒気で日本海側は大雪警戒 鳥取で「短時間大雪に関する情報」 高速道路など通行止めも 帰省など移動に注意",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5CejdiU05oSTZBRE1XcjlMU255c3VQWENoWUR1MkdIT2s1ZjEtc1VVTTdXWFVZNUUxcEdWdWNWYXVWZnpiOFEyWFhVQmhiUQ?oc=5",
+     "source": "FNNプライムオンライン",
+     "published": "2026-12-26T18:35:00+09:00"
     }
    ],
    "watch": false,
    "alerted_at": "2026-10-13T20:49:50.638112+09:00"
   },
   {
-   "kw": "Powered",
+   "kw": "山口",
    "level": "high",
-   "d24": 51,
-   "baseline": 22.7,
-   "ratio": 2.2,
-   "consecutive": 18,
+   "d24": 11,
+   "baseline": 5.2,
+   "ratio": 2.1,
+   "consecutive": 6,
    "days": [
-    34,
-    21,
-    23,
-    21,
-    20,
-    17,
-    51
+    8,
+    9,
+    4,
+    0,
+    7,
+    3,
+    11
    ],
    "latest": [
-    "「問題意識を共有する輪広げて」ロシアで拘束 北海道新聞記者の解放求める集会（TBS NEWS DIG Powered by JNN）",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnUnI0R1JVQmxpRzZISncyLW9ZZk1rQ2JiX3BWQUtLQ0lQY1NuXzE2NlF6RHpRNFROSjVfUGotQk9uRzZPWjJINkt1djQ4cE9ETGhQYzdTUWpNcXBCaThhZFlmcEM1TVZpV1VNMEc2WVBFd3o5ZFI2Q1BQRGNuMTA?oc=5"
+    "【山口県】12/27の天気予報",
+    "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9BdlBseXFxMldBX19OOTJXczNubkVBbTl5YmoyV1EyZzF2RUtqSXZrUDI0cUtFSklzNElwdDkyaE82V3pFVzV1cTVUU2Zvdw?oc=5"
    ],
    "samples": [
     {
-     "title": "「問題意識を共有する輪広げて」ロシアで拘束 北海道新聞記者の解放求める集会（TBS NEWS DIG Powered by JNN）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnUnI0R1JVQmxpRzZISncyLW9ZZk1rQ2JiX3BWQUtLQ0lQY1NuXzE2NlF6RHpRNFROSjVfUGotQk9uRzZPWjJINkt1djQ4cE9ETGhQYzdTUWpNcXBCaThhZFlmcEM1TVZpV1VNMEc2WVBFd3o5ZFI2Q1BQRGNuMTA?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-26T20:08:17+09:00"
+     "title": "【山口県】12/27の天気予報",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9BdlBseXFxMldBX19OOTJXczNubkVBbTl5YmoyV1EyZzF2RUtqSXZrUDI0cUtFSklzNElwdDkyaE82V3pFVzV1cTVUU2Zvdw?oc=5",
+     "source": "FNNプライムオンライン",
+     "published": "2026-12-26T19:30:00+09:00"
     },
     {
-     "title": "金銭授受疑惑に海外視察2.8億円 福岡県議会 独自取材で判明した百条委での「不正確な答弁」とは?議員の“カバン持ち”のリストにはチキンラーメンまで【報道特集】（TBS NEWS DIG Powered by JNN）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LcEJEakpPLXlrSmtOVGdwMlFjMWxJc01iYVhKT3dvSHZZRGRwWGJjZzFFdkhpSS13VWZSQkgyUi1FdmRVWjU3ZDBlaWJpRFhnSFlqa2xOaTB4VXN3VmFYOWV0bnhWQ1BXS2d4dDNEeFJDYzJlYW1IVDF4czhiOTg?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-26T19:49:13+09:00"
+     "title": "山口・山陽道でトレーラー転落 運転男性死亡",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzdFFiSWpnTGhYQW4zcmV1R0F5dkNaTDBBRkptUFFmN0N3eVZlM1BLQXBNazdGM3hYbEQxSEkxQmZ3Tmhoa1dwTm1nVUZNcjFjZ1VkemV4d0V2TlJ4aXdXZEoyRmpfR2s4dXRlNjBEUkFmUQ?oc=5",
+     "source": "テレ朝NEWS",
+     "published": "2026-12-26T19:21:32+09:00"
     },
     {
-     "title": "【年末の天気】27日も日本海側は大雪 北陸・岐阜で交通障害に警戒 東京は最低1℃と厳寒に 大晦日～元日は広範囲で天気崩れる見込み（TBS NEWS DIG Powered by JNN）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PN1htRWpyQzMxOXdYS1Vudm5iMmp6YmFFWFYyT3k2SzVXdVhnZXBzX3ZfWmFsNWhBT0E3bU8tWllmU1AtdU5NUUZMLWVvNnE2UThVWllQR182VXpVYUhXVjJsT0RNUVdiRzBrMmRpMkd1QVZHaVR6SmJpdEVNUk0?oc=5",
+     "title": "山口茜が初戦突破 全日本バドミントン",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xTVRXdkg3QVc4Tk9aRHZTNlRTN25RT3pfOWV3WFo3anRwQTAyUFhYZ2RfOF9LM2lIZFIxVlhidlZKeDhFYUx1M3JKbEg1MDAyWHFuTXlR?oc=5",
+     "source": "春日部経済新聞",
+     "published": "2026-12-26T19:18:58+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-10-19T19:46:52.500804+09:00"
+  },
+  {
+   "kw": "Powered",
+   "level": "high",
+   "d24": 46,
+   "baseline": 23.5,
+   "ratio": 2.0,
+   "consecutive": 19,
+   "days": [
+    30,
+    22,
+    26,
+    21,
+    19,
+    23,
+    46
+   ],
+   "latest": [
+    "【戦力外通告】元オリックス・阿部翔太、夫を支えた元NMB48の妻の涙「新しい野球人生が歩めたら」34歳でつかんだ新天地は台湾プロ野球（TBS NEWS DIG Powered by JNN）",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LZ1RiRzVibGVvRVQ5S09Eck9oX3N0UTJZTnQxVFJUVG1ubWYxdmd2MGp1d0VfeDAyVmxpcjdtbzhyZlVnbl9Nc3Q5Y1ZpU2RIZ3dkV0pKWE5hQlBmVmRQZ0dWQUk5TmQzY2RRdEhlVF9DVzBrS0hVeFRmRWF5U0k?oc=5"
+   ],
+   "samples": [
+    {
+     "title": "【戦力外通告】元オリックス・阿部翔太、夫を支えた元NMB48の妻の涙「新しい野球人生が歩めたら」34歳でつかんだ新天地は台湾プロ野球（TBS NEWS DIG Powered by JNN）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LZ1RiRzVibGVvRVQ5S09Eck9oX3N0UTJZTnQxVFJUVG1ubWYxdmd2MGp1d0VfeDAyVmxpcjdtbzhyZlVnbl9Nc3Q5Y1ZpU2RIZ3dkV0pKWE5hQlBmVmRQZ0dWQUk5TmQzY2RRdEhlVF9DVzBrS0hVeFRmRWF5U0k?oc=5",
      "source": "Yahoo!ニュース",
-     "published": "2026-12-26T18:27:58+09:00"
+     "published": "2026-12-27T01:47:12+09:00"
+    },
+    {
+     "title": "【大雪影響】空の便は26日JAL・ANAで計204便が欠航 27日も一部で欠航（TBS NEWS DIG Powered by JNN）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02TVc3QmtEY3p2STVFSWtiaGZfd1dRWFVQcUV2ZkRCS1dHMUJiU05fMFRCNk92WThGY2xSdlJHR3ZNWHNZeEgtc2NuZ0thZ3NuMFN2TUQ4ZDlIaWF4Rk5sWGlScTRsZGFzc2RmSndqUVM2YkNNODVMc0xILVc1LWs?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-26T22:29:43+09:00"
+    },
+    {
+     "title": "【波浪警報】福井県・福井市、敦賀市、小浜市などに発表 21:06時点 (TBS NEWS DIG Powered by JNN)",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYnZhWkFMbHBtYkZPck12eFI4OC1RME9rdDVHNlZobmJKanQyYjUzOXc5d0s2WG03WDBLLWxFX0VFTzBMMkhhRzFibU9weDFLQTNFMV9NWTRiWWNuWXJ3QktFb3lxQzl4ZEFXNEgxRkhpSVQ4SlphV0tkNUJUX1NTY1JOOFRhUFFyaFYzS05R?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-26T21:08:14+09:00"
     }
    ],
    "watch": false,
@@ -1080,84 +1037,127 @@
   {
    "kw": "JNN)",
    "level": "high",
-   "d24": 51,
-   "baseline": 22.7,
-   "ratio": 2.2,
-   "consecutive": 18,
+   "d24": 46,
+   "baseline": 23.5,
+   "ratio": 2.0,
+   "consecutive": 19,
    "days": [
-    34,
+    30,
+    22,
+    26,
     21,
+    19,
     23,
-    21,
-    20,
-    17,
-    51
+    46
    ],
    "latest": [
-    "「問題意識を共有する輪広げて」ロシアで拘束 北海道新聞記者の解放求める集会（TBS NEWS DIG Powered by JNN）",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnUnI0R1JVQmxpRzZISncyLW9ZZk1rQ2JiX3BWQUtLQ0lQY1NuXzE2NlF6RHpRNFROSjVfUGotQk9uRzZPWjJINkt1djQ4cE9ETGhQYzdTUWpNcXBCaThhZFlmcEM1TVZpV1VNMEc2WVBFd3o5ZFI2Q1BQRGNuMTA?oc=5"
+    "【戦力外通告】元オリックス・阿部翔太、夫を支えた元NMB48の妻の涙「新しい野球人生が歩めたら」34歳でつかんだ新天地は台湾プロ野球（TBS NEWS DIG Powered by JNN）",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LZ1RiRzVibGVvRVQ5S09Eck9oX3N0UTJZTnQxVFJUVG1ubWYxdmd2MGp1d0VfeDAyVmxpcjdtbzhyZlVnbl9Nc3Q5Y1ZpU2RIZ3dkV0pKWE5hQlBmVmRQZ0dWQUk5TmQzY2RRdEhlVF9DVzBrS0hVeFRmRWF5U0k?oc=5"
    ],
    "samples": [
     {
-     "title": "「問題意識を共有する輪広げて」ロシアで拘束 北海道新聞記者の解放求める集会（TBS NEWS DIG Powered by JNN）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnUnI0R1JVQmxpRzZISncyLW9ZZk1rQ2JiX3BWQUtLQ0lQY1NuXzE2NlF6RHpRNFROSjVfUGotQk9uRzZPWjJINkt1djQ4cE9ETGhQYzdTUWpNcXBCaThhZFlmcEM1TVZpV1VNMEc2WVBFd3o5ZFI2Q1BQRGNuMTA?oc=5",
+     "title": "【戦力外通告】元オリックス・阿部翔太、夫を支えた元NMB48の妻の涙「新しい野球人生が歩めたら」34歳でつかんだ新天地は台湾プロ野球（TBS NEWS DIG Powered by JNN）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LZ1RiRzVibGVvRVQ5S09Eck9oX3N0UTJZTnQxVFJUVG1ubWYxdmd2MGp1d0VfeDAyVmxpcjdtbzhyZlVnbl9Nc3Q5Y1ZpU2RIZ3dkV0pKWE5hQlBmVmRQZ0dWQUk5TmQzY2RRdEhlVF9DVzBrS0hVeFRmRWF5U0k?oc=5",
      "source": "Yahoo!ニュース",
-     "published": "2026-12-26T20:08:17+09:00"
+     "published": "2026-12-27T01:47:12+09:00"
     },
     {
-     "title": "金銭授受疑惑に海外視察2.8億円 福岡県議会 独自取材で判明した百条委での「不正確な答弁」とは?議員の“カバン持ち”のリストにはチキンラーメンまで【報道特集】（TBS NEWS DIG Powered by JNN）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LcEJEakpPLXlrSmtOVGdwMlFjMWxJc01iYVhKT3dvSHZZRGRwWGJjZzFFdkhpSS13VWZSQkgyUi1FdmRVWjU3ZDBlaWJpRFhnSFlqa2xOaTB4VXN3VmFYOWV0bnhWQ1BXS2d4dDNEeFJDYzJlYW1IVDF4czhiOTg?oc=5",
+     "title": "【大雪影響】空の便は26日JAL・ANAで計204便が欠航 27日も一部で欠航（TBS NEWS DIG Powered by JNN）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02TVc3QmtEY3p2STVFSWtiaGZfd1dRWFVQcUV2ZkRCS1dHMUJiU05fMFRCNk92WThGY2xSdlJHR3ZNWHNZeEgtc2NuZ0thZ3NuMFN2TUQ4ZDlIaWF4Rk5sWGlScTRsZGFzc2RmSndqUVM2YkNNODVMc0xILVc1LWs?oc=5",
      "source": "Yahoo!ニュース",
-     "published": "2026-12-26T19:49:13+09:00"
+     "published": "2026-12-26T22:29:43+09:00"
     },
     {
-     "title": "【年末の天気】27日も日本海側は大雪 北陸・岐阜で交通障害に警戒 東京は最低1℃と厳寒に 大晦日～元日は広範囲で天気崩れる見込み（TBS NEWS DIG Powered by JNN）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PN1htRWpyQzMxOXdYS1Vudm5iMmp6YmFFWFYyT3k2SzVXdVhnZXBzX3ZfWmFsNWhBT0E3bU8tWllmU1AtdU5NUUZMLWVvNnE2UThVWllQR182VXpVYUhXVjJsT0RNUVdiRzBrMmRpMkd1QVZHaVR6SmJpdEVNUk0?oc=5",
+     "title": "【波浪警報】福井県・福井市、敦賀市、小浜市などに発表 21:06時点 (TBS NEWS DIG Powered by JNN)",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYnZhWkFMbHBtYkZPck12eFI4OC1RME9rdDVHNlZobmJKanQyYjUzOXc5d0s2WG03WDBLLWxFX0VFTzBMMkhhRzFibU9weDFLQTNFMV9NWTRiWWNuWXJ3QktFb3lxQzl4ZEFXNEgxRkhpSVQ4SlphV0tkNUJUX1NTY1JOOFRhUFFyaFYzS05R?oc=5",
      "source": "Yahoo!ニュース",
-     "published": "2026-12-26T18:27:58+09:00"
+     "published": "2026-12-26T21:08:14+09:00"
     }
    ],
    "watch": false,
    "alerted_at": "2026-10-13T20:49:50.638112+09:00"
   },
   {
-   "kw": "警戒",
+   "kw": "年末年始",
    "level": "high",
-   "d24": 14,
-   "baseline": 6.5,
-   "ratio": 2.2,
-   "consecutive": 11,
+   "d24": 17,
+   "baseline": 8.3,
+   "ratio": 2.0,
+   "consecutive": 16,
    "days": [
-    5,
-    8,
-    1,
-    5,
-    2,
-    18,
-    14
+    3,
+    3,
+    7,
+    6,
+    15,
+    16,
+    17
    ],
    "latest": [
-    "強い冬型、交通障害警戒",
-    "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5zTUpTMGlIb2hiVHREdXUwdWhERHFfX29qSmhkVGdaZVpNNTMwTlg4QVRMN19qemV4TllkaDAtUzdLVm1sdUVSYi0tWjdKenFiaW9ZNUo4OA?oc=5"
+    "ロシアがウクライナに大規模攻撃準備か 年末年始の停戦前にゼレンスキー大統領が警告",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTFBjM1ZPcjhUTXRYZmJHXzZPTUMzSHZlLWRaSUpLQ0J2TmZKYnRyYTBla2NIR05sSUV0TllIbnZ4TVRPN2FYLXhuNHhTMy1BN2FMajV4YlBDVFFpQkFqOVo5LThmUFpSaGhoWndvN1J2eHJzX3JuYjFMUTZ3?oc=5"
    ],
    "samples": [
     {
-     "title": "強い冬型、交通障害警戒",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5zTUpTMGlIb2hiVHREdXUwdWhERHFfX29qSmhkVGdaZVpNNTMwTlg4QVRMN19qemV4TllkaDAtUzdLVm1sdUVSYi0tWjdKenFiaW9ZNUo4OA?oc=5",
-     "source": "山口宇部経済新聞",
-     "published": "2026-12-26T19:18:05+09:00"
+     "title": "ロシアがウクライナに大規模攻撃準備か 年末年始の停戦前にゼレンスキー大統領が警告",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBjM1ZPcjhUTXRYZmJHXzZPTUMzSHZlLWRaSUpLQ0J2TmZKYnRyYTBla2NIR05sSUV0TllIbnZ4TVRPN2FYLXhuNHhTMy1BN2FMajV4YlBDVFFpQkFqOVo5LThmUFpSaGhoWndvN1J2eHJzX3JuYjFMUTZ3?oc=5",
+     "source": "テレ朝NEWS",
+     "published": "2026-12-27T01:13:35+09:00"
     },
     {
-     "title": "【年末の天気】27日も日本海側は大雪 北陸・岐阜で交通障害に警戒 東京は最低1℃と厳寒に 大晦日～元日は広範囲で天気崩れる見込み（TBS NEWS DIG Powered by JNN）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PN1htRWpyQzMxOXdYS1Vudm5iMmp6YmFFWFYyT3k2SzVXdVhnZXBzX3ZfWmFsNWhBT0E3bU8tWllmU1AtdU5NUUZMLWVvNnE2UThVWllQR182VXpVYUhXVjJsT0RNUVdiRzBrMmRpMkd1QVZHaVR6SmJpdEVNUk0?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-26T18:27:58+09:00"
+     "title": "年末年始の”飲酒”に注意呼びかけ_北海道警察が大型飲酒検問_この日の検挙者は「0」飲んだら運転しない、飲んだ人には運転させない_徹底を呼び掛け〈札幌市〉",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9URXpCbHhZQWNvSzJvZ3NvMHUzc28zNmo3bVlzTHdhaEE0U1VkSnhwLUJDa3JqQ2EtdnMxUXR6eXVWSld0UU1UdkV5SmtoUQ?oc=5",
+     "source": "FNNプライムオンライン",
+     "published": "2026-12-26T20:00:00+09:00"
     },
     {
-     "title": "日本海側中心に大雪・北日本は猛吹雪のおそれ 太平洋側も積雪警戒 立ち往生注意 鹿児島は前日比10℃減・東京も7℃の真冬の寒さ（TBS NEWS DIG Powered by JNN）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyWl9XOEpwRF90N3NYQUstT29MWDdvN2hMemtOekJQS25mQktRSnJKMGJsa2h0TjNIOTFnbjdnUVB1M25HbV93ZGhUdF8xeGx0MHo0Z195SFkwdHctTFotVS1RTmozT3Myazl2cHFoeEtoTUxZMnVsSUNkV0NpT1E?oc=5",
+     "title": "福岡空港で年末年始のラッシュ始まる ふるさとや行楽地へ",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBYRzhtanhlQXg1TjBhZzJYNDl6MDluSElsd2lrWC1ON09JTWRHdkFMRkR5U1BvMTJ2dkJKWjd2cHdzV0U5R2FBbjVSc3lMdw?oc=5",
+     "source": "FNNプライムオンライン",
+     "published": "2026-12-26T18:30:00+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-12-18T11:19:58.234273+09:00"
+  },
+  {
+   "kw": "by",
+   "level": "high",
+   "d24": 46,
+   "baseline": 23.8,
+   "ratio": 1.9,
+   "consecutive": 19,
+   "days": [
+    31,
+    22,
+    26,
+    21,
+    19,
+    24,
+    46
+   ],
+   "latest": [
+    "【戦力外通告】元オリックス・阿部翔太、夫を支えた元NMB48の妻の涙「新しい野球人生が歩めたら」34歳でつかんだ新天地は台湾プロ野球（TBS NEWS DIG Powered by JNN）",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LZ1RiRzVibGVvRVQ5S09Eck9oX3N0UTJZTnQxVFJUVG1ubWYxdmd2MGp1d0VfeDAyVmxpcjdtbzhyZlVnbl9Nc3Q5Y1ZpU2RIZ3dkV0pKWE5hQlBmVmRQZ0dWQUk5TmQzY2RRdEhlVF9DVzBrS0hVeFRmRWF5U0k?oc=5"
+   ],
+   "samples": [
+    {
+     "title": "【戦力外通告】元オリックス・阿部翔太、夫を支えた元NMB48の妻の涙「新しい野球人生が歩めたら」34歳でつかんだ新天地は台湾プロ野球（TBS NEWS DIG Powered by JNN）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LZ1RiRzVibGVvRVQ5S09Eck9oX3N0UTJZTnQxVFJUVG1ubWYxdmd2MGp1d0VfeDAyVmxpcjdtbzhyZlVnbl9Nc3Q5Y1ZpU2RIZ3dkV0pKWE5hQlBmVmRQZ0dWQUk5TmQzY2RRdEhlVF9DVzBrS0hVeFRmRWF5U0k?oc=5",
      "source": "Yahoo!ニュース",
-     "published": "2026-12-26T12:49:51+09:00"
+     "published": "2026-12-27T01:47:12+09:00"
+    },
+    {
+     "title": "【大雪影響】空の便は26日JAL・ANAで計204便が欠航 27日も一部で欠航（TBS NEWS DIG Powered by JNN）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02TVc3QmtEY3p2STVFSWtiaGZfd1dRWFVQcUV2ZkRCS1dHMUJiU05fMFRCNk92WThGY2xSdlJHR3ZNWHNZeEgtc2NuZ0thZ3NuMFN2TUQ4ZDlIaWF4Rk5sWGlScTRsZGFzc2RmSndqUVM2YkNNODVMc0xILVc1LWs?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-26T22:29:43+09:00"
+    },
+    {
+     "title": "【波浪警報】福井県・福井市、敦賀市、小浜市などに発表 21:06時点 (TBS NEWS DIG Powered by JNN)",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYnZhWkFMbHBtYkZPck12eFI4OC1RME9rdDVHNlZobmJKanQyYjUzOXc5d0s2WG03WDBLLWxFX0VFTzBMMkhhRzFibU9weDFLQTNFMV9NWTRiWWNuWXJ3QktFb3lxQzl4ZEFXNEgxRkhpSVQ4SlphV0tkNUJUX1NTY1JOOFRhUFFyaFYzS05R?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-26T21:08:14+09:00"
     }
    ],
    "watch": false,
@@ -1166,104 +1166,233 @@
   {
    "kw": "北海道",
    "level": "high",
-   "d24": 26,
-   "baseline": 12.3,
-   "ratio": 2.1,
-   "consecutive": 6,
+   "d24": 23,
+   "baseline": 13.2,
+   "ratio": 1.7,
+   "consecutive": 7,
    "days": [
-    20,
+    18,
     15,
     9,
-    12,
+    11,
     5,
-    13,
-    26
+    21,
+    23
    ],
    "latest": [
-    "【北海道（石狩・空知・後志地方）】12/27の天気予報（FNNプライムオンライン（フジテレビ系））",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEQjFQUzZJdWpVWlg5ZG5OLVhWb250a1k4cThwMTdrREFUZUpqMDk3LWswdDVXUjR6NzBmR0hfbVIxSnpOcXkzU29uVDA0NjQ1QzctTl8wVFdBelM2aF9rOEY2Uk9UdHdHcEhaLVlWeE9zRTY0WGplY1VCYUVEQms?oc=5"
+    "今シーズン最強寒気 日本海側で大雪 北海道で交通障害も",
+    "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBaLVFheGNhaVVSeWFZM01wMHhtc2dpWFFJMl9UZHpwYXF4NmdQN2RSLU03LVFpMDlROW9BSVpNMl82ZVlBZmpmYTJUaHVXUQ?oc=5"
    ],
    "samples": [
+    {
+     "title": "今シーズン最強寒気 日本海側で大雪 北海道で交通障害も",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBaLVFheGNhaVVSeWFZM01wMHhtc2dpWFFJMl9UZHpwYXF4NmdQN2RSLU03LVFpMDlROW9BSVpNMl82ZVlBZmpmYTJUaHVXUQ?oc=5",
+     "source": "FNNプライムオンライン",
+     "published": "2026-12-27T00:58:00+09:00"
+    },
+    {
+     "title": "年末年始の”飲酒”に注意呼びかけ_北海道警察が大型飲酒検問_この日の検挙者は「0」飲んだら運転しない、飲んだ人には運転させない_徹底を呼び掛け〈札幌市〉",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9URXpCbHhZQWNvSzJvZ3NvMHUzc28zNmo3bVlzTHdhaEE0U1VkSnhwLUJDa3JqQ2EtdnMxUXR6eXVWSld0UU1UdkV5SmtoUQ?oc=5",
+     "source": "FNNプライムオンライン",
+     "published": "2026-12-26T20:00:00+09:00"
+    },
     {
      "title": "【北海道（石狩・空知・後志地方）】12/27の天気予報（FNNプライムオンライン（フジテレビ系））",
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEQjFQUzZJdWpVWlg5ZG5OLVhWb250a1k4cThwMTdrREFUZUpqMDk3LWswdDVXUjR6NzBmR0hfbVIxSnpOcXkzU29uVDA0NjQ1QzctTl8wVFdBelM2aF9rOEY2Uk9UdHdHcEhaLVlWeE9zRTY0WGplY1VCYUVEQms?oc=5",
      "source": "Yahoo!ニュース",
      "published": "2026-12-26T19:30:48+09:00"
-    },
-    {
-     "title": "【北海道(宗谷地方)】12/27の天気予報",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB5Y3ZLVDdlbC0xVUdBNFpSN0tHVlFwc0s5VjNhWUQzMG00S3hNdGlkQVJnNjJ5elN6a0YwakRwb0stejlkaFBuM1ZVWjBQZw?oc=5",
-     "source": "FNNプライムオンライン",
-     "published": "2026-12-26T19:30:00+09:00"
-    },
-    {
-     "title": "パワハラに16日間欠勤や公用パソコン私的閲覧も 北海道が職員7人を懲戒処分",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE03TGVkMU9XeDc0X19EVVBGaGN4dHRDcVJtNmwtV1ZrRm1NZmJwOTU2SVF5MG9UaS12ZmdsckJuZU1xZjFOV3ctcjNFMlRoUU00Zkp5Z1lkUQ?oc=5",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-26T18:50:00+09:00"
     }
    ],
    "watch": false,
    "alerted_at": "2026-10-14T03:31:38.083820+09:00"
   },
   {
-   "kw": "年末年始",
+   "kw": "終了",
    "level": "high",
-   "d24": 16,
-   "baseline": 8.0,
-   "ratio": 2.0,
-   "consecutive": 15,
+   "d24": 13,
+   "baseline": 7.7,
+   "ratio": 1.7,
+   "consecutive": 10,
    "days": [
+    0,
+    4,
     2,
     3,
-    8,
-    6,
-    14,
-    15,
-    16
+    16,
+    21,
+    13
    ],
    "latest": [
-    "年末年始 交通情報“ピーク”は？ 1月3日の“上り”は…",
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE5DRlMyOF9pRG9xZ1ZxNDh2MVRQZ1lDeDBEWEFVOE9SbTBBYTZ1NXk3NEZkRDk3OG8yd0IzdWwzUDBWZEFlb182blpPVkhKODVQX2I2bmRCOFlLNFp3Y3g1YVNteXRpWG4xRl9LRmw2cjZjQQ?oc=5"
+    "ロシアが攻撃 1人死亡13人負傷 “クリスマス停戦”終了直後",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZbkJYMnpnTUswekJFTkl1VEF5ckpOTXdIZ2Vwb1A4cVg5NENsOGRETTlaU2k0Y1otVm44OW9VUGtDaXpUVDNubVdBa3VaODlDYnVXTE9zOTlxWUVENWlETG1JR3M0SVZSTUZsM0N3am83Rm5qMlhQaGZ3?oc=5"
    ],
    "samples": [
     {
-     "title": "年末年始 交通情報“ピーク”は？ 1月3日の“上り”は…",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DRlMyOF9pRG9xZ1ZxNDh2MVRQZ1lDeDBEWEFVOE9SbTBBYTZ1NXk3NEZkRDk3OG8yd0IzdWwzUDBWZEFlb182blpPVkhKODVQX2I2bmRCOFlLNFp3Y3g1YVNteXRpWG4xRl9LRmw2cjZjQQ?oc=5",
+     "title": "ロシアが攻撃 1人死亡13人負傷 “クリスマス停戦”終了直後",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZbkJYMnpnTUswekJFTkl1VEF5ckpOTXdIZ2Vwb1A4cVg5NENsOGRETTlaU2k0Y1otVm44OW9VUGtDaXpUVDNubVdBa3VaODlDYnVXTE9zOTlxWUVENWlETG1JR3M0SVZSTUZsM0N3am83Rm5qMlhQaGZ3?oc=5",
      "source": "テレ朝NEWS",
-     "published": "2026-12-26T18:28:21+09:00"
+     "published": "2026-12-26T17:56:38+09:00"
     },
     {
-     "title": "年末年始最大9連休始まる 国際線きょう出国ピーク",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBySjA0cjVDOXVCeHhEYk1aSzJfZXVmMVB0VzdzTlp1eFFWNW8zaklpcnU1ZFhsWW50ZzhNemI3Y1lITFdNSlRtbVdfMmhtRjItY2MzY3NOUW82SzNwaGJBUVk0aHR5R0dSRGFLcFVaLUJWZw?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-26T12:34:19+09:00"
+     "title": "クリスマス一時停戦終了で攻撃とロ国防省",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTGtyZWhSaW40bUFHZTVYeHBjQmVTYm83Mk8tcUhHb0RreUN5dGtla0RKTF9QcHh3X1Q1YnhNS3d0VTVCZG5Pb1gwSllZRVpJLW9abExsVTRzRGQ2cnNCTURheDBTaGpxRG1TanJUNm9mWUJtbFFvSkx5MjhDaGFHU3lBWWpJMHB3Q3fSAY8BQVVfeXFMTml2dWlkcDY2MEwweFNWdHh1a3pGbXZFWG9BT0phVGZBR3Z5SkJ0c2xmeTV0SFNSdndyTEFQa1ZIMXhZVjFFUDFZN3NzRjlqUGJIRnUzLXRXeTR5UkpIdG5lNjQ4WGREVE10NmU4QkxSOU9KR1VWd3A1MGljNXlIRTA4NUxfM2p1bU9HQmd1VE0?oc=5",
+     "source": "ｄメニューニュース",
+     "published": "2026-12-26T14:43:00+09:00"
     },
     {
-     "title": "年末年始の帰省客を直撃 最強寒気 27日にかけ“警報級大雪”に警戒 鉄道運休・空の便欠航相次ぐ… 多い所で山地70cm・平地30cm予想",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TZkpXUE5SZlVLZ1p2Q1h0QnUyRUF1cnVSVS1GbzNoaml3U0hTUkNjZnVJZHpNVkliRXU2TXhoZzZ1TElCM0prVlgyNFU3OW5EM3RqNTVKMA?oc=5",
+     "title": "老舗総合印刷会社 事業終了へ 1921年創業・仙台",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBQZlg2OTJwU2F6RUQ2Z3U0SHVwMkVuRHpybVBWTkpLdFVYcmZ4aXlTcFpUaUdKUWd5RGNxaTgycnZ3WXlEbEc1ek1mVjJseV95QllveUU2UQ?oc=5",
      "source": "TBS NEWS DIG",
-     "published": "2026-12-26T12:30:45+09:00"
+     "published": "2026-12-26T14:01:00+09:00"
     }
    ],
    "watch": false,
-   "alerted_at": "2026-12-18T11:19:58.234273+09:00"
+   "alerted_at": "2026-10-14T21:52:59.861526+09:00"
+  },
+  {
+   "kw": "天気",
+   "level": "high",
+   "d24": 66,
+   "baseline": 41.7,
+   "ratio": 1.6,
+   "consecutive": 21,
+   "days": [
+    63,
+    26,
+    32,
+    42,
+    45,
+    42,
+    66
+   ],
+   "latest": [
+    "【埼玉県】12/27の天気予報 (FNNプライムオンライン（フジテレビ系）)",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVldCQXllN2p3YmVzcEdQWFBYeUl6LUlNRGctQ2ZHSFljYTZhdVM3RzJJdHZ6TndMQy1yWVNXSnBubzJkMkY5UnQzYmU2cDIxSGhzVHgzMWxESEZnaEhKQktKeWw5QllVZFRqOER4cU5FTGo1bFh1d3hxTVRRRXp0eHFWanNNOHV2anNOUU53?oc=5"
+   ],
+   "samples": [
+    {
+     "title": "【埼玉県】12/27の天気予報 (FNNプライムオンライン（フジテレビ系）)",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVldCQXllN2p3YmVzcEdQWFBYeUl6LUlNRGctQ2ZHSFljYTZhdVM3RzJJdHZ6TndMQy1yWVNXSnBubzJkMkY5UnQzYmU2cDIxSGhzVHgzMWxESEZnaEhKQktKeWw5QllVZFRqOER4cU5FTGo1bFh1d3hxTVRRRXp0eHFWanNNOHV2anNOUU53?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-26T21:06:32+09:00"
+    },
+    {
+     "title": "【福岡県】12/27の天気予報（FNNプライムオンライン（フジテレビ系））",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0c0hTbDNtbVd6X3JtenE1SC1HcUlMMnNHeEVTX1lldG0zb2pXY24za3dZY2cyZVFzRUNvNFNfREpPVFdJT3dUY2pGa2JwWGNJNldyTlo3UG1mdTRmZ1ByencyN0hsR2tjcE1ybnZBOV95OW5jLWlqS29ISG52NWs?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-26T19:30:52+09:00"
+    },
+    {
+     "title": "【東京都】12/27の天気予報（FNNプライムオンライン（フジテレビ系））",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTQ1JITDA2YmZVMi1PMk1tU1NyNXJyUm9uNU54NmNTRVo4MkRqWmlwU0tBTnFQTXM0RWtEVkE0MkVfcncyN2NTMzhueURrSUhINzdXWFNBc3BWc3VlSWRTOW1DTmRwN0ZVb0FINll1eTM0QlE0Wm54cVFDdWJoZE0?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-26T19:30:51+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-10-13T20:49:50.638112+09:00"
+  },
+  {
+   "kw": "運転",
+   "level": "high",
+   "d24": 24,
+   "baseline": 16.0,
+   "ratio": 1.5,
+   "consecutive": 19,
+   "days": [
+    9,
+    20,
+    9,
+    23,
+    18,
+    17,
+    24
+   ],
+   "latest": [
+    "京成押上線 全線で運転再開 脱線事故から3日ぶりに",
+    "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0wWjRRZEVYUW9wUTEwb2hoV1RNaHlqZnVKMEEtTC05am44XzkyY0xEbndKZlV4SzhhdEdhNkVUNmI0WnlEb1c2ZFVVc0VXUQ?oc=5"
+   ],
+   "samples": [
+    {
+     "title": "京成押上線 全線で運転再開 脱線事故から3日ぶりに",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0wWjRRZEVYUW9wUTEwb2hoV1RNaHlqZnVKMEEtTC05am44XzkyY0xEbndKZlV4SzhhdEdhNkVUNmI0WnlEb1c2ZFVVc0VXUQ?oc=5",
+     "source": "FNNプライムオンライン",
+     "published": "2026-12-27T01:08:00+09:00"
+    },
+    {
+     "title": "年末年始の”飲酒”に注意呼びかけ_北海道警察が大型飲酒検問_この日の検挙者は「0」飲んだら運転しない、飲んだ人には運転させない_徹底を呼び掛け〈札幌市〉",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9URXpCbHhZQWNvSzJvZ3NvMHUzc28zNmo3bVlzTHdhaEE0U1VkSnhwLUJDa3JqQ2EtdnMxUXR6eXVWSld0UU1UdkV5SmtoUQ?oc=5",
+     "source": "FNNプライムオンライン",
+     "published": "2026-12-26T20:00:00+09:00"
+    },
+    {
+     "title": "山口・山陽道でトレーラー転落 運転男性死亡",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzdFFiSWpnTGhYQW4zcmV1R0F5dkNaTDBBRkptUFFmN0N3eVZlM1BLQXBNazdGM3hYbEQxSEkxQmZ3Tmhoa1dwTm1nVUZNcjFjZ1VkemV4d0V2TlJ4aXdXZEoyRmpfR2s4dXRlNjBEUkFmUQ?oc=5",
+     "source": "テレ朝NEWS",
+     "published": "2026-12-26T19:21:32+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-10-13T20:49:50.638112+09:00"
+  },
+  {
+   "kw": "道路",
+   "level": "high",
+   "d24": 9,
+   "baseline": 5.8,
+   "ratio": 1.5,
+   "consecutive": 7,
+   "days": [
+    15,
+    11,
+    1,
+    2,
+    2,
+    4,
+    9
+   ],
+   "latest": [
+    "大雪 高速道路一部で通行止め 空の便にも影響 欠航相次ぐ",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE9lWmFlOE5iZ3d4M2doM3MxTlhFT1RUVGR1NjJMaFdmT0pJX2oyUWhVbWN6ZHBWTmd0emVOQXhHcFNvbklYSXVWVXdDaTRCeGk1NzdOQ2ZkS2tLVlB1TFBBNHlNRXZodG5QZjFwTmdfMG1RUQ?oc=5"
+   ],
+   "samples": [
+    {
+     "title": "大雪 高速道路一部で通行止め 空の便にも影響 欠航相次ぐ",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9lWmFlOE5iZ3d4M2doM3MxTlhFT1RUVGR1NjJMaFdmT0pJX2oyUWhVbWN6ZHBWTmd0emVOQXhHcFNvbklYSXVWVXdDaTRCeGk1NzdOQ2ZkS2tLVlB1TFBBNHlNRXZodG5QZjFwTmdfMG1RUQ?oc=5",
+     "source": "テレ朝NEWS",
+     "published": "2026-12-26T23:15:21+09:00"
+    },
+    {
+     "title": "今季最強寒気で日本海側は大雪警戒 鳥取で「短時間大雪に関する情報」 高速道路など通行止めも 帰省など移動に注意",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5CejdiU05oSTZBRE1XcjlMU255c3VQWENoWUR1MkdIT2s1ZjEtc1VVTTdXWFVZNUUxcEdWdWNWYXVWZnpiOFEyWFhVQmhiUQ?oc=5",
+     "source": "FNNプライムオンライン",
+     "published": "2026-12-26T18:35:00+09:00"
+    },
+    {
+     "title": "雪予報で高速道路の一部で通行止め",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BY1NhamtVMmpDT3p0M05KTWhYT2MxSEs3UVhtd2Rkci1OUmhYcnNFRnRYRWRpRFVtSVhfM2hkaWg5WU1SZ3NsTFdVVElhaW5IYkdCdFhBNFFjRE5UaDhkUnlXd05Za3djTWZXOWg3emVZQQ?oc=5",
+     "source": "テレ朝NEWS",
+     "published": "2026-12-26T18:07:00+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-10-14T21:52:59.861526+09:00"
   },
   {
    "kw": "県内",
    "level": "high",
-   "d24": 8,
+   "d24": 7,
    "baseline": 5.0,
-   "ratio": 1.6,
+   "ratio": 1.4,
    "consecutive": 7,
    "days": [
     4,
     3,
-    2,
-    7,
-    6,
-    8,
-    8
+    1,
+    9,
+    4,
+    9,
+    7
    ],
    "latest": [
     "宮崎県内は強い寒気の影響で山間部は雪",
@@ -1293,90 +1422,47 @@
    "alerted_at": "2026-10-14T03:31:38.083820+09:00"
   },
   {
-   "kw": "地震",
+   "kw": "平地",
    "level": "high",
-   "d24": 25,
-   "baseline": 18.2,
+   "d24": 7,
+   "baseline": 5.0,
    "ratio": 1.4,
-   "consecutive": 14,
+   "consecutive": 7,
    "days": [
-    29,
-    15,
     9,
-    6,
-    31,
-    19,
-    25
-   ],
-   "latest": [
-    "能登半島地震 被災した介護施設の死亡率 地震直後2倍に",
-    "https://news.web.nhk/newsweb/na/nd-20261226de98038"
-   ],
-   "samples": [
-    {
-     "title": "能登半島地震 被災した介護施設の死亡率 地震直後2倍に",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261226de98038",
-     "source": "NHK 主要",
-     "published": "2026-12-26T18:10:00+09:00"
-    },
-    {
-     "title": "新潟県で最大震度1の地震 新潟県・阿賀野市（TBS NEWS DIG Powered by JNN）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1cm1mNHhIT1p3OGR2bzBRMzdLeGRmSEl1eFpSME1iSlVyMFMtZ2ZhV0pTNm4wXzRqUnlPcm84NDZ4QXpkOXBlMlRyNXUyNXZfTWxxT1FRZ3dqY1E2emM5RjF4OWZyczdTYnd3LW42enhrT1VNUmZ0SkZnMVg1Ym8?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-26T16:49:13+09:00"
-    },
-    {
-     "title": "茨城県、千葉県で最大震度2の地震 茨城県・稲敷市、かすみがうら市、千葉県・成田市（TBS NEWS DIG Powered by JNN）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmNlBNUVQ0N2RKR0VQcFo2YzNYZGJNc1RWdTRtT3FONHZvdUhSTFZxbmJELTdLQVNpdHRuajNuakhseDB1ekx0b0dUQjJrV1N1V2NOUFlDSWpiWW5fdXJDbFVKTnItWVpDY1lXZVdlcnFSWFlJZ1UzNkFSOXA1NjQ?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-26T12:35:24+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-10-14T03:31:38.083820+09:00"
-  },
-  {
-   "kw": "医療",
-   "level": "high",
-   "d24": 3,
-   "baseline": 2.2,
-   "ratio": 1.4,
-   "consecutive": 2,
-   "days": [
-    1,
-    1,
-    0,
-    1,
     4,
+    0,
+    4,
+    7,
     6,
-    3
+    7
    ],
    "latest": [
-    "医療機器めぐる“贈収賄” 実績ない機器120回超使用",
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE9kRGY1aEwzblNBaDgyWXpxekE4dlNRSWxPVmZtaWM2bEwtbURMN2pQYnplWnY0eG9PQW1nalZjWldzdS10M3pLTE55djh6OTJhSDF0WC1paks1V1pQQUhfSnZaQkpnYjUwRGxXcXBJc0hUZw?oc=5"
+    "【 大雪情報 】27日午後6時までの24時間に北陸で最大80センチ 東海・近畿・中国で60センチ 関東南部の平地でも1センチの予想【大みそかまでの大雪と雨のシミュレーション・26日午後9時更新】",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1OUWNmdnUzS29Ockx1UklnVFRZOFdjRFlHcXRxRk9kRWZiZjlqMFN4NUw1U2FSRlhCQUpBNDdxM0tIelJfbmN3cTVILXZwWUw0elJKYVpmOW81ckVwMFU3Nw?oc=5"
    ],
    "samples": [
     {
-     "title": "医療機器めぐる“贈収賄” 実績ない機器120回超使用",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9kRGY1aEwzblNBaDgyWXpxekE4dlNRSWxPVmZtaWM2bEwtbURMN2pQYnplWnY0eG9PQW1nalZjWldzdS10M3pLTE55djh6OTJhSDF0WC1paks1V1pQQUhfSnZaQkpnYjUwRGxXcXBJc0hUZw?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-26T12:37:15+09:00"
+     "title": "【 大雪情報 】27日午後6時までの24時間に北陸で最大80センチ 東海・近畿・中国で60センチ 関東南部の平地でも1センチの予想【大みそかまでの大雪と雨のシミュレーション・26日午後9時更新】",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1OUWNmdnUzS29Ockx1UklnVFRZOFdjRFlHcXRxRk9kRWZiZjlqMFN4NUw1U2FSRlhCQUpBNDdxM0tIelJfbmN3cTVILXZwWUw0elJKYVpmOW81ckVwMFU3Nw?oc=5",
+     "source": "TBS NEWS DIG",
+     "published": "2026-12-26T21:00:00+09:00"
     },
     {
-     "title": "医療機器めぐる“贈収賄” 元福島県立医大の医師ら起訴",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBRdVg4Q0pDdVBYSm9VT18xLUNnX0lSZFVubVNmVC1yTVh5SGFjbEFCeWtXb3dLVG1veC1ocXdxbDk1Ulk5RmFtcHc3UjFCYS1UZm5UdmFYS0FHeDFBQlVmakVvU3lrdTlvNXptSjZHOTNNUQ?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-26T05:56:42+09:00"
+     "title": "【関東甲信の雪】東京は26日夜に所々で雪 箱根から多摩・秩父で3センチ、関東南部の平地で1センチ予想 27日朝はさいたま市で氷点下1度か【雪・雨シミュレーションと16日間天気予報】気象庁",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBXOGVPQ19tS1hqVjdNLU0yTXdLSGVrVGlVN1prVzBQTUZjTXdmMG9YMWYyd2w0S0lNX1UyMW1iNnhqQlBNeWxBeTFJV0RtNC1Td1FpMU1YSQ?oc=5",
+     "source": "TBS NEWS DIG",
+     "published": "2026-12-26T18:23:00+09:00"
     },
     {
-     "title": "事実上“骨抜き”表現で決着 高齢者の医療費窓口負担の3割拡大めぐる自民･維新の舞台裏 越年協議へ…消えたもう一枚の「改革工程表」（TBS NEWS DIG Powered by JNN）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YdU1jV3JzZUhycmNUUDRKWUl2cUxjd0lQczFRYUFsQ2NmZjFibV9pS3VVQUx2Tkl5OEY0R3JqVzdWMDRUaHNMcjM3ZkswNHduZ216NkNPZkU3YXp2NFVJX0FEUFg4VDhubVdwUEpjamNveFZQX25qOVVDaElpNnM?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-25T22:18:17+09:00"
+     "title": "年末年始の帰省客を直撃 最強寒気 27日にかけ“警報級大雪”に警戒 鉄道運休・空の便欠航相次ぐ… 多い所で山地70cm・平地30cm予想",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TZkpXUE5SZlVLZ1p2Q1h0QnUyRUF1cnVSVS1GbzNoaml3U0hTUkNjZnVJZHpNVkliRXU2TXhoZzZ1TElCM0prVlgyNFU3OW5EM3RqNTVKMA?oc=5",
+     "source": "TBS NEWS DIG",
+     "published": "2026-12-26T12:30:45+09:00"
     }
    ],
    "watch": false,
-   "alerted_at": "2026-10-15T18:27:36.449317+09:00"
+   "alerted_at": "2026-12-20T03:44:04.478790+09:00"
   },
   {
    "kw": "家族",
@@ -1389,9 +1475,9 @@
     5,
     5,
     2,
-    3,
+    4,
     2,
-    6,
+    5,
     5
    ],
    "latest": [
@@ -1425,23 +1511,29 @@
    "kw": "クリスマス",
    "level": "high",
    "d24": 17,
-   "baseline": 14.3,
+   "baseline": 14.5,
    "ratio": 1.2,
-   "consecutive": 18,
+   "consecutive": 19,
    "days": [
     9,
-    9,
     8,
-    11,
-    25,
-    24,
+    10,
+    12,
+    27,
+    21,
     17
    ],
    "latest": [
-    "ロシアが攻撃 1人死亡13人負傷 “クリスマス停戦”終了直後",
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZbkJYMnpnTUswekJFTkl1VEF5ckpOTXdIZ2Vwb1A4cVg5NENsOGRETTlaU2k0Y1otVm44OW9VUGtDaXpUVDNubVdBa3VaODlDYnVXTE9zOTlxWUVENWlETG1JR3M0SVZSTUZsM0N3am83Rm5qMlhQaGZ3?oc=5"
+    "クリスマス停戦明けのキーウに弾道ミサイル着弾 14人死傷、住宅や学校にも被害",
+    "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xc3JxSDAycVl1VjRtbTdGdS1YcTY5ZFpPU0M5ekdVcFpORzFfazkzSkFjWnNWQlhPdEttbUlYM3FIOE1iN21paVZyNG9odw?oc=5"
    ],
    "samples": [
+    {
+     "title": "クリスマス停戦明けのキーウに弾道ミサイル着弾 14人死傷、住宅や学校にも被害",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xc3JxSDAycVl1VjRtbTdGdS1YcTY5ZFpPU0M5ekdVcFpORzFfazkzSkFjWnNWQlhPdEttbUlYM3FIOE1iN21paVZyNG9odw?oc=5",
+     "source": "FNNプライムオンライン",
+     "published": "2026-12-26T19:39:00+09:00"
+    },
     {
      "title": "ロシアが攻撃 1人死亡13人負傷 “クリスマス停戦”終了直後",
      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZbkJYMnpnTUswekJFTkl1VEF5ckpOTXdIZ2Vwb1A4cVg5NENsOGRETTlaU2k0Y1otVm44OW9VUGtDaXpUVDNubVdBa3VaODlDYnVXTE9zOTlxWUVENWlETG1JR3M0SVZSTUZsM0N3am83Rm5qMlhQaGZ3?oc=5",
@@ -1449,16 +1541,10 @@
      "published": "2026-12-26T17:56:38+09:00"
     },
     {
-     "title": "クリスマス一時停戦終了で攻撃とロ国防省",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTGtyZWhSaW40bUFHZTVYeHBjQmVTYm83Mk8tcUhHb0RreUN5dGtla0RKTF9QcHh3X1Q1YnhNS3d0VTVCZG5Pb1gwSllZRVpJLW9abExsVTRzRGQ2cnNCTURheDBTaGpxRG1TanJUNm9mWUJtbFFvSkx5MjhDaGFHU3lBWWpJMHB3Q3fSAY8BQVVfeXFMTml2dWlkcDY2MEwweFNWdHh1a3pGbXZFWG9BT0phVGZBR3Z5SkJ0c2xmeTV0SFNSdndyTEFQa1ZIMXhZVjFFUDFZN3NzRjlqUGJIRnUzLXRXeTR5UkpIdG5lNjQ4WGREVE10NmU4QkxSOU9KR1VWd3A1MGljNXlIRTA4NUxfM2p1bU9HQmd1VE0?oc=5",
-     "source": "ｄメニューニュース",
-     "published": "2026-12-26T14:43:00+09:00"
-    },
-    {
-     "title": "【 LE SSERAFIM・チェウォン】サンタコスチュームでツアー終了報告に反響続々「こんなにかわいいサンタ見たことない」「クリスマスの天使のよう」（TBS NEWS DIG Powered by JNN）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hYXRjZXRPZ0xacUtvZ0Vkbl9GNFJCOWRCU3ZFYkUyMmxHYUlRQWw2WjVqMWJpRzFHRnhpNkJJaU9TMVcwMWFscDBUd2dBZVZ5Slc3b2RnX3pvaEhvSEZSU05IZUt6dzFNbklqNXRuUDdTbjRtOUkzNV9tWWtvX1E?oc=5",
+     "title": "【 村重杏奈 】今年のクリスマスは「平日ですのでいつも通り!」「ですが、女子っつーもんは何がなんでもクリスマスをやりたい生き物なので」 (TBS NEWS DIG Powered by JNN)",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQlFUNnNQSXM4NkpEbkZlTmJkRXYwZjE0bmx3SnV3cGVJeXJYaW9EYzVTVWJhNGFPUTFfOGpsdG82VEdROUx0OEFNX0d6akVkcEhzZnFDOVlzQ2J4cnpaYk9KcUZLbEg4WUxJV0NuN1ViZ2Z2c1dibHF5ampQNzJoTFVhTkJWb09pZ0JWUzhB?oc=5",
      "source": "Yahoo!ニュース",
-     "published": "2026-12-26T12:39:16+09:00"
+     "published": "2026-12-26T15:47:04+09:00"
     }
    ],
    "watch": false,
@@ -1468,23 +1554,29 @@
    "kw": "鹿児島",
    "level": "high",
    "d24": 13,
-   "baseline": 10.5,
+   "baseline": 10.7,
    "ratio": 1.2,
-   "consecutive": 7,
+   "consecutive": 8,
    "days": [
-    8,
     9,
-    11,
-    10,
+    8,
     12,
-    13,
+    12,
+    9,
+    14,
     13
    ],
    "latest": [
-    "ドア開いた状態で市電が走行 重大インシデントとして調査 鹿児島市",
-    "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1GWTdGUURZWDMxNWloWlQ0eG1PNjlEZ0JiX29qOV9DU2gwLUpsRkI3Q3M3akF3WGhsTVNITi1EWVF5U3BtMDRlbV9QTTN2Zw?oc=5"
+    "２７日朝にかけて山地中心に大雪のおそれ 鹿児島",
+    "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBvUmlYeHJKc0NZNXN3ZF94Z3JGNFV1SnlrZGJzOFVkeGtBQ0poZXJraHU1MDNWQ001aEpuRzJ0cWZyX195dnptRnBrS3pidw?oc=5"
    ],
    "samples": [
+    {
+     "title": "２７日朝にかけて山地中心に大雪のおそれ 鹿児島",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBvUmlYeHJKc0NZNXN3ZF94Z3JGNFV1SnlrZGJzOFVkeGtBQ0poZXJraHU1MDNWQ001aEpuRzJ0cWZyX195dnptRnBrS3pidw?oc=5",
+     "source": "FNNプライムオンライン",
+     "published": "2026-12-26T18:09:00+09:00"
+    },
     {
      "title": "ドア開いた状態で市電が走行 重大インシデントとして調査 鹿児島市",
      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1GWTdGUURZWDMxNWloWlQ0eG1PNjlEZ0JiX29qOV9DU2gwLUpsRkI3Q3M3akF3WGhsTVNITi1EWVF5U3BtMDRlbV9QTTN2Zw?oc=5",
@@ -1496,32 +1588,112 @@
      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE11ZG55R2pab19VeDNaSXNNRVlwVVFTQ1g3WFZ2eWZCdmdrdHlFelJac1pFd0lIWnN5NE40OXVYX05yQk9adTNOQWc3b3ZGUQ?oc=5",
      "source": "FNNプライムオンライン",
      "published": "2026-12-26T18:05:00+09:00"
-    },
-    {
-     "title": "県内各地で気温下がる 海の便など交通にも乱れ 鹿児島",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE14LTM2SXRYa0txWUtZTGZ4QkdBMERTbHZTZnByMm8xLUFvOTFQbDI5dEs4VjB5bUJzbFFRTzJBZTJKMV9RNlI1MWo2eHV0YXJwTXIyam1FMA?oc=5",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-26T17:32:00+09:00"
     }
    ],
    "watch": false,
    "alerted_at": "2026-10-13T20:49:50.638112+09:00"
   },
   {
-   "kw": "管理",
+   "kw": "新潟",
    "level": "high",
-   "d24": 6,
-   "baseline": 5.0,
+   "d24": 5,
+   "baseline": 4.3,
    "ratio": 1.2,
    "consecutive": 6,
    "days": [
-    0,
-    9,
+    5,
+    5,
     4,
+    5,
+    1,
     6,
+    5
+   ],
+   "latest": [
+    "新潟 湯沢町 側溝で男児見つかり重体 雪遊びで不明の園児か",
+    "https://news.web.nhk/newsweb/na/nd-20261226de98240"
+   ],
+   "samples": [
+    {
+     "title": "新潟 湯沢町 側溝で男児見つかり重体 雪遊びで不明の園児か",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261226de98240",
+     "source": "NHK 主要",
+     "published": "2026-12-26T19:21:00+09:00"
+    },
+    {
+     "title": "新潟県で最大震度1の地震 新潟県・阿賀野市（FNNプライムオンライン（フジテレビ系））",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92SGxfdUV4UWY1Q1labkxJTG83MlhxaFkwQ0hpc1RBaVl4RnRESFMwZnVpd0owbm5McEhtWHVYZ3plS2NKT2ItdUpDR3hobGVFQXVxQ0tKbk1SeWZVZXZIUzdSNThwQjlmRHctMFpzZl9lRENkZXFqWTFaU2lGeE0?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-26T16:49:19+09:00"
+    },
+    {
+     "title": "新潟県で最大震度1の地震 新潟県・阿賀野市（TBS NEWS DIG Powered by JNN）",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1cm1mNHhIT1p3OGR2bzBRMzdLeGRmSEl1eFpSME1iSlVyMFMtZ2ZhV0pTNm4wXzRqUnlPcm84NDZ4QXpkOXBlMlRyNXUyNXZfTWxxT1FRZ3dqY1E2emM5RjF4OWZyczdTYnd3LW42enhrT1VNUmZ0SkZnMVg1Ym8?oc=5",
+     "source": "Yahoo!ニュース",
+     "published": "2026-12-26T16:49:13+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-10-16T09:06:03.627712+09:00"
+  },
+  {
+   "kw": "備え",
+   "level": "high",
+   "d24": 3,
+   "baseline": 2.5,
+   "ratio": 1.2,
+   "consecutive": 2,
+   "days": [
+    2,
+    1,
+    0,
+    0,
+    0,
+    12,
+    3
+   ],
+   "latest": [
+    "「雪で信号が見えない」長崎で目撃された現象 「省エネ・長寿命」LEDの盲点【大雪への備え】",
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE44QktPQkY1em9feTBQOEwxZzlnY0swdGk5SEo5YnZKMVprbzRnTFlzSWgtMmt6OXVrdUJPV2VsZzFWNjhzN2ZHbi1DQ3dKYklsbzNTWDNtOU5fVUstaHhGSGlBLXQ?oc=5"
+   ],
+   "samples": [
+    {
+     "title": "「雪で信号が見えない」長崎で目撃された現象 「省エネ・長寿命」LEDの盲点【大雪への備え】",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE44QktPQkY1em9feTBQOEwxZzlnY0swdGk5SEo5YnZKMVprbzRnTFlzSWgtMmt6OXVrdUJPV2VsZzFWNjhzN2ZHbi1DQ3dKYklsbzNTWDNtOU5fVUstaHhGSGlBLXQ?oc=5",
+     "source": "TBS NEWS DIG",
+     "published": "2026-12-26T18:21:00+09:00"
+    },
+    {
+     "title": "楽しみながら“備え”学ぶ 体験型防災イベント",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xUlFpQmJ1MTB4LU1rWDl0cEpzeHZsekZxX2dkQk16RmlqUmRfbHlwZTJvcC1LTHloZmNMZFJWdXlxZ3JIa0pQMlY5azU5NHZnRnkxMXByVlBHSVBiSVN5eWNQSF8?oc=5",
+     "source": "TBS NEWS DIG",
+     "published": "2026-12-26T16:44:00+09:00"
+    },
+    {
+     "title": "ちょっと多めのパンやラーメン購入が「備蓄」に 日常生活の工夫で災害への備えを 防災庁発足で考える“自助”",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9EMlFoNnkxYnZST3YxSE5YVF9MdDRybi0zcXRzR1U2dnloVjdURUw5X1NXazZ4MEdxSjB2Ql9KZ1p5MFgxY3FuQU9ONmE2UQ?oc=5",
+     "source": "FNNプライムオンライン",
+     "published": "2026-12-26T11:00:00+09:00"
+    }
+   ],
+   "watch": false,
+   "alerted_at": "2026-12-19T17:28:02.967169+09:00"
+  },
+  {
+   "kw": "管理",
+   "level": "high",
+   "d24": 5,
+   "baseline": 5.2,
+   "ratio": 1.0,
+   "consecutive": 6,
+   "days": [
+    1,
+    8,
     6,
     5,
-    6
+    6,
+    5,
+    5
    ],
    "latest": [
     "開通から30年…長野市の「五輪大橋」がきょう26日から無料化 周辺道路の渋滞緩和に期待 長野県道路公社は管理する有料道路がなくなったため解散",
@@ -1549,187 +1721,457 @@
    ],
    "watch": false,
    "alerted_at": "2026-10-15T06:19:34.937122+09:00"
-  },
-  {
-   "kw": "日産",
-   "level": "high",
-   "d24": 5,
-   "baseline": 4.3,
-   "ratio": 1.2,
-   "consecutive": 12,
-   "days": [
-    0,
-    0,
-    1,
-    9,
-    10,
-    6,
-    5
-   ],
-   "latest": [
-    "ホンダが経営再建中の日産に少額出資を検討 比率は数％か 日産もホンダ側の合弁会社への出資検討",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLdm1TR2xpSnlzYUwxZlhxZ3NDUGNrMFd2NHJYMEdVZHp6SnhtOEhjRExqQk1GV1dtVGc4S1ZGR21QQUZYR21rTGMwWFVaeGh4bWUtY3NEMEdvVGJkd0FiTEFHcEd0N1lRUEktVU1zRkpSSUxQYmloOGlIMUdnRFU?oc=5"
-   ],
-   "samples": [
-    {
-     "title": "ホンダが経営再建中の日産に少額出資を検討 比率は数％か 日産もホンダ側の合弁会社への出資検討",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLdm1TR2xpSnlzYUwxZlhxZ3NDUGNrMFd2NHJYMEdVZHp6SnhtOEhjRExqQk1GV1dtVGc4S1ZGR21QQUZYR21rTGMwWFVaeGh4bWUtY3NEMEdvVGJkd0FiTEFHcEd0N1lRUEktVU1zRkpSSUxQYmloOGlIMUdnRFU?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-26T05:46:14+09:00"
-    },
-    {
-     "title": "ホンダ 日産とEV用電池で連携を検討 株式取得も交渉したい考え",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261226de97918",
-     "source": "NHK 主要",
-     "published": "2026-12-26T01:10:03+09:00"
-    },
-    {
-     "title": "ホンダ 日産に少額出資を検討",
-     "url": "https://news.yahoo.co.jp/pickup/6607612?source=rss",
-     "source": "Yahoo 経済",
-     "published": "2026-12-25T22:02:31+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-11-12T03:29:16.283336+09:00"
-  },
-  {
-   "kw": "道路",
-   "level": "high",
-   "d24": 7,
-   "baseline": 6.2,
-   "ratio": 1.1,
-   "consecutive": 6,
-   "days": [
-    15,
-    13,
-    0,
-    3,
-    2,
-    4,
-    7
-   ],
-   "latest": [
-    "雪予報で高速道路の一部で通行止め",
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE5BY1NhamtVMmpDT3p0M05KTWhYT2MxSEs3UVhtd2Rkci1OUmhYcnNFRnRYRWRpRFVtSVhfM2hkaWg5WU1SZ3NsTFdVVElhaW5IYkdCdFhBNFFjRE5UaDhkUnlXd05Za3djTWZXOWg3emVZQQ?oc=5"
-   ],
-   "samples": [
-    {
-     "title": "雪予報で高速道路の一部で通行止め",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BY1NhamtVMmpDT3p0M05KTWhYT2MxSEs3UVhtd2Rkci1OUmhYcnNFRnRYRWRpRFVtSVhfM2hkaWg5WU1SZ3NsTFdVVElhaW5IYkdCdFhBNFFjRE5UaDhkUnlXd05Za3djTWZXOWg3emVZQQ?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-26T18:07:00+09:00"
-    },
-    {
-     "title": "道路を横断中の高齢女性が乗用車にはねられ重体 車を運転していた４１歳の男を現行犯逮捕【岡山】",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9oWnNMenQ2V1Q3RUdtWS1FdVlGS2FxN2tJU2ZvMlhfLXg2aWk0YmJLS1ZWMUFvcUJqWFBvNnRCeEFGWHpIMm5RYlZrVklZZw?oc=5",
-     "source": "FNNプライムオンライン",
-     "published": "2026-12-26T18:00:00+09:00"
-    },
-    {
-     "title": "長野市の有料道路「五輪大橋」が無料化 「バンバン通らさせてもらう」市民も歓迎 徴収期限の30年満了",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBvSEhXajlJV05JdFpmNkV0YklvakFPaTB2RllUejF1ZDRYYXJMVXRkYkpPQ2NmTVd3OUp4aHg2cC05QTFtamZaVUJLVDMzUQ?oc=5",
-     "source": "FNNプライムオンライン",
-     "published": "2026-12-26T16:15:00+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-10-14T21:52:59.861526+09:00"
-  },
-  {
-   "kw": "平地",
-   "level": "high",
-   "d24": 5,
-   "baseline": 5.2,
-   "ratio": 1.0,
-   "consecutive": 6,
-   "days": [
-    10,
-    4,
-    0,
-    4,
-    6,
-    7,
-    5
-   ],
-   "latest": [
-    "年末年始の帰省客を直撃 最強寒気 27日にかけ“警報級大雪”に警戒 鉄道運休・空の便欠航相次ぐ… 多い所で山地70cm・平地30cm予想",
-    "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TZkpXUE5SZlVLZ1p2Q1h0QnUyRUF1cnVSVS1GbzNoaml3U0hTUkNjZnVJZHpNVkliRXU2TXhoZzZ1TElCM0prVlgyNFU3OW5EM3RqNTVKMA?oc=5"
-   ],
-   "samples": [
-    {
-     "title": "年末年始の帰省客を直撃 最強寒気 27日にかけ“警報級大雪”に警戒 鉄道運休・空の便欠航相次ぐ… 多い所で山地70cm・平地30cm予想",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TZkpXUE5SZlVLZ1p2Q1h0QnUyRUF1cnVSVS1GbzNoaml3U0hTUkNjZnVJZHpNVkliRXU2TXhoZzZ1TElCM0prVlgyNFU3OW5EM3RqNTVKMA?oc=5",
-     "source": "TBS NEWS DIG",
-     "published": "2026-12-26T12:30:45+09:00"
-    },
-    {
-     "title": "【最新天気】27日は北陸の平地でも“ドカ雪”のおそれ 交通障害に警戒 発達雪雲が山陰にかかり26日は山陰・近畿北部で雪強まる（TBS NEWS DIG Powered by JNN）",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SMUloQWs3MmdNTGdTRXFpUjBTTGhjVnVzOVh5SkpzWFdYTFNSZERueFFYZVVEMnV2aWZySEVvRmdua1RSZG1IQVVmZXZKSHcyVWNkTW04OXFMa2Fia3hjaDFLc1FJYnpodVhRM0FrTDdWa09oM1BMaEpaYjFoYUk?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-26T12:27:23+09:00"
-    },
-    {
-     "title": "日本海側中心に平地でも大雪 警戒",
-     "url": "https://news.yahoo.co.jp/pickup/6607655?source=rss",
-     "source": "Yahoo 国内",
-     "published": "2026-12-26T11:59:13+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-12-20T03:44:04.478790+09:00"
-  },
-  {
-   "kw": "違反",
-   "level": "high",
-   "d24": 4,
-   "baseline": 4.2,
-   "ratio": 1.0,
-   "consecutive": 9,
-   "days": [
-    0,
-    3,
-    0,
-    6,
-    3,
-    13,
-    4
-   ],
-   "latest": [
-    "ロシアとウクライナの「クリスマス停戦」終了 双方が違反を主張、年末年始とロシア正教のクリスマスにも停戦予定",
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxQelFIb0otcnRoT0x5bzFVLU12N3QwNlZHSG5pcS1hLVJBYnBtQlg0bHRxMlNabDBUc1pyQjdNX0lSVHRPZU9CLXluSDI1a2lxX3JleWpuby1KNnpqUFNMbGl1UzRxUS1tdXpMWWRweW1saFhYV1lqbXRyM21sTk1ZblVKelFNTXV1bS1SZy1R?oc=5"
-   ],
-   "samples": [
-    {
-     "title": "ロシアとウクライナの「クリスマス停戦」終了 双方が違反を主張、年末年始とロシア正教のクリスマスにも停戦予定",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQelFIb0otcnRoT0x5bzFVLU12N3QwNlZHSG5pcS1hLVJBYnBtQlg0bHRxMlNabDBUc1pyQjdNX0lSVHRPZU9CLXluSDI1a2lxX3JleWpuby1KNnpqUFNMbGl1UzRxUS1tdXpMWWRweW1saFhYV1lqbXRyM21sTk1ZblVKelFNTXV1bS1SZy1R?oc=5",
-     "source": "Yahoo!ニュース",
-     "published": "2026-12-26T08:26:16+09:00"
-    },
-    {
-     "title": "“ヤマトリノ”「浅はかな行動で反省」起訴内容認める 麻薬取締法違反の罪",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB4TzNZQVRVWmRCQkFaZDE4NjNWbkFKNW8ta3lQOGJTaG5YTDRRQ0lsZzJKYzFLYjBIRl9UNVlUWXJzMlk1VS14MkNvWkFvdjAyV011QnFSWFluak91di1XVVRxRFhVWnh2V0hTeTZRckw5dw?oc=5",
-     "source": "テレ朝NEWS",
-     "published": "2026-12-26T00:59:08+09:00"
-    },
-    {
-     "title": "公取委元幹部が在職中に求職活動や再就職あっせん 違反を認定",
-     "url": "https://news.web.nhk/newsweb/na/nd-20261225de97748",
-     "source": "NHK 社会",
-     "published": "2026-12-25T22:43:00+09:00"
-    }
-   ],
-   "watch": false,
-   "alerted_at": "2026-10-14T21:52:59.861526+09:00"
   }
  ],
  "events": [
+  {
+   "id": "e52905e72842f65a",
+   "title": "大雪の影響 新千歳空港では便が欠航の利用客らが一夜過ごす",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261227de98348",
+   "source": "NHK 社会",
+   "published": "2026-12-27T02:30:09+09:00",
+   "keywords": [
+    "大雪",
+    "欠航"
+   ]
+  },
+  {
+   "id": "0a7fa94e29f624f8",
+   "title": "【大雪 車の注意点】「厚さ数cmの圧雪路面でスタックおそれ」",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261226de98299",
+   "source": "NHK 主要",
+   "published": "2026-12-27T02:17:32+09:00",
+   "keywords": [
+    "大雪"
+   ]
+  },
+  {
+   "id": "59fe9fedc945606f",
+   "title": "山陰は平野部でも雪が降り各地で積雪 明け方にかけて警報級の大雪に警戒 強い寒気、各地で「真冬の寒さ」に",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA3cElVUS13cHdEdUtCMzlmSHVQTm5XcnIxYVpUQmtZb0p6aHc0WXlBeGVIdmV5cnhLLVlOdmszcEhtZnFFSnk2a3lucWpIV3UyLXdNZzNhVQ?oc=5",
+   "source": "TBS NEWS DIG",
+   "published": "2026-12-27T02:01:22+09:00",
+   "keywords": [
+    "大雪",
+    "警戒"
+   ]
+  },
+  {
+   "id": "d6254a5f2d935182",
+   "title": "【戦力外通告】元オリックス・阿部翔太、夫を支えた元NMB48の妻の涙「新しい野球人生が歩めたら」34歳でつかんだ新天地は台湾プロ野球（TBS NEWS DIG Powered by JNN）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LZ1RiRzVibGVvRVQ5S09Eck9oX3N0UTJZTnQxVFJUVG1ubWYxdmd2MGp1d0VfeDAyVmxpcjdtbzhyZlVnbl9Nc3Q5Y1ZpU2RIZ3dkV0pKWE5hQlBmVmRQZ0dWQUk5TmQzY2RRdEhlVF9DVzBrS0hVeFRmRWF5U0k?oc=5",
+   "source": "Yahoo!ニュース",
+   "published": "2026-12-27T01:47:12+09:00",
+   "keywords": [
+    "JNN)",
+    "Powered",
+    "by"
+   ]
+  },
+  {
+   "id": "3dfc093830de0130",
+   "title": "ロシアがウクライナに大規模攻撃準備か 年末年始の停戦前にゼレンスキー大統領が警告",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBjM1ZPcjhUTXRYZmJHXzZPTUMzSHZlLWRaSUpLQ0J2TmZKYnRyYTBla2NIR05sSUV0TllIbnZ4TVRPN2FYLXhuNHhTMy1BN2FMajV4YlBDVFFpQkFqOVo5LThmUFpSaGhoWndvN1J2eHJzX3JuYjFMUTZ3?oc=5",
+   "source": "テレ朝NEWS",
+   "published": "2026-12-27T01:13:35+09:00",
+   "keywords": [
+    "年末年始"
+   ]
+  },
+  {
+   "id": "7c19a063d3a68552",
+   "title": "【独自】特別防衛監察アンケート内容判明 “私的訓練”後に陸自隊員 死亡",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBnUEFtQ1ZhQk9iQnJXYk13a0dpdzEzOGtzUmxNN295Z2J2TFd2X18zUVpST3NwU2NQQkMzTEEtNEtNYnUtbUJjU21ZZnBhQQ?oc=5",
+   "source": "FNNプライムオンライン",
+   "published": "2026-12-27T01:11:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "48dd728391841188",
+   "title": "京成押上線 全線で運転再開 脱線事故から3日ぶりに",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0wWjRRZEVYUW9wUTEwb2hoV1RNaHlqZnVKMEEtTC05am44XzkyY0xEbndKZlV4SzhhdEdhNkVUNmI0WnlEb1c2ZFVVc0VXUQ?oc=5",
+   "source": "FNNプライムオンライン",
+   "published": "2026-12-27T01:08:00+09:00",
+   "keywords": [
+    "全線",
+    "運転",
+    "運転再開"
+   ]
+  },
+  {
+   "id": "1d44e0e4e21835a2",
+   "title": "今シーズン最強寒気 日本海側で大雪 北海道で交通障害も",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBaLVFheGNhaVVSeWFZM01wMHhtc2dpWFFJMl9UZHpwYXF4NmdQN2RSLU03LVFpMDlROW9BSVpNMl82ZVlBZmpmYTJUaHVXUQ?oc=5",
+   "source": "FNNプライムオンライン",
+   "published": "2026-12-27T00:58:00+09:00",
+   "keywords": [
+    "北海道",
+    "大雪"
+   ]
+  },
+  {
+   "id": "a5c231aadf6ad86e",
+   "title": "今季最強寒波で帰省ラッシュに甚大影響 空港で混乱、“動けない車”続出",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5nQWtJNkw1R3BXRzdLd21zRG1PUDBkYUNPU0YyOUc1U1JJZWhZY0swVFRGQ0ZpZm5acE1yWjkzZHV2bExudXZrb05zQjJpazRfNUdxT1hhVkNnNnNMXzZnVDRRWXR3YmxRQnhwUVNMMGk5dw?oc=5",
+   "source": "テレ朝NEWS",
+   "published": "2026-12-27T00:52:00+09:00",
+   "keywords": [
+    "ラッシュ",
+    "帰省",
+    "帰省ラッシュ"
+   ]
+  },
+  {
+   "id": "3852fcabed6adbb8",
+   "title": "スーパーで売られていた「ホテイウオ」水族館で人気者に 富山",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261226de98310",
+   "source": "NHK 社会",
+   "published": "2026-12-26T23:59:16+09:00",
+   "keywords": []
+  },
+  {
+   "id": "38028be58e2e64df",
+   "title": "短期養殖マグロ 飲食店に広がり",
+   "url": "https://news.yahoo.co.jp/pickup/6607736?source=rss",
+   "source": "Yahoo 経済",
+   "published": "2026-12-26T23:54:02+09:00",
+   "keywords": []
+  },
+  {
+   "id": "c088ee48588373d3",
+   "title": "今井記者「応援に心から感謝」と伝言",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaU9JTTA5cU9uS2dhNklubmR2YW03cmlJdy1NZjdZOGJkRFd1dGpjLU43ZW5qYmJkWmoxdzZVYjlEOVNUUFVMbm9DbjM2ZWM1T2p5WlYxUEMxSTBfWm1Xa1JzV2JUX3BFRExpcjFEQ3V3TEhXODhkOTFObHIwbVE5TEtjS2F2YXB3R3dR0gGQAUFVX3lxTE5TcEhENk1TeG9jRmZSb04wVGtYTVdBYU4zU1M4ZmxxMDNDOEdXWkt2OUF3N3JVWUlfRWpYY0lwOVFxUG05UXdoWGRfRi1CMHVVMHQ0MWVDUmFxNG9PMHpNQ2R6ZmE4dUNHb1UxQmZ0VHEyeTNFTGNYMmdqekVBWFNRd3hueE9tR2JFalRRNW1yZw?oc=5",
+   "source": "ｄメニューニュース",
+   "published": "2026-12-26T23:50:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "22010873f71b1609",
+   "title": "レスリング全日本選手権 清岡もえが女子53キロ級で3連覇",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261226de98281",
+   "source": "NHK 主要",
+   "published": "2026-12-26T23:40:01+09:00",
+   "keywords": []
+  },
+  {
+   "id": "1a0757118ff42404",
+   "title": "中古家電 外国人バイヤーが熱視線",
+   "url": "https://news.yahoo.co.jp/pickup/6607735?source=rss",
+   "source": "Yahoo 経済",
+   "published": "2026-12-26T23:38:49+09:00",
+   "keywords": []
+  },
+  {
+   "id": "b4fc53d1e2a0f207",
+   "title": "自民道県連 パーティー開催大幅増",
+   "url": "https://news.yahoo.co.jp/pickup/6607734?source=rss",
+   "source": "Yahoo 国内",
+   "published": "2026-12-26T23:22:23+09:00",
+   "keywords": []
+  },
+  {
+   "id": "294b0ffd7ca3a149",
+   "title": "都内で今井記者の「解放を求める会」 妻・のぞみさんの新たな手紙 拘束から75日",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBHOUpQOXZ1MXhkR1l4ZXhRQ3VWNlhURHJPalBHVHl5VlE1U01xc0J1SHhrSXB4alBLTFUySUk2bF9pRXZTdklaREg5dmFGSnI3M2sydE1XTE5VaDc1ejlCSkl5WnZVMGFaNVU2RWtUSkpUU1BEZlk5VVl3?oc=5",
+   "source": "テレ朝NEWS",
+   "published": "2026-12-26T23:20:20+09:00",
+   "keywords": []
+  },
+  {
+   "id": "d8b2e789bdd298c9",
+   "title": "来春にも最高裁が統一的判断か…『同性婚』など結婚の平等実現を求めるイベント「生きたい生き方を選べる社会に」",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE82R3kxN0dRczBvajh2X2NaRkZocTNaaGM2ZVAwcmNPbEx5RTR1NUxWUzVrLXpKWXl6UEVKWUZMSXRQMWdWYnZqUmNzUFJkZw?oc=5",
+   "source": "FNNプライムオンライン",
+   "published": "2026-12-26T23:17:33+09:00",
+   "keywords": []
+  },
+  {
+   "id": "7b2c52c0d18f88cd",
+   "title": "大雪 高速道路一部で通行止め 空の便にも影響 欠航相次ぐ",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9lWmFlOE5iZ3d4M2doM3MxTlhFT1RUVGR1NjJMaFdmT0pJX2oyUWhVbWN6ZHBWTmd0emVOQXhHcFNvbklYSXVWVXdDaTRCeGk1NzdOQ2ZkS2tLVlB1TFBBNHlNRXZodG5QZjFwTmdfMG1RUQ?oc=5",
+   "source": "テレ朝NEWS",
+   "published": "2026-12-26T23:15:21+09:00",
+   "keywords": [
+    "大雪",
+    "欠航",
+    "道路"
+   ]
+  },
+  {
+   "id": "cf92f559eea941cf",
+   "title": "観光公害で苦情 市が駐車場閉鎖",
+   "url": "https://news.yahoo.co.jp/pickup/6607731?source=rss",
+   "source": "Yahoo 主要",
+   "published": "2026-12-26T23:07:40+09:00",
+   "keywords": []
+  },
+  {
+   "id": "f1ffea850b15ab78",
+   "title": "日本海側中心に大雪 情報まとめ",
+   "url": "https://news.yahoo.co.jp/pickup/6607730?source=rss",
+   "source": "Yahoo 国内",
+   "published": "2026-12-26T22:57:46+09:00",
+   "keywords": [
+    "大雪"
+   ]
+  },
+  {
+   "id": "d38dd9fdd14e1131",
+   "title": "漫画家の日野日出志さん死去",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWDFLbVBtRG9HN1pNWkNaSlNqVWFzNFJxamw0NThGMGJkSXNCMDRwWUMyRUJXTEdmU1ZCNzd6c3JBek1Id0tzcHc2TFRBTmVGVXo2UUxrQmV1Mno1RU44WXd2WGI2T1hYbGtPUlNNZGpjV0h4aExVWUhEcDhxckR1aGNHUjNXcUQwS1FuMlVUY0Z5TlBl0gGaAUFVX3lxTE5oVm04b0cyQlhxRFpIckh1dFFEMk9Rc2xFMWV5VlIwTVdTLWtYa2N4UEQtZ0dsS2pmcEVTX2ZxaWZ5Ty1KdXdkdGZCMVNvV2hqdjRyUUdmTXV6UTNMakMzbHFwRVlNNk9VdHBIeWNuNlJDYTNNYm9OQXgxNWZFVzR4aVRVdHVoVEtOdjl1OUc3SXUxbUdNMWFnaXc?oc=5",
+   "source": "ｄメニューニュース",
+   "published": "2026-12-26T22:51:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "5b5101b5218bb933",
+   "title": "【動画】大雪の見通し 注意点は 気象予報士が解説（26日21時）",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261226de98285",
+   "source": "NHK 主要",
+   "published": "2026-12-26T22:40:47+09:00",
+   "keywords": [
+    "大雪"
+   ]
+  },
+  {
+   "id": "505ef5fdda1987f7",
+   "title": "旅行システムUSAEL、予約情報170万件流出か パスポート番号なども",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Nd1BEbkFvSHFzcXNaNEszRXJRd09pUldzVUV1RzJfZGltYTlrTV9iZ2Z6bmcyTDVJR2VfZkpXYmZ4WUZqTmdaX3IxYnVKWm0tSmFlNDNCaGlvVTNtMGxZenFXbXR0QjhhWnNMRg?oc=5",
+   "source": "日本経済新聞",
+   "published": "2026-12-26T22:32:42+09:00",
+   "keywords": []
+  },
+  {
+   "id": "d91eeb4fdc287ffc",
+   "title": "【大雪影響】空の便は26日JAL・ANAで計204便が欠航 27日も一部で欠航 圏央道の一部区間で「予防的通行止め」実施 午後9時現在",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5nekZZOThEQ2s0aXdEb2VIZ2FfTndQTUJnbVFHNDVHeTRHemZMM2U4TkN3SS1QaWJ0bEctdHRNb0xMQ08wNTExLURxaFU0YUFGcnNFQkFBWQ?oc=5",
+   "source": "TBS NEWS DIG",
+   "published": "2026-12-26T22:30:44+09:00",
+   "keywords": [
+    "ANA",
+    "JAL",
+    "大雪",
+    "大雪影響",
+    "欠航"
+   ]
+  },
+  {
+   "id": "73aa4b09a6c63ad1",
+   "title": "【大雪影響】空の便は26日JAL・ANAで計204便が欠航 27日も一部で欠航（TBS NEWS DIG Powered by JNN）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02TVc3QmtEY3p2STVFSWtiaGZfd1dRWFVQcUV2ZkRCS1dHMUJiU05fMFRCNk92WThGY2xSdlJHR3ZNWHNZeEgtc2NuZ0thZ3NuMFN2TUQ4ZDlIaWF4Rk5sWGlScTRsZGFzc2RmSndqUVM2YkNNODVMc0xILVc1LWs?oc=5",
+   "source": "Yahoo!ニュース",
+   "published": "2026-12-26T22:29:43+09:00",
+   "keywords": [
+    "ANA",
+    "JAL",
+    "JNN)",
+    "Powered",
+    "by",
+    "大雪",
+    "大雪影響",
+    "欠航"
+   ]
+  },
+  {
+   "id": "8c896209b306c40b",
+   "title": "上福ゆき プロレス引退試合で搬送",
+   "url": "https://news.yahoo.co.jp/pickup/6607725?source=rss",
+   "source": "Yahoo 主要",
+   "published": "2026-12-26T22:20:13+09:00",
+   "keywords": []
+  },
+  {
+   "id": "e21fb088311e5945",
+   "title": "中井亜美が初Ｖ 全日本フィギュア",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLUmQ3Z1JXTDAybktRN2xVNm1HQW5KcUhXYjF1akg1YkZmVDFhbm8yeEJqeldxc254bjgybXVMZUZnZUVBTlM0QWRFQ2h1NUw1VmczQS1B?oc=5",
+   "source": "春日部経済新聞",
+   "published": "2026-12-26T22:18:03+09:00",
+   "keywords": []
+  },
+  {
+   "id": "562216f559d81dda",
+   "title": "中井亜美、全日本フィギュア初制覇「今までの人生の中で一番濃い1年」ミラノ五輪から始まった激動の1年を振り返る",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaXNDbk1ScFgySVNoUVZ0ZWhQR0VVazVDR3ZJMXJyMS1mWVlfNHlPX0JkX05wMjRiZ3gta0kwbE9MaV9kNkFZS1c3WHg3djdEWmM1Q0dCRUhoN3RVbS1zZzFFcHdaWHpqTFpWX3B1NlhrUmpuWkllRmJZcFJ4ZGt4WWF4eGg3VkZTSndUVzNR?oc=5",
+   "source": "Yahoo!ニュース",
+   "published": "2026-12-26T22:13:13+09:00",
+   "keywords": []
+  },
+  {
+   "id": "f813098a9408d83e",
+   "title": "武豊 レースで声上げ注意を促す",
+   "url": "https://news.yahoo.co.jp/pickup/6607723?source=rss",
+   "source": "Yahoo 主要",
+   "published": "2026-12-26T22:12:39+09:00",
+   "keywords": []
+  },
+  {
+   "id": "784484dd9d488438",
+   "title": "フィギュア全日本選手権 中井亜美が初優勝 女子シングル",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261226de98272",
+   "source": "NHK 主要",
+   "published": "2026-12-26T22:04:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "60121a340f241516",
+   "title": "麻生グループ企業姿勢 厳しい視線",
+   "url": "https://news.yahoo.co.jp/pickup/6607721?source=rss",
+   "source": "Yahoo 経済",
+   "published": "2026-12-26T22:00:26+09:00",
+   "keywords": []
+  },
+  {
+   "id": "ddb2c8b6d2fa685c",
+   "title": "アナタは全部わかりますか？2026年を総まとめ！イマドキの常識にアップデート",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tNWQ0UXUxZ1pQVll2dnJRYzZ1YURrd1ROcmVVbHhpUWRfeVFRbl9wUzAxci1DZVFkdUl6czJwZ3F6LXhDYXd2b3g4Wm9vbHhnTlpYQXItLUp5dUZUdkZBazJQRVZYc3NVUVZQbTAyRnVjUQ?oc=5",
+   "source": "テレ朝NEWS",
+   "published": "2026-12-26T22:00:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "5220a0dff61569e5",
+   "title": "ベネッセに不正アクセス 全デジタルサービス停止",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBVSzhTZlBDdmN3UXlZV2NNdndQQloxZUVEUXJ0cVI2MjhnSGpBZ0VhY0NJRGRUbEtfdXRRM1BsMzBObnRiRXhkUGwyVQ?oc=5",
+   "source": "47NEWS",
+   "published": "2026-12-26T21:54:02+09:00",
+   "keywords": []
+  },
+  {
+   "id": "60d2c93fa7238e7b",
+   "title": "ベネッセに不正アクセス　全デジタルサービス停止",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSmVhRUZWSmlNZnhra2JmOFRUc2hmeGZCWmREZGRwMVJDczBkdEFjM3lJTzZlWjVCZEVKMW44LU1Ueld6UTZTNGJSUFFTSEh1dEJQNGdVR1lvZ2ttQm90Z1FfcWdRUzlROFBmVHhvNkhuZk1UQlFhckdMbnBnSjNBTHBNRkthZUc4VGNtdFF6QUpONk3SAZMBQVVfeXFMTUplYUVGVkppTWZ4a2tiZjhUVHNoZnhmQlpkRGRkcDFSQ3MwZHRBYzN5SU82ZVo1QmRFSjFuOC1NVHpXelE2UzRiUlBRU0hIdXRCUDRnVUdZb2drbUJvdGdRX3FnUVM5UThQZlR4bzZIbmZNVEJRYXJHTG5wZ0ozQUxwTUZLYWVHOFRjbXRRekFKTjZN?oc=5",
+   "source": "ｄメニューニュース",
+   "published": "2026-12-26T21:54:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "08bea8f334e87936",
+   "title": "【佐々木蔵之介＆見上愛】「いよいよ始まる！」、大役に興奮＜芸能動画＞",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Hc1dNZjdVUWF2VDV6azdRa0pIMHZJa1l0ZlItY19vQ0t2X0tmZmZQVFhUajJjM3NSQXpTbzFkR0llYjVadzdPcW5PQjZ2VHY2R1dmUnYweFFwOFZSZmtkREF2NXVNWlZsZDhmejIxbzE?oc=5",
+   "source": "テレ朝NEWS",
+   "published": "2026-12-26T21:34:39+09:00",
+   "keywords": []
+  },
+  {
+   "id": "78a6a28ef5f70e1f",
+   "title": "雪遊び中に不明の3歳 死亡確認",
+   "url": "https://news.yahoo.co.jp/pickup/6607720?source=rss",
+   "source": "Yahoo 主要",
+   "published": "2026-12-26T21:32:29+09:00",
+   "keywords": []
+  },
+  {
+   "id": "0fd8b9d17781d760",
+   "title": "[写真]【政治資金規正法違反の疑い】小野田経済安保相が刑事告発された！《2022年参院選の“事務所費肩代わり”疑惑》",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1SU285N3hpOERrTFlFRnAyN2ViQ3JoY1FiNFN1czVzTUI1LWlfd3pHcDBkRzdxNW1BdmpIOExna1VpQi1LeUNTOUEyNjdtT0NJ?oc=5",
+   "source": "文春オンライン",
+   "published": "2026-12-26T21:21:53+09:00",
+   "keywords": []
+  },
+  {
+   "id": "fd2c3e163dad84ad",
+   "title": "女子５３キロ級は清岡もえ３連覇",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCWEg2VU4ybGRkV2FSeWIwaDZsUFFsWnMwLTdPcThEam1wcUxhejBqRnJ4QXA1MkZ4VUpVdXVvc1ZKUHRjNzdMX1Q0TnpNNWgxMjNsSFl3?oc=5",
+   "source": "春日部経済新聞",
+   "published": "2026-12-26T21:18:52+09:00",
+   "keywords": []
+  },
+  {
+   "id": "9de5114b13af48e4",
+   "title": "外国人の重要土地取得 都心に集中",
+   "url": "https://news.yahoo.co.jp/pickup/6607713?source=rss",
+   "source": "Yahoo 国内",
+   "published": "2026-12-26T21:08:35+09:00",
+   "keywords": []
+  },
+  {
+   "id": "e1d73366454e9110",
+   "title": "【波浪警報】福井県・福井市、敦賀市、小浜市などに発表 21:06時点（TBS NEWS DIG Powered by JNN）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40TGZRekJBb2JPQ0JQT0pPSG1PazkyY3ZpSkZkN3EycmNWRVFRLTVxMVh4OE1URTJLTENYWmdOUWx6dVFEM3VoTUJEakhtUURvcjdoWS11QlNjU1c4eS13NUJxOTR0V01GdnVMWlJfb0h2eTJEWEd2LXRLMXlWdms?oc=5",
+   "source": "Yahoo!ニュース",
+   "published": "2026-12-26T21:08:14+09:00",
+   "keywords": [
+    "JNN)",
+    "Powered",
+    "by",
+    "時点",
+    "時点(TBS",
+    "波浪警報"
+   ]
+  },
+  {
+   "id": "b9f3d378b170e70d",
+   "title": "【波浪警報】福井県・福井市、敦賀市、小浜市などに発表 21:06時点 (TBS NEWS DIG Powered by JNN)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYnZhWkFMbHBtYkZPck12eFI4OC1RME9rdDVHNlZobmJKanQyYjUzOXc5d0s2WG03WDBLLWxFX0VFTzBMMkhhRzFibU9weDFLQTNFMV9NWTRiWWNuWXJ3QktFb3lxQzl4ZEFXNEgxRkhpSVQ4SlphV0tkNUJUX1NTY1JOOFRhUFFyaFYzS05R?oc=5",
+   "source": "Yahoo!ニュース",
+   "published": "2026-12-26T21:08:14+09:00",
+   "keywords": [
+    "JNN)",
+    "Powered",
+    "by",
+    "時点",
+    "波浪警報"
+   ]
+  },
+  {
+   "id": "ad53d7f46cc7bd90",
+   "title": "【埼玉県】12/27の天気予報 (FNNプライムオンライン（フジテレビ系）)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVldCQXllN2p3YmVzcEdQWFBYeUl6LUlNRGctQ2ZHSFljYTZhdVM3RzJJdHZ6TndMQy1yWVNXSnBubzJkMkY5UnQzYmU2cDIxSGhzVHgzMWxESEZnaEhKQktKeWw5QllVZFRqOER4cU5FTGo1bFh1d3hxTVRRRXp0eHFWanNNOHV2anNOUU53?oc=5",
+   "source": "Yahoo!ニュース",
+   "published": "2026-12-26T21:06:32+09:00",
+   "keywords": [
+    "天気"
+   ]
+  },
+  {
+   "id": "07a3f4a47b2e6acc",
+   "title": "フィギュア女子は中井が初の日本一",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUG5DMi1ZMFpjR2hQR1NrMU1xVzNSVjV0czlRSnN6WVg5bVk1ampSdk5PcGE0eHFDNkVsRG5FVUI1N1lrN3R6WVJLZk1RbGRKYkNzUmN2dUtmM2hIcmxOYUMwRTB5cXZYd3JTNWxOUGFHQllFS245RDZzQ2xlSGhZRmdaaGYySVdEU3pN0gGQAUFVX3lxTE1PSElJdU5mMGtVTW85SmtFN0xPdV9rMHlvYkJ3S3ZfT0RXLWwxRGhrMklfSy1vTUFyLU95V2xqV1pPUXdoaTRjZHktNUtYOFdYbnJ5dUxJWjFuWFhBVHdOQmxaaFpjbzduX1VwS0dxMjh1MFQ3ZFRsd181dGZWNGVqVmhzYWlxaFExMmRGUHhydA?oc=5",
+   "source": "ｄメニューニュース",
+   "published": "2026-12-26T21:04:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "ce5b290b50f83a3f",
+   "title": "【 大雪情報 】27日午後6時までの24時間に北陸で最大80センチ 東海・近畿・中国で60センチ 関東南部の平地でも1センチの予想【大みそかまでの大雪と雨のシミュレーション・26日午後9時更新】",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1OUWNmdnUzS29Ockx1UklnVFRZOFdjRFlHcXRxRk9kRWZiZjlqMFN4NUw1U2FSRlhCQUpBNDdxM0tIelJfbmN3cTVILXZwWUw0elJKYVpmOW81ckVwMFU3Nw?oc=5",
+   "source": "TBS NEWS DIG",
+   "published": "2026-12-26T21:00:00+09:00",
+   "keywords": [
+    "大雪",
+    "平地"
+   ]
+  },
+  {
+   "id": "438a2bff87bb87e8",
+   "title": "「私的訓練」巡るアンケ 内容判明",
+   "url": "https://news.yahoo.co.jp/pickup/6607712?source=rss",
+   "source": "Yahoo 国内",
+   "published": "2026-12-26T20:59:55+09:00",
+   "keywords": []
+  },
+  {
+   "id": "ab372313bf77609b",
+   "title": "ＳＵＭＣＯ[3436]の株価・株主優待など。",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuQ0tmSnVjSXlleWVxZXkwdGFBWVNUTHhkYlFqNE9XVHNNa01DNkdQcHdubThKZkdxQ3dpc0JwRnpjV0ZVN3ZJWDVRcU1ZVDNsV08tMGJNU2Z3dw?oc=5",
+   "source": "日本経済新聞",
+   "published": "2026-12-26T20:58:38+09:00",
+   "keywords": []
+  },
   {
    "id": "870b8492e7cd89af",
    "title": "両立諦めたくない 看護師ママ奮闘",
    "url": "https://news.yahoo.co.jp/pickup/6607714?source=rss",
    "source": "Yahoo 主要",
    "published": "2026-12-26T20:55:23+09:00",
+   "keywords": []
+  },
+  {
+   "id": "aa4e8c2698af2f6b",
+   "title": "名古屋Dが20勝目　バスケBプレミア",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYXkyUUN5MWdxcEV1N1FUWEdtNDk1THpHdkFqdTFvODFRdGJCTGJNQUlreWpPbXZjTGhIXzRRNXNNeFp4SGwwblpoTzVDbWdvTkFFNVJlQlVzMXpWVldtUU55b28tN2JJSjdzeE1od3lQQUxhTEx2V2QyZnRTVWstNF96RmRlQ0hqX2l30gGQAUFVX3lxTE4xampaT0tGb0taZ3RiSzhLUHgweDFqWFN1bGR2NkU2aWM1ZGR6LVdjRVBWVXQyUFVTSXlycmljdElmZDBrS2R3b3NKZmR0bEdmaHdFaDJqSWpjWDNrNFI1TDBQSWYxNE5QNlo0akFUaFVQZDZZLWNadmxfZGE0LUk4ZWRRU0ZKb0YxSHNUYXdFSw?oc=5",
+   "source": "ｄメニューニュース",
+   "published": "2026-12-26T20:55:00+09:00",
    "keywords": []
   },
   {
@@ -1767,6 +2209,14 @@
    "keywords": []
   },
   {
+   "id": "944eb4649edb8af4",
+   "title": "◎短期養殖マグロ、飲食店に広がり",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94SnpHTG94aGJNc3RLN2pfYmxMNUsxZEVCZmgtZkVwUjRnSW1OZkFabG1wVFAxXzU1S3RHeW4zeXdoeUNLR29MNkdTYUdBaEYtaURVXw?oc=5",
+   "source": "時事通信ニュース",
+   "published": "2026-12-26T20:35:00+09:00",
+   "keywords": []
+  },
+  {
    "id": "c5f7aba303b6766a",
    "title": "日野日出志さん死去 ホラー漫画家",
    "url": "https://news.yahoo.co.jp/pickup/6607710?source=rss",
@@ -1783,6 +2233,14 @@
    "keywords": []
   },
   {
+   "id": "f892e765f100e7d9",
+   "title": "「問題意識を共有する輪広げて」ロシアで拘束 北海道新聞記者の解放求める集会",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBmQ1hKS2oxUFB5cU5FM3ItbjY3RlBhcVN1SFpWWVZ5NXQ2ckcyOVFWSnpGMlNkeElZOTJULTJaMUVSbXF4WVBhR3VVMWZ1MEZhejFGSmxBMA?oc=5",
+   "source": "TBS NEWS DIG",
+   "published": "2026-12-26T20:09:35+09:00",
+   "keywords": []
+  },
+  {
    "id": "d492e872beb5bdf3",
    "title": "「問題意識を共有する輪広げて」ロシアで拘束 北海道新聞記者の解放求める集会（TBS NEWS DIG Powered by JNN）",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnUnI0R1JVQmxpRzZISncyLW9ZZk1rQ2JiX3BWQUtLQ0lQY1NuXzE2NlF6RHpRNFROSjVfUGotQk9uRzZPWjJINkt1djQ4cE9ETGhQYzdTUWpNcXBCaThhZFlmcEM1TVZpV1VNMEc2WVBFd3o5ZFI2Q1BQRGNuMTA?oc=5",
@@ -1793,6 +2251,14 @@
     "Powered",
     "by"
    ]
+  },
+  {
+   "id": "cc8653bdba39629c",
+   "title": "休みは元日だけ…過労で倒れた老舗製麺所の店主の決断 卸売りから店頭販売に転換、新商品「つるもち麺」で売り上げ増",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTEZGYzI5NnBoQkk0dUNLa1lfQjNCUlptV1FFdFlxWlk4N1dud3pkTEJXdEVvM1o2bUxHRlF5WVRqbW5CdUFhWU9ZT1RwazZXWldNdW1fWHplTlQ2V19KOEJrQVNsUkRHOWJFREJ4bGRwdllFYW9QQ0lvT1ZCblpGNnhpTlVjbUlBNFVVdnRn?oc=5",
+   "source": "Yahoo!ニュース",
+   "published": "2026-12-26T20:00:43+09:00",
+   "keywords": []
   },
   {
    "id": "74fea971b1a3cb82",
@@ -1808,6 +2274,26 @@
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9VdFdXa3VwaWdwSUhQVlRLODN2ZEhlZzdiZi1tNHozSl9PVWRUTUM2RHhnUGhVa282VS0xN2xmbjRhNUlzZkVMX3NfOTVzVlN6MUI1eHVXSQ?oc=5",
    "source": "TBS NEWS DIG",
    "published": "2026-12-26T20:00:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "405dc8bafb1a9d7b",
+   "title": "年末年始の”飲酒”に注意呼びかけ_北海道警察が大型飲酒検問_この日の検挙者は「0」飲んだら運転しない、飲んだ人には運転させない_徹底を呼び掛け〈札幌市〉",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9URXpCbHhZQWNvSzJvZ3NvMHUzc28zNmo3bVlzTHdhaEE0U1VkSnhwLUJDa3JqQ2EtdnMxUXR6eXVWSld0UU1UdkV5SmtoUQ?oc=5",
+   "source": "FNNプライムオンライン",
+   "published": "2026-12-26T20:00:00+09:00",
+   "keywords": [
+    "北海道",
+    "年末年始",
+    "運転"
+   ]
+  },
+  {
+   "id": "48172bad86c164e1",
+   "title": "大阪Bが14勝目　バレーボールSVリーグ",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNY0pjeXZwbHlmanNfdk9GMV9BWVlDOGd1NGhVUU44OEs5cEZSTmNqa0JveDJfby1XSHlIMDhabGpuOE96aWxyQTdNZkY1WXdVakNQSWNPeVJKdUdicFRnblVRcVVyckNqcm1yTjByS29mRmx5VS1JTGtjTnpzYjNMQ1NkY21HOU1qSzhR0gGQAUFVX3lxTE1DR0JieVgtR2lJMnEwYVc3Z25hLTBXNjFIYk9nWUN5Sm1LYnVOWG5fSWNWdklnNlhMdEJvRUtKU210TnotanNLdl9tR2F4RmczR2taWXh5LUliWWg3bFhxNEJpX09lR2NvU1ZsTXFiaDczNUhta0ljOXFsaTB1X3pmaC1tVE1yVXR0bXpZVzZuZA?oc=5",
+   "source": "ｄメニューニュース",
+   "published": "2026-12-26T19:59:00+09:00",
    "keywords": []
   },
   {
@@ -1831,12 +2317,58 @@
    ]
   },
   {
+   "id": "819c75de9c7bae6a",
+   "title": "金銭授受疑惑に海外視察2.8億円 福岡県議会 独自取材で判明した百条委での「不正確な答弁」とは?議員の“カバン持ち”のリストにはチキンラーメンまで【報道特集】 (TBS NEWS DIG Powered by JNN)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYkJKNmVGWWx4aGdJbFp5cmE1WEd4ME5QYmpJaHA1RnNjcGtWbjFZZjdHeHVWd3Y2dVB1QnRtOWV3WVd2bnRRUi02Z2FNaUZZVWpkN0lPeHZ0QWh3MFVRMG5OUnVWOFZFeVBNMG1qbWJ6Q0doRXFKV21Qd3d3MFJfU0o0ZGNFdzFaNnBHV0N3?oc=5",
+   "source": "Yahoo!ニュース",
+   "published": "2026-12-26T19:49:13+09:00",
+   "keywords": [
+    "JNN)",
+    "Powered",
+    "by"
+   ]
+  },
+  {
+   "id": "8dcb2c2083f95270",
+   "title": "クリスマス停戦明けのキーウに弾道ミサイル着弾 14人死傷、住宅や学校にも被害",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xc3JxSDAycVl1VjRtbTdGdS1YcTY5ZFpPU0M5ekdVcFpORzFfazkzSkFjWnNWQlhPdEttbUlYM3FIOE1iN21paVZyNG9odw?oc=5",
+   "source": "FNNプライムオンライン",
+   "published": "2026-12-26T19:39:00+09:00",
+   "keywords": [
+    "クリスマス",
+    "クリスマス停戦",
+    "ミサイル"
+   ]
+  },
+  {
    "id": "ecac7a7da7ae35a4",
    "title": "【福岡県】12/27の天気予報（FNNプライムオンライン（フジテレビ系））",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0c0hTbDNtbVd6X3JtenE1SC1HcUlMMnNHeEVTX1lldG0zb2pXY24za3dZY2cyZVFzRUNvNFNfREpPVFdJT3dUY2pGa2JwWGNJNldyTlo3UG1mdTRmZ1ByencyN0hsR2tjcE1ybnZBOV95OW5jLWlqS29ISG52NWs?oc=5",
    "source": "Yahoo!ニュース",
    "published": "2026-12-26T19:30:52+09:00",
-   "keywords": []
+   "keywords": [
+    "天気"
+   ]
+  },
+  {
+   "id": "eb44c004762decb0",
+   "title": "【東京都】12/27の天気予報（FNNプライムオンライン（フジテレビ系））",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTQ1JITDA2YmZVMi1PMk1tU1NyNXJyUm9uNU54NmNTRVo4MkRqWmlwU0tBTnFQTXM0RWtEVkE0MkVfcncyN2NTMzhueURrSUhINzdXWFNBc3BWc3VlSWRTOW1DTmRwN0ZVb0FINll1eTM0QlE0Wm54cVFDdWJoZE0?oc=5",
+   "source": "Yahoo!ニュース",
+   "published": "2026-12-26T19:30:51+09:00",
+   "keywords": [
+    "天気"
+   ]
+  },
+  {
+   "id": "35c11db74a599c4d",
+   "title": "【愛知県】12/27の天気予報（FNNプライムオンライン（フジテレビ系））",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE51YzUzVDVWOXRGalJyWDRTX1VuOUhhY1c4UFBLWW5kUHp2WlA5bkU3T18yV2lHdXliNDFSNEpFTUxhdWRTampPS1RjRVJjVVlYeS1iajdOb3N6WXRjZjBVNGd2d3V0TmZiWTFobGVMMFJPZF95LWh5NTZrYVU1WTg?oc=5",
+   "source": "Yahoo!ニュース",
+   "published": "2026-12-26T19:30:50+09:00",
+   "keywords": [
+    "天気"
+   ]
   },
   {
    "id": "220d803fcd7e7f51",
@@ -1844,7 +2376,9 @@
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BaUFYMDQxeW5SYXNsZ2VDVExYUXFFbnY3bWpwVEpvbjVOcURobE5ackFlT2RfeTRiLWdWZlh6c09PZW5JLXozQTN1WXR5djFWb1Uzbk1sZklEb2NQU0M1TXhsUjlUZDlWZzF1WGhuWVJnUFhJdzF2ZDdkcGVkN1k?oc=5",
    "source": "Yahoo!ニュース",
    "published": "2026-12-26T19:30:49+09:00",
-   "keywords": []
+   "keywords": [
+    "天気"
+   ]
   },
   {
    "id": "09b62d4159b2336e",
@@ -1853,7 +2387,8 @@
    "source": "Yahoo!ニュース",
    "published": "2026-12-26T19:30:48+09:00",
    "keywords": [
-    "北海道"
+    "北海道",
+    "天気"
    ]
   },
   {
@@ -1862,7 +2397,9 @@
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mTE9FTGxFVzVpdWNqazM3ZndZVUJPN3dkRDN4bnBkbElyUW81V1ZmQTJEVUpSdnBjZHVoSHVBUm80bTJRMjJTd2pEWXhxdENqU0pJZFhENXNuRXhnM2NwWWptWlVram4yWWdjTmJNQXBVTkdacEotQ0daanZHRU0?oc=5",
    "source": "Yahoo!ニュース",
    "published": "2026-12-26T19:30:47+09:00",
-   "keywords": []
+   "keywords": [
+    "天気"
+   ]
   },
   {
    "id": "524244fa7e34fded",
@@ -1870,7 +2407,9 @@
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11cHF3Z3VqSDdrVGJKVmdaeDNoa3lyOV9acWpJZ1pwaHdNUVZlMEtwMTZQYVdnMHFHRzFzZmZVT1R5VDM5ZEdmelJLWnQ5OFBtY3B2ZnhQU2gtNGRRQ3hPM2JoM2hnLUVWNzZrY09ZMHo4VGExLWRESXZLR0xlZWc?oc=5",
    "source": "Yahoo!ニュース",
    "published": "2026-12-26T19:30:46+09:00",
-   "keywords": []
+   "keywords": [
+    "天気"
+   ]
   },
   {
    "id": "8f09274ed6c7fe29",
@@ -1878,7 +2417,19 @@
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43eXFZOWlLdU9kdEplN3VweEEzWEU2cnVTQlQzeDNMUUJPOGc3LWM1bjc4RXhjRGRLY29Razc2dU93MVUxUEJWZGdPNVVCM25UTFFBT3BMcUV6ZmRQNWZCZFhMSWV5RGFUQXFwbF9mVm5pUklibFUwaXFDVDFibWM?oc=5",
    "source": "Yahoo!ニュース",
    "published": "2026-12-26T19:30:45+09:00",
-   "keywords": []
+   "keywords": [
+    "天気"
+   ]
+  },
+  {
+   "id": "35ba560bcfb01894",
+   "title": "【大阪府】12/27の天気予報（FNNプライムオンライン（フジテレビ系））",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04YXhpN2lNVGM5OHUtZkVWbWlCdzNqNEhpNnNKeXNLRHkyVHY1YU1IRmlueUJHWk4xQ09ONkxHY2xZSzk1OUVTM2dDS3piLTVnREowbzFoWmJjMmtXMFhtbGtWcWNEMGs1dG9uRHBmc3pHbGpIWW0xWi0xWldwLTQ?oc=5",
+   "source": "Yahoo!ニュース",
+   "published": "2026-12-26T19:30:44+09:00",
+   "keywords": [
+    "天気"
+   ]
   },
   {
    "id": "be64dfc3d2275174",
@@ -1886,7 +2437,9 @@
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40c3BkY0R1YTM2YThtNVpldjJDakxaRHU5Z2hWZVRzU0tlWHRoUlB4LVVrbFRFazcwSklLckVZWHI1YzZTZnFEWXRCLWhqY2F0bFNBWFlNdHRuQjVVRF9tODBXaU5USi1OTFpNcmU3Ym9ndXlHMXlweThBVVE2UVE?oc=5",
    "source": "Yahoo!ニュース",
    "published": "2026-12-26T19:30:42+09:00",
-   "keywords": []
+   "keywords": [
+    "天気"
+   ]
   },
   {
    "id": "4efdb03e4e78a85d",
@@ -1894,7 +2447,9 @@
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBUeTNIZmRNWUsxOGVwcTEwYTJBTGtpalJ5LWZjYVRsTFJmN29TandZaktZa25PemppYnBwMXEzVUd5N2NDRFIzdEt1dWtSQQ?oc=5",
    "source": "FNNプライムオンライン",
    "published": "2026-12-26T19:30:00+09:00",
-   "keywords": []
+   "keywords": [
+    "天気"
+   ]
   },
   {
    "id": "26c7ed6052fbdadd",
@@ -1902,7 +2457,9 @@
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1JeHpwOHJDTkx1SjhRYVlzUGJPTGpXN0o5bFVxNktGOElTbmhiQWhKZnBpcnRKbTcxZzdaclk4LWo4NU9XUUM1WTNueHBOdw?oc=5",
    "source": "FNNプライムオンライン",
    "published": "2026-12-26T19:30:00+09:00",
-   "keywords": []
+   "keywords": [
+    "天気"
+   ]
   },
   {
    "id": "4813a99f674a9a01",
@@ -1910,7 +2467,9 @@
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5wcWYwbHFiZUpKSU9McjBCbHo4RmNUSjc5XzZXUEFOUUJjdUJxWWw2ZF9oWkZ2ZWQ3Z2dYcktzWjFwM3Nqa2s0ZmNGanRxUQ?oc=5",
    "source": "FNNプライムオンライン",
    "published": "2026-12-26T19:30:00+09:00",
-   "keywords": []
+   "keywords": [
+    "天気"
+   ]
   },
   {
    "id": "74b65581044deb9f",
@@ -1918,7 +2477,9 @@
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5SSDFzdmJ1eHJmUFZNQ3dScnEwYkV5U1VmbjI4QjA4LXZudmh3TVMzMzV5VEhqZ1U4SmUtSGVqcDBsbDl2RHljTVVHMzRaQQ?oc=5",
    "source": "FNNプライムオンライン",
    "published": "2026-12-26T19:30:00+09:00",
-   "keywords": []
+   "keywords": [
+    "天気"
+   ]
   },
   {
    "id": "7df40a78bd38980a",
@@ -1926,7 +2487,9 @@
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBGRzh3SGhtLXhtQlBETnF6anFIS3gxUWZ3WXhSMTJGeXBta0RWMElUN080MzFHNWZ3RHlMYnBzeW1BX0d6bW5ja2s1c3BEZw?oc=5",
    "source": "FNNプライムオンライン",
    "published": "2026-12-26T19:30:00+09:00",
-   "keywords": []
+   "keywords": [
+    "天気"
+   ]
   },
   {
    "id": "ff6dea3eb5952f6b",
@@ -1934,7 +2497,9 @@
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4wMkR0aGxmbGxJeTlEVUYyQVVWTS12OU5kNm1MZGNmTkZVdnczSG5NSEpnNldOakt6X2c1ZkhMVGlTS2JnQWU1SzJ1Tmpsdw?oc=5",
    "source": "FNNプライムオンライン",
    "published": "2026-12-26T19:30:00+09:00",
-   "keywords": []
+   "keywords": [
+    "天気"
+   ]
   },
   {
    "id": "dd7a04a7f7c62af3",
@@ -1942,7 +2507,9 @@
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBGSEFOaXdtRVN6anNQRkhQMGx2NVBvOUx5SThBTmhGNFVacWVwcVhMRUk5N2xyRTVfQUxUaC1XdzZTMUtoUDBxOFdXUC1Jdw?oc=5",
    "source": "FNNプライムオンライン",
    "published": "2026-12-26T19:30:00+09:00",
-   "keywords": []
+   "keywords": [
+    "天気"
+   ]
   },
   {
    "id": "7638953debf908ba",
@@ -1950,7 +2517,9 @@
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE41NlEwb2Q0VmM5UW10SVI2Nl96UjFHZ2pvQnNtS0k1TEhUd19PLUpwNk50dTJtNDg5MkFfRWVDOWxHei1SSk1lV0wzU2k0UQ?oc=5",
    "source": "FNNプライムオンライン",
    "published": "2026-12-26T19:30:00+09:00",
-   "keywords": []
+   "keywords": [
+    "天気"
+   ]
   },
   {
    "id": "b8987443c175409e",
@@ -1958,7 +2527,10 @@
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9BdlBseXFxMldBX19OOTJXczNubkVBbTl5YmoyV1EyZzF2RUtqSXZrUDI0cUtFSklzNElwdDkyaE82V3pFVzV1cTVUU2Zvdw?oc=5",
    "source": "FNNプライムオンライン",
    "published": "2026-12-26T19:30:00+09:00",
-   "keywords": []
+   "keywords": [
+    "天気",
+    "山口"
+   ]
   },
   {
    "id": "3e072ec6a3a6ad78",
@@ -1974,7 +2546,9 @@
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8zSGY5dkhyMjRSZ2Q2a0ZiWUd4VERnS1BsUVQ5eWxhOFh5eWhObXd1NkpOLTBHQ1hGclNtSHpPREtveVh2NXBBQVdDcDFnUQ?oc=5",
    "source": "FNNプライムオンライン",
    "published": "2026-12-26T19:30:00+09:00",
-   "keywords": []
+   "keywords": [
+    "天気"
+   ]
   },
   {
    "id": "6fd009f80ee231c4",
@@ -1982,7 +2556,9 @@
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5VNlFKMHhaN0tKOGVxTXphVmJERmc4Q3MxOU9Xa1YxNjhId0NtS0JIeTFmN3FGSXZzNWJ4dmt5SGk5WVlnbVJLY1g3alU2dw?oc=5",
    "source": "FNNプライムオンライン",
    "published": "2026-12-26T19:30:00+09:00",
-   "keywords": []
+   "keywords": [
+    "天気"
+   ]
   },
   {
    "id": "f823045822fb2608",
@@ -1990,7 +2566,9 @@
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9MUmUzVllJZ2h5NTBkOGRsTWxVZ2pReTcwb1dka0I0VTBfVmVCQjI5N0sxQ2RwenNrLVJQdGd0XzJLRjk1VzA0bmVva3F4QQ?oc=5",
    "source": "FNNプライムオンライン",
    "published": "2026-12-26T19:30:00+09:00",
-   "keywords": []
+   "keywords": [
+    "天気"
+   ]
   },
   {
    "id": "542305ac00e7dff4",
@@ -1998,7 +2576,9 @@
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDZy1pTjFPa09jc2FoMUF6NW0xa2Fmem5WdTdJNkJZU0lPZndiTWxEZkpjUVRWcGRmZnNsSmpfWTlQWkl6anpXTkpZbmxwdw?oc=5",
    "source": "FNNプライムオンライン",
    "published": "2026-12-26T19:30:00+09:00",
-   "keywords": []
+   "keywords": [
+    "天気"
+   ]
   },
   {
    "id": "1034f66a41179df6",
@@ -2006,7 +2586,9 @@
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ibEJmcUtqbmVsbFVlWWVJMElHUHFuWTZVWDNQVmxpNTdyODljVm1QczZ6N0pzZ0hqd1lEMlYxTGhHMDRTdXY1YmJRQWhDZw?oc=5",
    "source": "FNNプライムオンライン",
    "published": "2026-12-26T19:30:00+09:00",
-   "keywords": []
+   "keywords": [
+    "天気"
+   ]
   },
   {
    "id": "7059b4acebc28d7c",
@@ -2014,7 +2596,9 @@
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE44aVdkd3ozZ0NFbE1Cam53Qmlha0d4bTNvTWFaUmZqUFk3eTVkMUZibHVoaURzVUxhMnFzT0l4cDlYVW5YVjMyQVUzaE8zUQ?oc=5",
    "source": "FNNプライムオンライン",
    "published": "2026-12-26T19:30:00+09:00",
-   "keywords": []
+   "keywords": [
+    "天気"
+   ]
   },
   {
    "id": "da5435abc2e60edc",
@@ -2022,7 +2606,9 @@
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE94dWZtalpOWjRIc3hfcXl1bEtZb1EybkJMTW90TTktX3c4eVdQWWFUbTFuWVkxQVYteWNkOENWLWI2THNDS1V4QURmbzI4Zw?oc=5",
    "source": "FNNプライムオンライン",
    "published": "2026-12-26T19:30:00+09:00",
-   "keywords": []
+   "keywords": [
+    "天気"
+   ]
   },
   {
    "id": "36aa0837cd8e773b",
@@ -2030,7 +2616,9 @@
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KRXhtZnFoRlluaTR3VTFqOFVRT0NkTkM0elNiUHIwTXFYVzZVSFpkZllubTN0OE55WDhDZlBHUy1NQVBWanVmLXUzbUpRQQ?oc=5",
    "source": "FNNプライムオンライン",
    "published": "2026-12-26T19:30:00+09:00",
-   "keywords": []
+   "keywords": [
+    "天気"
+   ]
   },
   {
    "id": "a039c24fcbced589",
@@ -2038,7 +2626,9 @@
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1BWVJZZlZpNGdweTZRMHluTzgzbmRvQzE2XzdpekVmWGRRYTBMYllzY1NwNWl3cGhfNF8xdjExblQxMjhVZTFxTXFyNi1EZw?oc=5",
    "source": "FNNプライムオンライン",
    "published": "2026-12-26T19:30:00+09:00",
-   "keywords": []
+   "keywords": [
+    "天気"
+   ]
   },
   {
    "id": "dd93f49554a54013",
@@ -2046,7 +2636,9 @@
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xZTBDdjdqeE0tRV9CN0VRaEE3eVJoVE51MVItOEVwVGpUY2s2U2hEZWhUSmNFb0dGZ1dxandhMzJmV3ZILWpoTGl2XzJzdw?oc=5",
    "source": "FNNプライムオンライン",
    "published": "2026-12-26T19:30:00+09:00",
-   "keywords": []
+   "keywords": [
+    "天気"
+   ]
   },
   {
    "id": "d23888a60d5c4e0e",
@@ -2054,7 +2646,9 @@
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9sdDRfdG9HTmpvM05wUl95OWozRk1BODUzU1NoZ0g5dzE2LXFGYXZncndoQUZXS05vYUFYb0xlbkhHMVJuRjcyT1BpRU1lQQ?oc=5",
    "source": "FNNプライムオンライン",
    "published": "2026-12-26T19:30:00+09:00",
-   "keywords": []
+   "keywords": [
+    "天気"
+   ]
   },
   {
    "id": "61f4e0e9c1ac28be",
@@ -2063,7 +2657,8 @@
    "source": "FNNプライムオンライン",
    "published": "2026-12-26T19:30:00+09:00",
    "keywords": [
-    "北海道"
+    "北海道",
+    "天気"
    ]
   },
   {
@@ -2072,7 +2667,29 @@
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5VOGt4dDJrYzNnSzNPUmdGNzhMMENudnVYZldjTmcyc181NFNpVzJXb1RlY0tNcHUwRC1XYnVMSTdwc2NmSkRsb1NIWHNDUQ?oc=5",
    "source": "FNNプライムオンライン",
    "published": "2026-12-26T19:30:00+09:00",
-   "keywords": []
+   "keywords": [
+    "天気"
+   ]
+  },
+  {
+   "id": "cd50a300baa3fbe6",
+   "title": "【鳥取県】12/27の天気予報",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE81SWRKOWszZ3NrMlJMZjNtLWY5M2ltSGdpMTZBaC0xWFlSVko5cUJNVkowVGNkZkZDUGdrV2dQU0tvRU1CckJoRmFydUdpQQ?oc=5",
+   "source": "FNNプライムオンライン",
+   "published": "2026-12-26T19:30:00+09:00",
+   "keywords": [
+    "天気"
+   ]
+  },
+  {
+   "id": "90b951356b803715",
+   "title": "【岡山県】12/27の天気予報",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBSNGdsSVlaVVprU1I1UkU2bEsxNTlUbWhvSDZJQlRtanVmYkgtTGRGZnlVS2RmTExnVlRIamlaU3BtbnJoeHQ4NkZZenNZZw?oc=5",
+   "source": "FNNプライムオンライン",
+   "published": "2026-12-26T19:30:00+09:00",
+   "keywords": [
+    "天気"
+   ]
   },
   {
    "id": "24b1e108ba88a12b",
@@ -2099,12 +2716,23 @@
    "keywords": []
   },
   {
+   "id": "66755c39c19e3ce4",
+   "title": "マーケター・オブ・ザ・イヤー2026",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NQl9uYU83VWVKSWdyM2JPVmdHSkd1SE5wekR2blN1ejNoSzlVUk1GM2FrbU5LZFdTeXFmUVhyWURlbURTTWlOaFhma1BNZGVyMDkyeHZWUEUtbFlIMWc?oc=5",
+   "source": "日経クロストレンド",
+   "published": "2026-12-26T19:21:52+09:00",
+   "keywords": []
+  },
+  {
    "id": "749ba1e0d7f4aac4",
    "title": "山口・山陽道でトレーラー転落 運転男性死亡",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzdFFiSWpnTGhYQW4zcmV1R0F5dkNaTDBBRkptUFFmN0N3eVZlM1BLQXBNazdGM3hYbEQxSEkxQmZ3Tmhoa1dwTm1nVUZNcjFjZ1VkemV4d0V2TlJ4aXdXZEoyRmpfR2s4dXRlNjBEUkFmUQ?oc=5",
    "source": "テレ朝NEWS",
    "published": "2026-12-26T19:21:32+09:00",
-   "keywords": []
+   "keywords": [
+    "山口",
+    "運転"
+   ]
   },
   {
    "id": "c3166b31943d8df1",
@@ -2112,7 +2740,9 @@
    "url": "https://news.web.nhk/newsweb/na/nd-20261226de98240",
    "source": "NHK 主要",
    "published": "2026-12-26T19:21:00+09:00",
-   "keywords": []
+   "keywords": [
+    "新潟"
+   ]
   },
   {
    "id": "0f7f82b056f81bd0",
@@ -2128,7 +2758,9 @@
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xTVRXdkg3QVc4Tk9aRHZTNlRTN25RT3pfOWV3WFo3anRwQTAyUFhYZ2RfOF9LM2lIZFIxVlhidlZKeDhFYUx1M3JKbEg1MDAyWHFuTXlR?oc=5",
    "source": "春日部経済新聞",
    "published": "2026-12-26T19:18:58+09:00",
-   "keywords": []
+   "keywords": [
+    "山口"
+   ]
   },
   {
    "id": "cbf302cd6b81ae04",
@@ -2152,6 +2784,14 @@
    ]
   },
   {
+   "id": "0126e8d1c470d187",
+   "title": "前回は現職・大村知事を推薦…来年2月の愛知県知事選挙 国民民主党県連が候補者一本化せず「自主投票」を決定",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE92X3VnSjVQZHVqYjNJSm9yYnhhd1I0WUZWa0FkU2Rnb05pQUo2dXhmRnJzWGlEaWFxbmd1U3pTVHBnakdSdm5SQ0VUSzlOQQ?oc=5",
+   "source": "FNNプライムオンライン",
+   "published": "2026-12-26T19:15:45+09:00",
+   "keywords": []
+  },
+  {
    "id": "bdb6b2637a07119c",
    "title": "全日本フィギュア ペアSP “ゆなすみ”こと長岡柚奈／森口澄士組が首位発進 73.01点",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBUVjdLemxRVVRNMXBDbklDSWFPQy1la1Uzd01UVGJNeFE2LXlZWDYzQUl3Y3k0Q2NJYlNvV2tJWXNMWGFsOERQX0lsdjU3V0dESmVRdFlQWGtwNkU4UEpWVHR5eWlIYzBKTjBELW04R2I?oc=5",
@@ -2168,12 +2808,38 @@
    "keywords": []
   },
   {
+   "id": "82133e773eeba5a6",
+   "title": "【中年の危機】渡辺銀次（41）×尾崎世界観（42）×小川彩佳（41）が語り合う「ミッドライフ・クライシス」…“不惑”どころか惑う四十代の生き方【news23】",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5GUU1LZG1OU252bFhzN2s5MFBLTXdBVXlwSnc1NWlkOENHTEx4NVQ2bGhnQTdhR2NqS3JRUTNOM2dlUGlzcFR3cWdhQ1dLNXBkSmRpVU9IVQ?oc=5",
+   "source": "TBS NEWS DIG",
+   "published": "2026-12-26T19:00:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "d0dc8b2685c0c5d7",
+   "title": "くまモンポート八代に熊本地震後初めてクルーズ船寄港 歓迎イベント【熊本】",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1jd3ExYlQ5aWZmUm9GT1lkb3BFMjFYS2F6UmJ3U3BWUGhCQnRFQVBnVUxPc1hFNWZPV3Rra1FUY2dXdmgtMFM5a25TemlxUQ?oc=5",
+   "source": "FNNプライムオンライン",
+   "published": "2026-12-26T19:00:00+09:00",
+   "keywords": []
+  },
+  {
    "id": "b675dd2e31b966ea",
    "title": "滞留対策 新千歳で到着便一部制限",
    "url": "https://news.yahoo.co.jp/pickup/6607700?source=rss",
    "source": "Yahoo 経済",
    "published": "2026-12-26T18:59:56+09:00",
    "keywords": []
+  },
+  {
+   "id": "1a3e00327447d698",
+   "title": "2階建てアパートで火災_10代と60代の男性が搬送…29台出動し5時間後に鎮火も隣接する住宅1棟に延焼＜北海道札幌市",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBuN2Zkb3FTTEtnV3NhaElSNU5JVlFLVWFUZ3JZREs5VXVsc2xFT2tFakZJVUd4LUJlTWxNLXh2RkRESGlqM2FnT2N2LXowZw?oc=5",
+   "source": "FNNプライムオンライン",
+   "published": "2026-12-26T18:57:00+09:00",
+   "keywords": [
+    "北海道"
+   ]
   },
   {
    "id": "4d7fc6b17ac61497",
@@ -2204,6 +2870,14 @@
    ]
   },
   {
+   "id": "5e37223fe7a94ae3",
+   "title": "スクイーズ人気 なぜ大人も夢中",
+   "url": "https://news.yahoo.co.jp/pickup/6607698?source=rss",
+   "source": "Yahoo 主要",
+   "published": "2026-12-26T18:38:41+09:00",
+   "keywords": []
+  },
+  {
    "id": "7d7b07e86ae45b73",
    "title": "伊勢海老やマグロなどがお値打ちに…三重県紀北町で『年末きいながしま港市』新鮮な魚介類が通常の2～3割ほど安く",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5qZzNNUVlUQVdDeDBXekpJWVI4OG5NVUxJWVRtTjR6Q3pEQ0JSbEZsWmhkVERaR0RIc1Vrd1NRZWkwTldXYTVFU1IyVl9WQQ?oc=5",
@@ -2212,11 +2886,56 @@
    "keywords": []
   },
   {
+   "id": "22cfd6aa28c18821",
+   "title": "今季最強寒気で日本海側は大雪警戒 鳥取で「短時間大雪に関する情報」 高速道路など通行止めも 帰省など移動に注意",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5CejdiU05oSTZBRE1XcjlMU255c3VQWENoWUR1MkdIT2s1ZjEtc1VVTTdXWFVZNUUxcEdWdWNWYXVWZnpiOFEyWFhVQmhiUQ?oc=5",
+   "source": "FNNプライムオンライン",
+   "published": "2026-12-26T18:35:00+09:00",
+   "keywords": [
+    "大雪",
+    "帰省",
+    "警戒",
+    "道路"
+   ]
+  },
+  {
    "id": "6bb0cde1d9665e61",
    "title": "【関東の天気】冬将軍襲来！雪＆真冬の寒さ あすから一転 年の瀬は晴天つづき",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE81cUl4c0l6cEVBeF9oUVdEaDhkeEtQdU9KY05kM1RfTmtXWnJJbktYWkJHUTJaMTVZaHlXdGhYUW9IeEdEdk9iY1dkbkplM3JNS3JuSTZtaHN6TzF0LS1HZnd5cWF6dEtFRVlPbHRPWmRxZw?oc=5",
    "source": "テレ朝NEWS",
    "published": "2026-12-26T18:34:45+09:00",
+   "keywords": [
+    "天気"
+   ]
+  },
+  {
+   "id": "204f04e48a41de98",
+   "title": "東海道新幹線のピーク見込みは下り29日 上り3日…最大9連休の正月休みスタート 名古屋駅は故郷や観光地へ向かう客で混雑",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDMWQ4OF9rWEIxLVdIOEdDSXpvVVVtNndGbG9USG9NVTM2MmxvT1BuR0U5dU1HVHJOWGo2MmZ1R2w5ZEZaejJuREZad2tlQQ?oc=5",
+   "source": "FNNプライムオンライン",
+   "published": "2026-12-26T18:32:36+09:00",
+   "keywords": [
+    "ピーク",
+    "混雑"
+   ]
+  },
+  {
+   "id": "3c37de7b15ca0fce",
+   "title": "福岡空港で年末年始のラッシュ始まる ふるさとや行楽地へ",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBYRzhtanhlQXg1TjBhZzJYNDl6MDluSElsd2lrWC1ON09JTWRHdkFMRkR5U1BvMTJ2dkJKWjd2cHdzV0U5R2FBbjVSc3lMdw?oc=5",
+   "source": "FNNプライムオンライン",
+   "published": "2026-12-26T18:30:00+09:00",
+   "keywords": [
+    "ラッシュ",
+    "年末年始"
+   ]
+  },
+  {
+   "id": "2ac0bfacbfa46ae1",
+   "title": "２７日まで投函で元日に 年賀はがきの仕分け急ピッチで進む〈宮城・仙台〉",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBLRnREeDRFZGttOWM0b21QZklUSzdVYWk3b0JVMDRzUWtHZG1Ba2JUalBYTjBOZ0s3Z0Q4UXA1ajlFR0c5Q1FVQ2JhbnBfZw?oc=5",
+   "source": "FNNプライムオンライン",
+   "published": "2026-12-26T18:30:00+09:00",
    "keywords": []
   },
   {
@@ -2241,6 +2960,7 @@
     "Powered",
     "by",
     "大雪",
+    "天気",
     "警戒"
    ]
   },
@@ -2250,6 +2970,41 @@
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Bcm1oOWJWZGJ3NHpaNjVkQnR5a0FDZmh5Q0J1bndld0xkQXVQVzFNQWFvSndKUWFZR0hvWHVpSXlsSklzUXBKN0s2QTBWQU54NHVYVW15bjRDWWVxZTNHVDlSTDlpUFVrc2RfU2l0YUY?oc=5",
    "source": "テレ朝NEWS",
    "published": "2026-12-26T18:27:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "4b985eaf76bc4e2a",
+   "title": "冬型の気圧配置強まる…26日の東海3県は今季一番の冷え込み 名古屋や岐阜等で“初雪”を観測 いずれも去年より22～23日遅く",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE84RjBOOGM1Rk1BN2NqcW1oUzJvY1RUV01pekhCeFd2TjhVaTBnNVFhUnpMb01SVlJyTGZURnJ4RlpVNE4wcnVhdk4xU2VhZw?oc=5",
+   "source": "FNNプライムオンライン",
+   "published": "2026-12-26T18:24:55+09:00",
+   "keywords": []
+  },
+  {
+   "id": "60ed61e5b8ac3a29",
+   "title": "【全国の雪】27日（日）16府県で警報級の大雪の可能性 北陸80センチ、東海・近畿・中国60センチ予想 東京や大阪でも雪か【雪・雨シミュレーションと全国16日間天気予報】気象庁",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE83N2NFalRXTUlHRC1fLUJxbnVEWm1aVFM4T09QRUJPSWRGZHpoeVdCbllDaE1SS1h1RkdtQUZWaDBBQUNDWWdTcDcwTzBiWWNISkZTZVZlTQ?oc=5",
+   "source": "TBS NEWS DIG",
+   "published": "2026-12-26T18:24:00+09:00",
+   "keywords": [
+    "大雪",
+    "天気"
+   ]
+  },
+  {
+   "id": "a688d9e07159c4fa",
+   "title": "ヤクルト奥川恭伸投手が小松ドームで野球教室「元気な子供たちの姿に僕も力をもらいました」",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE14aXY4UHNkbVR6SThmTWZhQTc4MTNRdHZKUkNSTGx2bzNFZVJPQzdIVkluandnRFQ1cFhnMHFQc1VVRHFsMmQyNUd4UFg4QQ?oc=5",
+   "source": "FNNプライムオンライン",
+   "published": "2026-12-26T18:24:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "ebae196910315434",
+   "title": "横綱・大の里が高市総理と手のひら比べ「三連覇目指して頑張っていきたい」",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4tWEZNWm84aFdaeS1oUU91eERmRk55VnJfU0p5NG41OVRuZXgtZzJ6NU5zZDJpRWI5NjZMWkw1X3dnQTVlSGk2UGtKd3Ridw?oc=5",
+   "source": "FNNプライムオンライン",
+   "published": "2026-12-26T18:24:00+09:00",
    "keywords": []
   },
   {
@@ -2269,6 +3024,25 @@
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xeTd0N2NiVkxlbE9ESWpYMlgxMWJrZXhTZ1RsOVNobHZXdWYxMTdsV0NHRGpzMi12S1NxU2RYdXVuanlXTW1iN3ZrOUFoVHR1Q3BPaFpjQ1k2TVhYc3Vld21DeWNscnFManp4Y0V4eUVUdw?oc=5",
    "source": "テレ朝NEWS",
    "published": "2026-12-26T18:23:08+09:00",
+   "keywords": []
+  },
+  {
+   "id": "46573452d619a139",
+   "title": "【関東甲信の雪】東京は26日夜に所々で雪 箱根から多摩・秩父で3センチ、関東南部の平地で1センチ予想 27日朝はさいたま市で氷点下1度か【雪・雨シミュレーションと16日間天気予報】気象庁",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBXOGVPQ19tS1hqVjdNLU0yTXdLSGVrVGlVN1prVzBQTUZjTXdmMG9YMWYyd2w0S0lNX1UyMW1iNnhqQlBNeWxBeTFJV0RtNC1Td1FpMU1YSQ?oc=5",
+   "source": "TBS NEWS DIG",
+   "published": "2026-12-26T18:23:00+09:00",
+   "keywords": [
+    "天気",
+    "平地"
+   ]
+  },
+  {
+   "id": "03877d0e5644a5a2",
+   "title": "来年2月の愛知県知事選挙「減税日本」の野口昌一路氏が公約発表 “県民税5％減税”や“知事給与800万円”など",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB0cUdCSTNfSXB2czRwb1pld2hkVkN1VEp1aTFXYjZTM0g1dlNWbU9CWUdoZ3VmT0J1bG9LNU9TVzE2UEphSVZIV2hJMFI0QQ?oc=5",
+   "source": "FNNプライムオンライン",
+   "published": "2026-12-26T18:21:02+09:00",
    "keywords": []
   },
   {
@@ -2299,6 +3073,27 @@
    "keywords": []
   },
   {
+   "id": "fe24c18c16a97d27",
+   "title": "ＪＲ盛岡駅 帰省ラッシュ始まる ピークは12月30日 岩手県盛岡市",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1LSmpKSTh3LXVTa2ZReUwzeWVBYTRELTBlcnNWY3FoMDNBYTJhaHJ3MV9jQm0tUUhaZEFKVGlvRmRxMnFaZXF5bjNGUTZtdw?oc=5",
+   "source": "FNNプライムオンライン",
+   "published": "2026-12-26T18:15:00+09:00",
+   "keywords": [
+    "ピーク",
+    "ラッシュ",
+    "帰省",
+    "帰省ラッシュ"
+   ]
+  },
+  {
+   "id": "94d027c49778fa73",
+   "title": "共同実習船運営協議会 逮捕受け再発防止策を協議 引率教員増や倫理誓約書提出など 岩手県盛岡市",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1UaUJJLS1uTmFnMkl4OWZacHp1THBSQWFCWTcybGlKWU1aT0wwa0hnVTJoMVo1X2FwV3lCRXBPT1d6bjNWY3FFUEMxRjFmZw?oc=5",
+   "source": "FNNプライムオンライン",
+   "published": "2026-12-26T18:15:00+09:00",
+   "keywords": []
+  },
+  {
    "id": "8b7a889335b60af4",
    "title": "男児が側溝で見つかる 意識不明",
    "url": "https://news.yahoo.co.jp/pickup/6607695?source=rss",
@@ -2320,743 +3115,34 @@
    "url": "https://news.web.nhk/newsweb/na/nd-20261226de98038",
    "source": "NHK 主要",
    "published": "2026-12-26T18:10:00+09:00",
-   "keywords": [
-    "地震"
-   ]
-  },
-  {
-   "id": "9c4b110acd22b4d4",
-   "title": "雪予報で高速道路の一部で通行止め",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BY1NhamtVMmpDT3p0M05KTWhYT2MxSEs3UVhtd2Rkci1OUmhYcnNFRnRYRWRpRFVtSVhfM2hkaWg5WU1SZ3NsTFdVVElhaW5IYkdCdFhBNFFjRE5UaDhkUnlXd05Za3djTWZXOWg3emVZQQ?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-26T18:07:00+09:00",
-   "keywords": [
-    "道路"
-   ]
-  },
-  {
-   "id": "19f1edc2b8cc3426",
-   "title": "【独自】自衛隊員アンケート内容判明「教育訓練以外に公務外の活動は必要か」など数十問 「私的訓練」隊員死亡事件で特別防衛監察",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA0N1lZbVg0ZzFZaFREN2J4Q2VaSDRfUjNJcTZfbWxBT014QXlJajRDZ0VfelBteENseXgwM19YVkVHeWNaamh4dGxMb3BXQQ?oc=5",
-   "source": "FNNプライムオンライン",
-   "published": "2026-12-26T18:07:00+09:00",
    "keywords": []
   },
   {
-   "id": "cadce5f7c2424260",
-   "title": "ドア開いた状態で市電が走行 重大インシデントとして調査 鹿児島市",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1GWTdGUURZWDMxNWloWlQ0eG1PNjlEZ0JiX29qOV9DU2gwLUpsRkI3Q3M3akF3WGhsTVNITi1EWVF5U3BtMDRlbV9QTTN2Zw?oc=5",
+   "id": "d7e65448dce37961",
+   "title": "【速報】高知出身・清岡もえ選手が３連覇「全日本レスリング選手権」",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBWX0RMMVNjeWRTbFVWUnBrdE9YYUE1eU56RTdxNmNUY2lWeVlyQzZEUHB2TzB6c2dTd2ljTVhjT2hveXhTQVZ4SnBHbVhPUQ?oc=5",
    "source": "FNNプライムオンライン",
-   "published": "2026-12-26T18:07:00+09:00",
+   "published": "2026-12-26T18:10:00+09:00",
+   "keywords": []
+  },
+  {
+   "id": "0f0ae70b4977347b",
+   "title": "２７日朝にかけて山地中心に大雪のおそれ 鹿児島",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBvUmlYeHJKc0NZNXN3ZF94Z3JGNFV1SnlrZGJzOFVkeGtBQ0poZXJraHU1MDNWQ001aEpuRzJ0cWZyX195dnptRnBrS3pidw?oc=5",
+   "source": "FNNプライムオンライン",
+   "published": "2026-12-26T18:09:00+09:00",
    "keywords": [
+    "大雪",
     "鹿児島"
    ]
   },
   {
-   "id": "e2132ab38f032f27",
-   "title": "日本海側中心に大雪 交通情報など",
-   "url": "https://news.yahoo.co.jp/pickup/6607694?source=rss",
-   "source": "Yahoo 国内",
-   "published": "2026-12-26T18:05:34+09:00",
-   "keywords": [
-    "大雪"
-   ]
-  },
-  {
-   "id": "b5b17e0cb5df4599",
-   "title": "宮崎県内は強い寒気の影響で山間部は雪",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9mYkZwNWRpQmVfX1lQRXhWYllsbG1velJvQjJVY00xUFItNDJ5T2Yta2FTRUpMU2I2cEwzV2t6N0pOVVFIV2t0Ykt6NC1NY2EyYlpPTTNFYw?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-26T18:05:00+09:00",
-   "keywords": [
-    "県内"
-   ]
-  },
-  {
-   "id": "6403891045cd117e",
-   "title": "県産コシヒカリ２．５トンを寄付 鹿児島・南さつま市",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE11ZG55R2pab19VeDNaSXNNRVlwVVFTQ1g3WFZ2eWZCdmdrdHlFelJac1pFd0lIWnN5NE40OXVYX05yQk9adTNOQWc3b3ZGUQ?oc=5",
-   "source": "FNNプライムオンライン",
-   "published": "2026-12-26T18:05:00+09:00",
-   "keywords": [
-    "鹿児島"
-   ]
-  },
-  {
-   "id": "0021e7a522d951c8",
-   "title": "SoftBankウインターカップ 福大大濠ベスト8へ",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5faXAzeEVtb2s5RGNlcFF5ZnllWkkwbkRDdnZNQWtXcmRYM3V3cDlxS0FfLXl5RGpSeGhwRFBZSkx3Y0xIZ3o5cjlVdGUzdDB1dzRuTlJ5NmNCVThueFNmbXhnbEVDaXJEbzR2b1FzSng?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-26T18:03:19+09:00",
-   "keywords": []
-  },
-  {
-   "id": "4392df291919815a",
-   "title": "大淀川学習館「カブトムシ・クワガタムシと昆虫展」",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1PRkswckpnZXFzZnpaV3doT3NKbmJqbkhxc2NvcV9PU0lpNXZsa0tfNldHYk5WdlgwY255ejBOeHVuNXZkM1ZsSHpUbFpUcWtFRHdwanN2TFlHS0VPbEJGemFhR2c?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-26T18:03:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "ef7539c38e7dbfe8",
-   "title": "SoftBankウインターカップ　福大大濠ベスト8へ",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNckpIOFhZRWRNZkxiVzlWZmZQM0tVaWJ6VW1XcHFmRDRYd2t2MUhwZlQ4NmtSZHM4amZjMGdQbnpQbXN3VzI5R3d3MC1zOE1vYlBtTURKMmpqcmJLNjI4YTBGYjV0a3ZScDJSOEd4bTh3OVlKOTJBaE5JWkotOUEwNEhmRFI4cE3SAYwBQVVfeXFMT3ZFbVEzaGw3ZHBGQ2tlbzhuY2ZzSUVxY1RkTGlEUGR6Qk55Uk8tbVhUZWkzckJqUXRRQ2d6MFVoTnJLZG82ZDduUlFQdTRIOFBtRFlCaWdEazg5TlhNdEVVWUVXU0x5VDhZejVMN21wZlAtbkdEd2ZEZm42WWFGRlIyY0RBTjBWczdYSnk?oc=5",
-   "source": "ｄメニューニュース",
-   "published": "2026-12-26T18:03:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "c64ee815d7eabf39",
-   "title": "川口春奈＆板倉滉、福原遥＆久保建英の“ダブルデート説”と妻たちの海外帯同は？ 小嶋陽菜「出産も同時発表」の衝撃…2026年下半期結婚ラッシュの裏側",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Ha3h5M0lqT2pDVnc5WmIzT1gzOVFvYS1LcWRFSzVuSTRJOGh6MGNmTGNhWkJhc3JXSWozM1FrQldHei1zQkcySFY4bm9hWkZhVUFWYXlrcjlUZFhZUWphVDJNSGZHUEhkT3ZIc3dOS1FsQQ?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-26T18:00:00+09:00",
-   "keywords": [
-    "ラッシュ"
-   ]
-  },
-  {
-   "id": "6a5f36e17ac1d9c7",
-   "title": "道路を横断中の高齢女性が乗用車にはねられ重体 車を運転していた４１歳の男を現行犯逮捕【岡山】",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9oWnNMenQ2V1Q3RUdtWS1FdVlGS2FxN2tJU2ZvMlhfLXg2aWk0YmJLS1ZWMUFvcUJqWFBvNnRCeEFGWHpIMm5RYlZrVklZZw?oc=5",
-   "source": "FNNプライムオンライン",
-   "published": "2026-12-26T18:00:00+09:00",
-   "keywords": [
-    "道路"
-   ]
-  },
-  {
-   "id": "0f8317357ae2cc8d",
-   "title": "生まれた日の新聞 実は印刷手軽",
-   "url": "https://news.yahoo.co.jp/pickup/6607690?source=rss",
-   "source": "Yahoo 経済",
-   "published": "2026-12-26T17:59:28+09:00",
-   "keywords": []
-  },
-  {
-   "id": "68f08cbba3878637",
-   "title": "シベリア抑留最後の引き揚げから70年　体験者や遺族がイベント",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261226de98196",
-   "source": "NHK 社会",
-   "published": "2026-12-26T17:58:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "a20a22a2828acdbd",
-   "title": "ロシアが攻撃 1人死亡13人負傷 “クリスマス停戦”終了直後",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZbkJYMnpnTUswekJFTkl1VEF5ckpOTXdIZ2Vwb1A4cVg5NENsOGRETTlaU2k0Y1otVm44OW9VUGtDaXpUVDNubVdBa3VaODlDYnVXTE9zOTlxWUVENWlETG1JR3M0SVZSTUZsM0N3am83Rm5qMlhQaGZ3?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-26T17:56:38+09:00",
-   "keywords": [
-    "クリスマス",
-    "クリスマス停戦",
-    "終了"
-   ]
-  },
-  {
-   "id": "e56f292416bc34db",
-   "title": "冬休み中の子ども達に無料で昼食提供 家族での来場を呼びかけ",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA1Vm9RVTlIbFNGUUhsdjFNTXFuTkFBNmI0S1dJMTgxUlNyNExGZnpBMC1GZ0xQOW9VT3haUlRUR2VfaWJITWxvMVI2NkZ2QQ?oc=5",
-   "source": "FNNプライムオンライン",
-   "published": "2026-12-26T17:55:00+09:00",
-   "keywords": [
-    "家族"
-   ]
-  },
-  {
-   "id": "541ecc130223eb8c",
-   "title": "海外トップニュース（26日）(時事通信)",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTURCM0NuR0pha2dCT0EyWGJvWnV4Sl93ZWpnOGNsWlBxNFptU25pVWhKc0JoR0hkWXdJWW9wSU9hV096M2dMa3RUcExuOEJEWGd4R2FaOHVlUVktWXU4d2pQN3ZEd3Fyc2FqcTB0bDA3c0Z0UDRLeEc5VnhDS1NZZUFXTWF1N28?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "published": "2026-12-26T17:54:45+09:00",
-   "keywords": []
-  },
-  {
-   "id": "06ac1d02777533c8",
-   "title": "“イノシシ被害”新たな対策 「ハンターバンク」未経験者も…",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5lZnhHOE5ncl9fMTBnMGFJeXJOdkJERzc3X1JINVJEYUkzeFJhSFFHN2FIRjVDbUVXWGVNOVhXeFA1WTN2NFpZTEhld2xoZGljS3FUTUxRazM3YjlDLXlKWi1xM2c2M1F5eHJlODIwT21CQQ?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-26T17:54:20+09:00",
-   "keywords": []
-  },
-  {
-   "id": "969b019abb3ff7ce",
-   "title": "北九州市の給付金【2026年12月最新】就業者負担軽減支援金はいつ・いくら｜計算シミュレーション",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQkVBQVp2NzA4ZmU3TWhnYS0xOFlpZmdoX19IYkh5OS1zajJUel9pLU51S0tpUDhBUjl3dFRGNXFLOGZMc09UZHo2UVRXZ2xYbVZ4N1B3bHpVckhfTmxSbjEtbkZyNHNSdHFOUDNOcHZhZVQ1ZmE1MjhBSjcwSDN0OUJqR21UQXBRbGh3YTdrbUtGZw?oc=5",
-   "source": "イクハク",
-   "published": "2026-12-26T17:53:37+09:00",
-   "keywords": []
-  },
-  {
-   "id": "7400c1a94e71ce39",
-   "title": "トンネル内で乗用車とロードバイクが衝突 50代くらいの男性が意識不明の重体 「自転車の男性は倒れたままです」通行人が110番通報 和歌山・田辺市",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1jR0FWTlN0d2pRZWJqOHRTSW8zeU9sMXBaeDRxa0g5WHN1NWhqa1FDVmdvR2NlLVNpamVxbUM2bl9lQVlPN2prTV9QLUd2UQ?oc=5",
-   "source": "FNNプライムオンライン",
-   "published": "2026-12-26T17:40:40+09:00",
-   "keywords": []
-  },
-  {
-   "id": "1d477fd42b0cb362",
-   "title": "京成押上線が全線運転再開 脱線事故から3日",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5PdkNSb1g1SDFOSVg5Z1YxUlRNZ0cwVy02SlFoOVkzcTdzdngzaDRzU1lvcmVwWUlaQ2NPYjdTMEZLb19jMFQ5cU5XT05sQnlKVmlldTlvV1JrX0YxWVI4ekF6ZkFaOExxLTdWTWdUa0ZGQQ?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-26T17:36:06+09:00",
-   "keywords": [
-    "全線"
-   ]
-  },
-  {
-   "id": "57a62f5d4782520b",
-   "title": "県内各地で気温下がる 海の便など交通にも乱れ 鹿児島",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE14LTM2SXRYa0txWUtZTGZ4QkdBMERTbHZTZnByMm8xLUFvOTFQbDI5dEs4VjB5bUJzbFFRTzJBZTJKMV9RNlI1MWo2eHV0YXJwTXIyam1FMA?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-26T17:32:00+09:00",
-   "keywords": [
-    "県内",
-    "鹿児島"
-   ]
-  },
-  {
-   "id": "fcda825e270465a9",
-   "title": "世田谷一家殺害で追悼集会",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE91STVrRUh1TE9HOXlkV3hhVTBRMFRtak1UcTlZMnU3clZ0NGVKMzJ1SFhFcHB5WUM4c1EwbzBrd3RjcmRYYUdIT19KZUItRFZ4TmM4?oc=5",
-   "source": "横手経済新聞",
-   "published": "2026-12-26T17:31:36+09:00",
-   "keywords": []
-  },
-  {
-   "id": "14bdc61674fcd137",
-   "title": "「ドン・キホーテ」の商品 ポイント不正入手し詐取か 9人逮捕",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261226de98130",
-   "source": "NHK 社会",
-   "published": "2026-12-26T17:30:25+09:00",
-   "keywords": []
-  },
-  {
-   "id": "5211e90176529a2e",
-   "title": "長崎県五島市で「かんころ餅」作り | TBS NEWS DIG",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xcEFDLVJ0Z2tlOFA2Z05qaENabk9vaF9uejRpUXNOZmxEcmdUMnBtc0VkSkllbGtHQ0pTVkYwLVlNVjIzVWVBR1U4aGc0em5kcGVYNVBmamdVV24x?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-26T17:29:57+09:00",
-   "keywords": []
-  },
-  {
-   "id": "dee06ae31bf8ce0e",
-   "title": "【雪 交通影響】空の便117便欠航 圏央道一部通行止め",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261226de98176",
-   "source": "NHK 主要",
-   "published": "2026-12-26T17:22:00+09:00",
-   "keywords": [
-    "欠航"
-   ]
-  },
-  {
-   "id": "8f5813598135cc2a",
-   "title": "スタースポットが優勝 競馬のホープフルステークス",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE96SzZBd01rVU1EMm53dVh4ZVhCY2QySVBDT2Z4S2NSd0d0UGRrZl9ycHFOVXBMNHRUb2VKNnprbk1YanV4V0VyaUNvRUMtRGNPMUpYejcybHZIb2M2b3c?oc=5",
-   "source": "沖縄タイムス社",
-   "published": "2026-12-26T17:14:27+09:00",
-   "keywords": []
-  },
-  {
-   "id": "5f2813f10cf7f2ca",
-   "title": "「東京03」豊本明長、体調不良でライブ欠席",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBDR1pITkZlZnZKOG5lN2JwN0ZNenktV0xaZFpLUzNLY1FWd25NQTlYQ3FIdGZXRVdJdHlpOUx1STRXZkV5NWZKZGdkenU4Z2UwaGVLMm9KSkoydV9RSWZEZk8wUGF6N19pX1NvNjBjUjk?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-26T17:14:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "5ff81d3a38c3d52c",
-   "title": "２７日の天気（西日本）",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1sdFNKRkJCTW1VQ2x0VTMwd0dOR05CSEQ1MXlSRWIxbkt3bkRhUHVLMWVxaXBBS3loYlhua3g0dXVlYjdTSmh1VnNxNi1KUnZocGtDLUFvZ0hQemtSbmc?oc=5",
-   "source": "沖縄タイムス社",
-   "published": "2026-12-26T17:10:47+09:00",
-   "keywords": []
-  },
-  {
-   "id": "bbffb8e557ac7068",
-   "title": "VIVANT【ドラム＆ハン・リンシン＆ゴビ】生配信でのオフショット公開に反響「ハンさん天使の輪が輝いていて〜Xmas感ハンパない」 (TBS NEWS DIG Powered by JNN)",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWE1kVHJzUWlpMmpLNzN3RWlQTkU1VXp5UXdXUHcxTTBtVk9FTHdoUlBuZWxSa3NlcVNQSlp2SEhYalY3QUExTXhYU3VoaXltdE1heFQ0MFJRVnJsX1FfdEJvWVk2Y09pcWJvYUlyaHdCYVB0VzFCSDRHOF9rZV9oU3FaRkg2bEZMVGp4cHlR?oc=5",
+   "id": "e81462a8860f3426",
+   "title": "【独自】自衛隊員アンケート内容判明「教育訓練以外に公務外の活動は必要か」など数十問 「私的訓練」隊員死亡事件で特別防衛監察（FNNプライムオンライン（フジテレビ系））",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HQm5wSnYta2hSRzFyanJlSzg5Ykt0bFlEcUdad1ZjaEVQb1p0VktJbXhobHNYdjhOeDFqMk9reEFPOFlVb2pDaXAzQlBwRTNGLWNONGJFSUdvQlRCYUpfWm9pNmVvdndLVjJhRTRmQUhfMlZUZElMdjdad05kSHM?oc=5",
    "source": "Yahoo!ニュース",
-   "published": "2026-12-26T17:02:14+09:00",
-   "keywords": [
-    "JNN)",
-    "Powered",
-    "by"
-   ]
-  },
-  {
-   "id": "c340cf5a80bb714a",
-   "title": "極端に安い国際線航空券 なぜ発生",
-   "url": "https://news.yahoo.co.jp/pickup/6607686?source=rss",
-   "source": "Yahoo 経済",
-   "published": "2026-12-26T17:01:12+09:00",
+   "published": "2026-12-26T18:08:21+09:00",
    "keywords": []
-  },
-  {
-   "id": "0ed1c31b1d338e92",
-   "title": "AIでは満たされぬ何か くれる場所",
-   "url": "https://news.yahoo.co.jp/pickup/6607685?source=rss",
-   "source": "Yahoo IT",
-   "published": "2026-12-26T17:00:19+09:00",
-   "keywords": []
-  },
-  {
-   "id": "bd8cbbce4ec42b4d",
-   "title": "映画ダブル主演の江口慶＆具志川莉央がお互いの印象を明かす「気さくに話しかけてくれたり…」",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5jRzVzVnNWUi10ZVVGemdET0hZSUZvRlFaYVRlbkFPWG9aMG1RX05vZ3VxQmpDYkdReFZQaGdhUk5FSk1FMzR1N2l3UzhqU1lFeHBMWTFyQ25FbzJNSmIwRW5ESUY5QzM2TVBXcTRYNVQ?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-26T16:56:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "a03b6e911dd61989",
-   "title": "長崎県五島市で「かんころ餅」作り",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9qS2lWQkNtLWg0a1FKYVMwcHJpSThCT1JNbUFFejRSUV9XN1F1c21WRFVjSHM2bmJPTWZRT2ZjNUV6MXZuR21FZHVleFBpcFk1aVhYQm5wZw?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-26T16:50:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "26afcb952a822a90",
-   "title": "新潟県で最大震度1の地震 新潟県・阿賀野市（TBS NEWS DIG Powered by JNN）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1cm1mNHhIT1p3OGR2bzBRMzdLeGRmSEl1eFpSME1iSlVyMFMtZ2ZhV0pTNm4wXzRqUnlPcm84NDZ4QXpkOXBlMlRyNXUyNXZfTWxxT1FRZ3dqY1E2emM5RjF4OWZyczdTYnd3LW42enhrT1VNUmZ0SkZnMVg1Ym8?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-12-26T16:49:13+09:00",
-   "keywords": [
-    "JNN)",
-    "Powered",
-    "by",
-    "地震"
-   ]
-  },
-  {
-   "id": "3f5168fe6ec47109",
-   "title": "佐賀バルーナーズ 島根スサノオマジックに敗れる",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB2Z0lINUgwRXViQ2hVaHVnZ0szZ3YtU1hEcXRQelVxQkFXTlI0QXBidDlwanRyWEJZckd1WVBPSDdnNk5Hc1M1MXlfMmJfdw?oc=5",
-   "source": "FNNプライムオンライン",
-   "published": "2026-12-26T16:48:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "df1d971d18c1a8bb",
-   "title": "県内の障害者雇用 人数・実雇用率とも過去最高",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBEOUhDMWVBbFlEak1scVB3U0IyVG1Yc1BjR2EtTFhjQ1d5STBVY1FySjFvR2xTTkdydFdrdW5FU0hqTmpqZnYtOVlCRU1jMDRLMEZGVEVDdw?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-26T16:46:00+09:00",
-   "keywords": [
-    "県内"
-   ]
-  },
-  {
-   "id": "96a287cc5c3b06e6",
-   "title": "SAGA久光 東レアローズ滋賀に敗れる",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB1UHM0S3o1cl9BX2FRcFZXZzZlMnBwV2l3VEE3ZWsxTTNzNG9uVTdDaGZORWI1TmE4TWZBUmtuZGl4N1pRdkkwdzZiQkRYUQ?oc=5",
-   "source": "FNNプライムオンライン",
-   "published": "2026-12-26T16:46:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "db5304f8d5f0f2f1",
-   "title": "楽しみながら“備え”学ぶ 体験型防災イベント",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xUlFpQmJ1MTB4LU1rWDl0cEpzeHZsekZxX2dkQk16RmlqUmRfbHlwZTJvcC1LTHloZmNMZFJWdXlxZ3JIa0pQMlY5azU5NHZnRnkxMXByVlBHSVBiSVN5eWNQSF8?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-26T16:44:00+09:00",
-   "keywords": [
-    "備え"
-   ]
-  },
-  {
-   "id": "2bce436db20dfb8a",
-   "title": "雪かき中の83歳女性 除雪中のタイヤショベルにひかれ死亡 バックしてきた運転手の男を現行犯逮捕 北海道・幕別町",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IajlrLWZjS3F4NW9yaXc4R2M4V0pTTVNVTXd5VW1kN3Q4c0s4bkg2STB0dnBtZ3ZWMndub0IwQ3B4MVR3ZmlFbGt6WnY1U214M3NBOEdfLWZubWxtMUgxdmYyOGk1MlNyZ3lKN2NocExVMHBqT1VuZTBoLVAtbU0?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-12-26T16:43:00+09:00",
-   "keywords": [
-    "北海道"
-   ]
-  },
-  {
-   "id": "1fa20a0531509ccc",
-   "title": "【大雪情報】27日の夕方にかけ長崎県内でも大雪のおそれ",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE85dGVMamNKdWNpUWVDeTc1RmFxNG9CYnBkbEd1Q2p1WDFUSDUyMFFWNlhTRU40TkJYbTJxaXFEdl9zR0M2QmpNcVJFRVUtelotU3VEQmQ1LWJ2ZlNHU0JV?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-26T16:42:00+09:00",
-   "keywords": [
-    "大雪",
-    "県内"
-   ]
-  },
-  {
-   "id": "4ab6747c3427efa4",
-   "title": "今夜はじめから“警報級”大雪の可能性",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE15UkZZM2d5b3lGSHI3blJBaThyUTVmbzUwQ1BaOWNTcWdLOS13WXpXRWlqQnVrNGtuYnV2anhfOVl6NTltdEdjaGxYdTlrLWRLMkZoNFl4aw?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-26T16:40:00+09:00",
-   "keywords": [
-    "大雪"
-   ]
-  },
-  {
-   "id": "9ca3b4621f1492e6",
-   "title": "長野県松本市の店で3人組の男が男性2人に暴行 1万円とスマートフォンを奪って立ち去る 強盗致傷事件として捜査",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBfUjRHMUJkcGRFSmlqRFlFb0o1dExsaDBSVkFLUGJpaHBRSmhTRnhwX2tSOUlMYjl0UlNobnlWaTNsdnBoOEU1VEJoTVBRZw?oc=5",
-   "source": "FNNプライムオンライン",
-   "published": "2026-12-26T16:20:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "2083c4cfbc960cba",
-   "title": "長野市の有料道路「五輪大橋」が無料化 「バンバン通らさせてもらう」市民も歓迎 徴収期限の30年満了",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBvSEhXajlJV05JdFpmNkV0YklvakFPaTB2RllUejF1ZDRYYXJMVXRkYkpPQ2NmTVd3OUp4aHg2cC05QTFtamZaVUJLVDMzUQ?oc=5",
-   "source": "FNNプライムオンライン",
-   "published": "2026-12-26T16:15:00+09:00",
-   "keywords": [
-    "道路"
-   ]
-  },
-  {
-   "id": "2bf21555c0ab8635",
-   "title": "揺れるいのちの党 離党届ラッシュ",
-   "url": "https://news.yahoo.co.jp/pickup/6607679?source=rss",
-   "source": "Yahoo 国内",
-   "published": "2026-12-26T16:10:05+09:00",
-   "keywords": [
-    "ラッシュ"
-   ]
-  },
-  {
-   "id": "cf370018869850cf",
-   "title": "軽自動車など3台関連事故で4人ケガ 軽自動車がカーブで対向車線にはみ出したか 静岡・伊豆市の国道414号",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5HZGtqUVppR0JIUldwdVNlQmZWYWw3Z2pfb3NSSmNBOThELVI1TEc3ek9ORHlYMmJBVEpiZTRRLW5tdDJRdGVxTzgxS3ItZw?oc=5",
-   "source": "FNNプライムオンライン",
-   "published": "2026-12-26T16:10:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "43e70642e05aa71e",
-   "title": "開通から30年…長野市の「五輪大橋」がきょう26日から無料化 周辺道路の渋滞緩和に期待 長野県道路公社は管理する有料道路がなくなったため解散",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9SOXEtcWZUWTdkR1JFQW5Ub2xaT0EwRlRza1hOcjg2UHJaWXFSS0U2TTBIOTdOYWlWRW1iRHZhQUxFSEkyODJwbXRPSWRRdGZodV9zOS1jcw?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-26T16:05:00+09:00",
-   "keywords": [
-    "管理",
-    "道路"
-   ]
-  },
-  {
-   "id": "baf85f439bc8c024",
-   "title": "国内外の注目経済指標：米ISMと日欧の物価・賃金動向、金融政策の方向性を探る",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRzFwbC1sa0xuSTZ0eDY2TEh6eDBvSUs0a011Tk00RTJ5bjBGYjJ6MUhDSVd3b3JuX1FILUVNWXhYVEVSa2ZLZVlQZTZ3aHcycDJNWWl3S1l1SHBkalVqZlB2Q0ZWZHYxbkVhbEN1ZWxxZk5ZbERhbG9zM2c2NDFEekpIaU0tMEHSAYwBQVVfeXFMT0JQZjgxQUNVV2RDc01JbUNJOEFDVklqeUZ6enhWRUZjUTVFRFZuN0VGYlJQT0JfVmxZMWxsZkVQdlBKYzdINHZWQS1YQ2VUckV2cVZmdTNRc2xaS08yV2lVTWt0VU15OHJUTlNkSjRwdDJMMk4xWXN3UWZYRTlsWDRNS1hKNVFVQjVlZzQ?oc=5",
-   "source": "ｄメニューニュース",
-   "published": "2026-12-26T15:57:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "4de02223f2086c26",
-   "title": "未来を変えた！あの日の『決断』 知られざるリーダーたちの物語",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5OYWRrNFBmWU5WM0NWOTd6OXIxa3h6RThQY1ZSQnNja3ZFRHhmMVViTHprckJsWHlHYTdEcHB5b1ZjSFNZQ1RkUTVuTQ?oc=5",
-   "source": "TVer",
-   "published": "2026-12-26T15:50:06+09:00",
-   "keywords": []
-  },
-  {
-   "id": "78531a6f3769c983",
-   "title": "【大雪影響】空の便は26日JAL・ANAで計117便が欠航 圏央道の一部区間で「予防的通行止め」可能性 午後3時現在",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TTXJHWW9HSjVKQmtONmRTcHpEYzAxRjB3YjRDQ1hZRnU5UGpkdzRXVFZrcDY5UHFiblVOTUk5Ny1SYjJQQV9Bb3hOZURVYkgxeXFpMjU2TEFaemk0VTRjTVNsaUdvR1ZBNlptRmRfRy1qd0xtbl9Rd09iMjdrc1E?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-12-26T15:47:27+09:00",
-   "keywords": [
-    "大雪",
-    "大雪影響",
-    "欠航"
-   ]
-  },
-  {
-   "id": "a6f8436036db8d40",
-   "title": "金利上昇 住み替え巡る相談急増か",
-   "url": "https://news.yahoo.co.jp/pickup/6607675?source=rss",
-   "source": "Yahoo 経済",
-   "published": "2026-12-26T15:44:26+09:00",
-   "keywords": []
-  },
-  {
-   "id": "889ea608c1dee720",
-   "title": "17歳・世界ジュニア銀の松本紗季が金星 日本代表の郡司莉子をストレートで破り16強進出【バドミントン】",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1zeFpzQlRJaHFQZHZjX1hKbDRRVDAyWTBrUGNjZ0tHQ3VLdUFPbGZOWHZPcGtIZ2JxM2hVdlE1UEJIOC1tdk5KWXNnaVV5dTU2XzFScHFZbw?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-26T15:35:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "af9544b46b034bfa",
-   "title": "【大型トラックが池に】山陽道でガードレールを突き破り池に転落 男性1人死亡 山口",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1MeEVwclpCQWVfVGd5YTFmWERPMm0xLXJWM0VJVWtaVkVWSDIwY3Q1TUxRbWI5NkZRMVhJcEN3V01SQjQ0dlFoZC1WeVZvTW01QjhkZFhmQQ?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-26T15:35:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "21af0ba63acff30b",
-   "title": "【もう一度読みたい】甲子園に届かなかった球児たち 夏の延長戦「ジャパンサマーリーグ」",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oYUp6ZVhTSkJCVUVrNE9IR3BNNkIxLUZpb1BKRk9YZjJQZlNsTUFiYUhlblZFTHF6OEwxdU1fSzljemctM2owOTlObThUR0k3bGtBeUxPNUdsclRfTzQxZE9BbjY?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-26T15:30:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "88a2055ee597a390",
-   "title": "防衛相会見 フリー記者同士が応酬",
-   "url": "https://news.yahoo.co.jp/pickup/6607672?source=rss",
-   "source": "Yahoo 国内",
-   "published": "2026-12-26T15:25:07+09:00",
-   "keywords": []
-  },
-  {
-   "id": "06cca23ef3232ae3",
-   "title": "北海道で運休400本超　大雪、欠航も相次ぐ",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLWRkZU5fcDZ1TmhMVnZURi05TFNWVVBGOUxjazFPellPUWt4NlUxZVNXWkUzeXBWRG0tbExYZGxBWHpuc3FBMEp1SVdLQVprX1FXSnd4bi1SUWpaZTJqOEdxbGQ1Mk1LTGZ1ZmdjSGp6dDhOMWdVX0R6bDh2aEQzMlhQU2F1Mzhrdkow0gGQAUFVX3lxTE90Q0RPQl80UE9xUTBoeHpiWlA2cEpRUW9HTzIxWlcyYUZtSlB5cW9oSXJzczVJc1E0RlA4cHhTazZmaE1ucUxuYk1FOXQ0OU5GRGlFSUJmRmY2RHdIUkY4RVYzQ3pzNkw2LUpoQk1RcDV6NFNaS2dPdVVYQzI4RF9US3lZZzZaUWtWVW1xN2MzUw?oc=5",
-   "source": "ｄメニューニュース",
-   "published": "2026-12-26T15:20:00+09:00",
-   "keywords": [
-    "北海道",
-    "大雪",
-    "欠航"
-   ]
-  },
-  {
-   "id": "ddb43334959122ce",
-   "title": "大型トレーラーが高速下に転落 山陽道下り、運転手死亡",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1yeW1ZNTdCSHpRY1hNQzVEcnpRRzdRVC1CNVVxbHNUMjVCcEdIU0JRR0ZUV2Q5SnNJUDl5elhVc3JBYmw4U21HQXh4bGV3ai0xRzJQNW4tY0UyYTBMMVNsLVpCdnVXYzdnMXhpYWZ3?oc=5",
-   "source": "au Webポータル",
-   "published": "2026-12-26T15:18:35+09:00",
-   "keywords": []
-  },
-  {
-   "id": "20336316969a3a7d",
-   "title": "京成押上線、全線で運転再開",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB3R1FhbVlJX3Y0ME5Zb0s1WGdfOVRZMlA1QWRURjVycW9ZYnBtNHl1QlI1ZV9qalpad3l6N2JNVjR3TU9tUF9YMlcwcENwREhaUWJnQzZ1MHU0Z2hYRmRCX25yRWlKOTJsQ0J4ekRocjQ3NzVoWXdMaGV3b9IBgAFBVV95cUxQVjZhSGkzb1JNcUdQSmdWYnR3NGNINmhDOW1POWZEM1VGZjd5NzNPZUt4Sk1nZ0otTVNQY0JaajFLNUdRaVF6ZG5HN0lSYzY2aFI0RmluczBzT3A3Ri1BVjFRbkZTUThFdlhPVVdEUnhBbUp1TmgxS3JnNXdPR0U4Mg?oc=5",
-   "source": "ｄメニューニュース",
-   "published": "2026-12-26T15:17:00+09:00",
-   "keywords": [
-    "全線"
-   ]
-  },
-  {
-   "id": "5ac874501bc97760",
-   "title": "冬休み「ドパガキ」化に注意",
-   "url": "https://news.yahoo.co.jp/pickup/6607670?source=rss",
-   "source": "Yahoo IT",
-   "published": "2026-12-26T15:15:45+09:00",
-   "keywords": []
-  },
-  {
-   "id": "e40bd93be794da6d",
-   "title": "脱線事故の京成押上線、全線で運転再開",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5tLVhDamxsZGYxdnpxTkhFYUxtNFBDcFdxMk9fQlJFZDBVeU1NTks4OFp6U21uOGZDdEwtMmdTemY3cVVwa3hoTGYtb25OWlZjTVRGVnVoVmp5a3lSWkE?oc=5",
-   "source": "沖縄タイムス社",
-   "published": "2026-12-26T15:10:44+09:00",
-   "keywords": [
-    "全線"
-   ]
-  },
-  {
-   "id": "010f4dd0dcbc6383",
-   "title": "5人けが脱線事故の京成電鉄・押上線 全線で運転再開",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5fNkFia0lacXZDNmw1Q0RSaGJ4NTFfaVBpbEtRV2hYOGlrdTlJOVp2TEJ2ZEo5UkxBSzlTT19fSjRpZVVJNllEeERsOUZmXzZtVGpjS1JyMldTQ3VDT0p1NG02elpUTW5Pd0dhUGJuaVlfdw?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-26T15:08:10+09:00",
-   "keywords": [
-    "全線"
-   ]
-  },
-  {
-   "id": "9e5bcfba1735017f",
-   "title": "【もう一度読みたい】右も左も「オリオンTシャツ」 もたらす莫大な富は “売上＝粗利” 「沖縄独特」が商品になる時代のIPビジネス【前編】",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9jUUNnOW5rRzhkTnlFUkMwOTdxNXpmN0JoQThrQndFOGhGX29mV25ROGxhUDZMMlByT1drWlFHcTM3THJPVnFCVi1pZG1zWWg5emNBdjBJbw?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-26T15:00:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "45408ab8291eb7ef",
-   "title": "【独自】再開発補助金、当初比３千億円増 資材高騰、６割で計画延長",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WLWVQdDh1dGVMLVk4SUtYMWMtY2VsVlJGOGx1RjNqbmpmTm9XWmdBamZXcFhSVFVacnlnT0FETVRiQURxRjZEUDBXb19MYmNRY3lueE43ZmJOSHJLMHMxT0lfN1RjdFE?oc=5",
-   "source": "中日新聞Web",
-   "published": "2026-12-26T15:00:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "169c13c38f6ff724",
-   "title": "京成押上線 午後3時ごろ全線で運転再開へ 京成電鉄が発表",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tZ25QOEhDdnBKMEdwOXNlc3BGZTFrSzFwWVVhLWFqem52VzlRSUhSWEs0NW1NWU44QXZoQU0zTXZ4SF9QVVp2RFM5RDNrNGI0TUpLdUFjUjgwQWFzanVwUklqNERRU25ya3ljcmxRU3pFUQ?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-26T14:56:58+09:00",
-   "keywords": [
-    "全線"
-   ]
-  },
-  {
-   "id": "ce21959d9c0249aa",
-   "title": "京成押上線 全線で15時運転再開",
-   "url": "https://news.yahoo.co.jp/pickup/6607669?source=rss",
-   "source": "Yahoo 経済",
-   "published": "2026-12-26T14:50:24+09:00",
-   "keywords": [
-    "全線"
-   ]
-  },
-  {
-   "id": "5daf72671df34ba4",
-   "title": "急成長を遂げるAI…でも“AIでは満たされない”もの 「人のつながりはAIで代替できない価値あり」9割 あなたの心は満たされていますか?【news23】 (TBS NEWS DIG Powered by JNN)",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQelZ3QXhEc0czZGloaU9oczFoTVo2R0RxWmR2TTNmMmdvSUtXR2VOeFpXWkllbnRMMEp1Zng5MmQwUU1PX2I4S05Ca19rRnR4djEzM1A4U09abEFSS3NQMVQ0QVBWSm83X0ZiX3RqSERIcmRKLUg5ZWRUcVdsZk5sUTdmRmJGYU9rS2tZZGFR?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-12-26T14:45:31+09:00",
-   "keywords": [
-    "JNN)",
-    "Powered",
-    "by"
-   ]
-  },
-  {
-   "id": "a231326621f9c723",
-   "title": "急成長を遂げるAI…でも“AIでは満たされない”もの 「人のつながりはAIで代替できない価値あり」9割 あなたの心は満たされていますか?【news23】（TBS NEWS DIG Powered by JNN）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WeFNKR2V4dmo2aF9lTkprbUpXM1V4c2gzbHBaNEVSU3gwZ0E5UllDUEdITTE5X1RNWURidEs0NlVYOFBiUmpVbjQ4V24wWmt4SEJJYjRkbXBMX1dDY05yOC1qMVkxd1g1ZGFBajVtamFJN2ViRHptX3V6U3hSTk0?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-12-26T14:45:31+09:00",
-   "keywords": [
-    "JNN)",
-    "Powered",
-    "by"
-   ]
-  },
-  {
-   "id": "00cbae9c079f431d",
-   "title": "クリスマス一時停戦終了で攻撃とロ国防省",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTGtyZWhSaW40bUFHZTVYeHBjQmVTYm83Mk8tcUhHb0RreUN5dGtla0RKTF9QcHh3X1Q1YnhNS3d0VTVCZG5Pb1gwSllZRVpJLW9abExsVTRzRGQ2cnNCTURheDBTaGpxRG1TanJUNm9mWUJtbFFvSkx5MjhDaGFHU3lBWWpJMHB3Q3fSAY8BQVVfeXFMTml2dWlkcDY2MEwweFNWdHh1a3pGbXZFWG9BT0phVGZBR3Z5SkJ0c2xmeTV0SFNSdndyTEFQa1ZIMXhZVjFFUDFZN3NzRjlqUGJIRnUzLXRXeTR5UkpIdG5lNjQ4WGREVE10NmU4QkxSOU9KR1VWd3A1MGljNXlIRTA4NUxfM2p1bU9HQmd1VE0?oc=5",
-   "source": "ｄメニューニュース",
-   "published": "2026-12-26T14:43:00+09:00",
-   "keywords": [
-    "クリスマス",
-    "終了"
-   ]
-  },
-  {
-   "id": "b4e6dff524fd1b0e",
-   "title": "短期養殖マグロ、飲食店に広がり",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWUFCdm54S21vUkVyR0xTZG1hX3JqbHFqRHRRNmJxYk1Bd292VzZIdHhrQkZib2ZkM1drN2tfN1F3WWN2ZVViTmpyUTlNaVRyeGV1VFdEZGFSM05aSFFDS2hXSzc5djJfQ19UZUdMZ202Ql9wdHlGVVpHSkI1RmwtU3owZ9IBiAFBVV95cUxNT0J5RG1NUTY1bm1Nek1LZ01lX1FfVEdncXptUGZmRUFHQzY4Yy1RVkpSNkFYV2tmck12M3hEUzFLS1doaUstS2NXWkRLSUd4OFQ3QmVIeTcxS0tjQ3VZMkhLTnRjVEJtQ1BLLW1LWWJEVnItWXFQcjRyT0hQRkRLdWhXZlZ3OEVs?oc=5",
-   "source": "ｄメニューニュース",
-   "published": "2026-12-26T14:42:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "ea7fc0cc313e0e27",
-   "title": "ラピダス「しっかり支える」 経済安保で期待 時田富士通社長 (時事通信)",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQnpmV28yRnBCR1dNWHFhZXMzQW5CUmFlT1NNcFBQclhkdjBqdmg1Zk02dTZ1XzIybEk0Zmo1RjlMbVQ5UF9kaWg2NnQweXpVdzllZU5zUHFnZnRxZEROR3NVZXZKa1gxVGpFdVcxOWQtdGlmNjdEVTNNV3pPc1RQV1UtVFRVVXBYaFgza2RR?oc=5",
-   "source": "Yahoo!ニュース",
-   "published": "2026-12-26T14:34:17+09:00",
-   "keywords": [
-    "ラピダス"
-   ]
-  },
-  {
-   "id": "ec177287a8ed8089",
-   "title": "【速報】京成押上線きょう午後3時から全線で運転再開 脱線事故から3日ぶり 通常より本数減らし運行",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1Ga0FmdFRvYjMxb2tiSk9OZ29kdldJQzlEYVkzQndTeFlIdTRDWnB0WkVhQ0cyQXRCNVRrU3JsU0RLZTBmRlpBdXVZVTNTZw?oc=5",
-   "source": "FNNプライムオンライン",
-   "published": "2026-12-26T14:34:00+09:00",
-   "keywords": [
-    "全線"
-   ]
-  },
-  {
-   "id": "07aa260959e2b14d",
-   "title": "短期養殖マグロ、飲食店に広がり 天然に近い身質、安定供給も",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWU5peWJlWVdQYWlteDVnTldfM3MzQUhHcTVOVC1USzlDN1JOM2U1Wk51X05tUGxFclVHcUw4Wk9IN2E0aUJydzBVVW5jZVREWHRYdjhhTXRJak9wS0RkTEdHWUgwY3ZDYkhOeDMwN0VnUkt6VjQ0ZUJhMkRlSnlaYTh3?oc=5",
-   "source": "時事ドットコム",
-   "published": "2026-12-26T14:34:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "e4fe1e90b54f9591",
-   "title": "ラピダス「しっかり支える」 経済安保で期待―時田富士通社長：時事ドットコム",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9FOW9BbG5wVktRaFZfWVQ1UkNRTlh6Y0NKMXVWN2JpNkZ4aGp4OERpdnl1Tzllb045SzlBLVJDa1dJeHFjVkhpenlSa2FScjRCYWMxMTN2bVROLXpHbWJNbDd3WQ?oc=5",
-   "source": "時事ドットコム",
-   "published": "2026-12-26T14:33:00+09:00",
-   "keywords": [
-    "ラピダス"
-   ]
-  },
-  {
-   "id": "89c9c6b200d320ea",
-   "title": "画像・写真：ラピダス「しっかり支える」 経済安保で期待―時田富士通社長：時事ドットコム",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQjNyTVBxU0k5Yk9kVG5qT1pnU0QtZjc5bm9YQmdVRUVXMGtvM1RhR0drUk90dGdPdTBZZ2RzVGVMd0lVcnFOVXBnQkVfM1BqQ3FDY0xrblBMZS1kZTVILWZ0VmdwV2FyRU5fRkxGQWhCV2lTa2Y2VUF6MjhRb25JaFBR?oc=5",
-   "source": "時事ドットコム",
-   "published": "2026-12-26T14:33:00+09:00",
-   "keywords": [
-    "ラピダス"
-   ]
-  },
-  {
-   "id": "0db263a09cc3f6f1",
-   "title": "弦楽オーケストラチェック…日本のメディア初披露の名器も登場し、番組史上最高の総額120億円！",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11cXBEWk42QzJlRkQwUUVQYlY1Q0x3enpxaEprdTVlZHlqSkQ1d3dRVjF6VE9VR19NdndXb3VORXE1Tm4tWnBUQV9OMzZQaXQ4ek9Hek82elJnV0Zyekg4eDROTGMyaU5kOFNpN3psT2E?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-26T14:30:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "9425587211482d35",
-   "title": "児童館の役割 SNSの浸透で変化",
-   "url": "https://news.yahoo.co.jp/pickup/6607666?source=rss",
-   "source": "Yahoo 国内",
-   "published": "2026-12-26T14:20:54+09:00",
-   "keywords": []
-  },
-  {
-   "id": "10d871a20065ff30",
-   "title": "【ニュースライブ】朝のニュース（Japan News Digest Live）最新情報など（12月27日）",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4zWkRWR1BlQWFBcDJWSW40TXBkNGtoLU9ZUV9PTFpBa1dZWVNGY0NRcnZCcmQ4UFgtODNUMUozaVZUcEE3NlRpYkV6cnRON1lOdVl6UFFPOA?oc=5",
-   "source": "TBS NEWS DIG",
-   "published": "2026-12-26T14:15:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "9d66983f4daca41e",
-   "title": "山梨知事選で現職推薦＝維新",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5yV1VRZS1LRXBUNDRwcmw1YVpaNzk2UWJXTm1uaF9ia29ka0NiS2RlaEJhLUFIeEQ5bU5nQW9kaTVPUXpYbzZPLThTQURLLXRaTUtybg?oc=5",
-   "source": "時事通信ニュース",
-   "published": "2026-12-26T14:15:00+09:00",
-   "keywords": []
-  },
-  {
-   "id": "1e7e0db463c5c9ce",
-   "title": "重度のうつ病を公表 はらぺこツインズ・妹のあこ（35）、トラブルを告白「しんどいし疲れた」",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1aWM2LXNXQlo4aWtaeE5NVWZYcU9NMHE4YVZrNkJTck9oSThwMUItSl9LOWFPdGNWX1VhZ2wyYjZ2TnBiakdRNldmTDl5elBSWTNMVHBZbl9nOTFVRGNwalByenJzTnQ3cWFmZGs2cUM?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-26T14:13:17+09:00",
-   "keywords": []
-  },
-  {
-   "id": "84fc090b4fe3cf7f",
-   "title": "おばあちゃん風ニットが人気 背景",
-   "url": "https://news.yahoo.co.jp/pickup/6607665?source=rss",
-   "source": "Yahoo 経済",
-   "published": "2026-12-26T14:12:28+09:00",
-   "keywords": []
-  },
-  {
-   "id": "f020b743414b611a",
-   "title": "“家族ショットが話題“香川に移住した元フジアナ中野美奈子（47）、近影に反響「癒やしの投稿」「健康管理に気を付けて」",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5VSjJ1Z2hkTjVyRURnTnZOQWJGUm8zdWVvV09uUDcydWVsMDUtdGlzQ3F0Z0pVb01hOW5YNW9GME00Q0FfWFpNaEVNYnJBREZOYXV4QXNLZkJhc0ZwVm5KMm14TFE4VEV6QzFkTXVSWTM?oc=5",
-   "source": "テレ朝NEWS",
-   "published": "2026-12-26T14:11:16+09:00",
-   "keywords": [
-    "家族",
-    "管理"
-   ]
   }
  ]
 }
